@@ -1,0 +1,40 @@
+{
+  "slug": "cgt-not-for-individuals",
+  "name_en": "Capital gains tax does not apply to individuals",
+  "name_ms": "Cukai keuntungan modal tidak dikenakan ke atas individu",
+  "summary": "Malaysia's capital gains tax on unlisted shares and foreign capital assets is charged only on companies, LLPs, trust bodies and co-operatives, so an individual selling shares directly is not charged CGT.",
+  "topic": "investing",
+  "kind": "rule",
+  "cap_rm": null,
+  "cap_basis": "none",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "other",
+  "deadline_note": "No action needed.",
+  "who": "Individuals holding shares in their own name.",
+  "law": {
+    "ref": "ITA 1967 Part XIX/s.65C; LHDN Guidelines on Capital Gains Tax for Unlisted Shares (21 Sep 2026)",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Guidelines-on-Capital-Gains-Tax-for-Unlisted-Shares.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Guidelines-on-Capital-Gains-Tax-for-Unlisted-Shares.pdf",
+      "title": "LHDN Guidelines on Capital Gains Tax for Unlisted Shares (21 September 2026), para 4.1",
+      "quote": "A company, limited liability partnership, trust body or co-operative society including a Labuan entity that is subject to tax under the ITA (disposer), is chargeable person to CGT.",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "No CGT filing needed for shares held personally."
+  ],
+  "need": [],
+  "watch_out": [
+    "If you trade shares as a business, gains can be taxed as business income.",
+    "Shares in a real property company are subject to RPGT for individuals (see RPGT entries)."
+  ],
+  "efiling_field": null,
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": []
+}

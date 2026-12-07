@@ -1,0 +1,45 @@
+{
+  "slug": "i-saraan-epf-incentive",
+  "name_en": "i-Saraan: government top-up on self-employed EPF savings",
+  "name_ms": "Insentif khas i-Saraan KWSP",
+  "summary": "Self-employed EPF members under 60 who contribute voluntarily get a government incentive of 20% of contributions, up to RM500 a year (RM5,000 lifetime); this is a cash top-up, not a tax relief.",
+  "topic": "self-employed",
+  "kind": "incentive",
+  "cap_rm": 500,
+  "cap_basis": "per individual",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "dec-31",
+  "deadline_note": "The incentive is based on contributions made in the current year.",
+  "who": "Malaysian citizens, registered EPF members, below 60, self-employed or without fixed income.",
+  "law": {
+    "ref": "EPF i-Saraan programme (not a tax provision)",
+    "url": "https://www.kwsp.gov.my/en/member/savings/i-saraan"
+  },
+  "sources": [
+    {
+      "url": "https://www.kwsp.gov.my/en/member/savings/i-saraan",
+      "title": "KWSP, i-Saraan (search-result extract; page blocked direct fetch)",
+      "quote": "The i-Saraan special incentive rate is 20% of the total voluntary contributions made in the current year, up to a maximum of RM500 per year. ... the maximum annual special incentive remains RM500 per year and RM5,000 for a lifetime, or until the member reaches the age of 60, whichever comes first.",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Register for i-Saraan through KWSP i-Akaun.",
+    "Contribute at least RM2,500 in 2026 to get the full RM500.",
+    "Claim your contributions under the EPF/life insurance relief (see savings entries)."
+  ],
+  "need": [
+    "EPF statement"
+  ],
+  "watch_out": [
+    "e-hailing and p-hailing drivers use i-Saraan Plus, which has a different incentive."
+  ],
+  "efiling_field": null,
+  "ya2027": null,
+  "confidence": "medium",
+  "open_questions": [
+    "kwsp.gov.my returned HTTP 403 to direct fetch; quote taken from the search engine's extract of the official page."
+  ]
+}

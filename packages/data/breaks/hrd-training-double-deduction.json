@@ -1,0 +1,45 @@
+{
+  "slug": "hrd-training-double-deduction",
+  "name_en": "Double deduction for approved staff training (companies only)",
+  "name_ms": "Potongan dua kali latihan pekerja yang diluluskan",
+  "summary": "The double deduction for approved employee training is listed for companies; a sole proprietor deducts training costs and HRD Corp levy only once as a normal business expense.",
+  "topic": "self-employed",
+  "kind": "rule",
+  "cap_rm": null,
+  "cap_basis": "none",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "dec-31",
+  "deadline_note": "Training costs incurred in the 2026 basis period are deductible for YA 2026.",
+  "who": "Companies in manufacturing, non-manufacturing, hotel or tour operating business for the double deduction. Individuals: normal s.33 deduction only.",
+  "law": {
+    "ref": "Income Tax (Deduction for Approved Training) Rules [P.U.(A) 61/1992 as amended]; ITA s.33",
+    "url": "https://ef.hasil.gov.my/etftp2021/temp/kodtuntutanENG.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://ef.hasil.gov.my/etftp2021/temp/kodtuntutanENG.pdf",
+      "title": "LHDN Appendix D Claim Codes (2021), double deductions",
+      "quote": "203 Expenditure on approved training of employees for companies in P.U. (A) 61/1992 & Company manufacturing, non-manufacturing sector, hotel or tour operating P.U. (A) 212/1992 business",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Deduct staff training fees and any HRD Corp levy you pay as ordinary business expenses."
+  ],
+  "need": [
+    "Training invoices",
+    "HRD Corp levy statements"
+  ],
+  "watch_out": [
+    "Do not claim a double deduction as a sole proprietor."
+  ],
+  "efiling_field": null,
+  "ya2027": null,
+  "confidence": "medium",
+  "open_questions": [
+    "Whether HRD Corp levy is treated as a s.33 deduction for individuals was not confirmed in a primary source.",
+    "Claim code list is from 2021."
+  ]
+}

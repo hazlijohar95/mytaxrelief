@@ -1,0 +1,35 @@
+{
+  "ya": "YA 2026",
+  "bands": [
+    { "from_rm": 0, "to_rm": 5000, "rate_percent": 0 },
+    { "from_rm": 5000, "to_rm": 20000, "rate_percent": 1 },
+    { "from_rm": 20000, "to_rm": 35000, "rate_percent": 3 },
+    { "from_rm": 35000, "to_rm": 50000, "rate_percent": 6 },
+    { "from_rm": 50000, "to_rm": 70000, "rate_percent": 11 },
+    { "from_rm": 70000, "to_rm": 100000, "rate_percent": 19 },
+    { "from_rm": 100000, "to_rm": 400000, "rate_percent": 25 },
+    { "from_rm": 400000, "to_rm": 600000, "rate_percent": 26 },
+    { "from_rm": 600000, "to_rm": 2000000, "rate_percent": 28 },
+    { "from_rm": 2000000, "to_rm": null, "rate_percent": 30 }
+  ],
+  "sources": [
+    {
+      "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/3345910_BI/Act%2053%20(Online%202026).pdf",
+      "title": "Income Tax Act 1967 (Act 53), updated text as at 1 January 2026, Schedule 1 Part I",
+      "quote": "For every ringgit of the first 5,000 0 per cent; For every ringgit of the next 15,000 1 per cent; For every ringgit of the next 15,000 3 per cent; For every ringgit of the next 15,000 6 per cent; For every ringgit of the next 20,000 11 per cent; For every ringgit of the next 30,000 19 per cent; For every ringgit of the next 300,000 25 per cent; For every ringgit of the next 200,000 26 per cent; For every ringgit of the next 1,400,000 28 per cent; For every ringgit exceeding 2,000,000 30 per cent",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/en/individual/individual-life-cycle/how-to-declare-income/tax-rate",
+      "title": "LHDN: Tax Rate (Assessment Year 2023, 2024 & 2025)",
+      "quote": "J | Exceeding 2,000,000 | On the First 2,000,000 Next ringgit | 30 | 528,400",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.pwc.com/my/en/publications/mtb/personal-income-tax.html",
+      "title": "PwC 2026/2027 Malaysian Tax Booklet: resident rates for YA 2026 and the Budget 2027 proposal for YA 2027 (secondary)",
+      "quote": "2,000,000 | 528,400 | 30",
+      "accessed": "2026-12-07"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "everytaxrelief-my",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "check": "bun run --filter '@etr/*' typecheck && bun test",
+    "build": "bun run apps/web/src/build.ts",
+    "dev": "bun run apps/web/src/dev.ts",
+    "audit": "bun run packages/data/script/audit.ts",
+    "import": "bun run packages/data/script/import.ts",
+    "test": "bun test",
+    "deploy": "bun run check && bun run build && cf deploy ./dist"
+  },
+  "devDependencies": {
+    "cf": "^1.0.0-rc.7"
+  }
+}

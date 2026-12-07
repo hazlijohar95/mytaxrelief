@@ -1,0 +1,44 @@
+{
+  "slug": "rpgt-private-residence-once",
+  "name_en": "RPGT: once-in-a-lifetime private residence exemption",
+  "name_ms": "Pengecualian CKHT kediaman persendirian (sekali seumur hidup)",
+  "summary": "A Malaysian citizen or permanent resident can elect once in a lifetime to fully exempt the gain on selling one private residence.",
+  "topic": "investing",
+  "kind": "exemption",
+  "cap_rm": null,
+  "cap_basis": "none",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "other",
+  "deadline_note": "Elect through Form CKHT 3 when filing the disposal; the election cannot be withdrawn.",
+  "who": "Individual Malaysian citizens or permanent residents. The home must be owned by you and occupied, or certified fit to be occupied, as a residence.",
+  "law": {
+    "ref": "RPGT Act 1976 s.8",
+    "url": "https://www.hasil.gov.my/ckht/pengecualian/"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/ckht/pengecualian/",
+      "title": "LHDN, CKHT: Pengecualian",
+      "quote": "Pengecualian hanya layak dinikmati oleh individu sekali seumur hidup. ... Hanya individu warganegara Malaysia atau pemastautin tetap Malaysia sahaja yang layak mendapat pengecualian; Pengecualian diberi untuk satu kediaman persendirian sahaja; dan Pemilihan pengecualian hendaklah dibuat melalui Borang CKHT 3 secara elektronik melalui e-CKHT dan tidak boleh ditarik balik.",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Decide whether this sale is the best use of your one-time election (e.g. a short holding period with a large gain).",
+    "Submit Form CKHT 3 electronically with the disposal return."
+  ],
+  "need": [
+    "Proof of occupation (utility bills, address on IC)",
+    "Sale and purchase agreements"
+  ],
+  "watch_out": [
+    "Once used, it is gone for life.",
+    "If you sell after 5 full years, the rate for citizens is 0% anyway, so the election may be wasted."
+  ],
+  "efiling_field": "Form CKHT 3 (e-CKHT)",
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": []
+}

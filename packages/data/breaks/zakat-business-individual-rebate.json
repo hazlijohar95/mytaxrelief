@@ -1,0 +1,50 @@
+{
+  "slug": "zakat-business-individual-rebate",
+  "name_en": "Zakat paid by a sole proprietor (tax rebate)",
+  "name_ms": "Rebat zakat (termasuk zakat perniagaan individu)",
+  "summary": "For individuals, zakat (including on business) paid to a state religious authority is a rebate that reduces tax ringgit for ringgit, up to the tax charged; the 2.5% zakat perniagaan deduction is only for companies and other non-individuals.",
+  "topic": "self-employed",
+  "kind": "rebate",
+  "cap_rm": null,
+  "cap_basis": "none",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "dec-31",
+  "deadline_note": "Zakat must be paid in 2026 to count for YA 2026.",
+  "who": "Muslim individuals who pay obligatory zakat or fitrah to an appropriate religious authority and have a receipt.",
+  "law": {
+    "ref": "ITA 1967 s.6A(3) and s.6A(4); s.44(11A) excludes individuals",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/20240521-akta-cukai-pendapatan-1967-akta-53.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20240521-akta-cukai-pendapatan-1967-akta-53.pdf",
+      "title": "Income Tax Act 1967 (Act 53), s.6A(3)-(4)",
+      "quote": "(3) A rebate shall be granted for a year of assessment for any zakat, fitrah or any other Islamic religious dues payment of which is obligatory and which are paid in the basis year for that year of assessment to, and evidenced by a receipt issued by, an appropriate religious authority established under any written law. ... (4) Where the total amount of the rebate under subsections (2), (2A) and (3) exceeds the income tax charged (before any such rebate) for any year of assessment, the excess shall not be paid to the individual",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20240521-akta-cukai-pendapatan-1967-akta-53.pdf",
+      "title": "Income Tax Act 1967 (Act 53), s.44(11A)",
+      "quote": "There shall be deducted pursuant to this subsection from the aggregate income of a person other than an offshore company excluding chargeable offshore company and individual for the relevant year ... an amount equal to the payment of zakat perniagaan",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Pay zakat to your state zakat body by 31 Dec 2026.",
+    "Keep the official receipt in your name.",
+    "Enter the amount paid in the zakat rebate field."
+  ],
+  "need": [
+    "Official zakat receipt in your name"
+  ],
+  "watch_out": [
+    "Any rebate above your tax charged is lost, not refunded.",
+    "Zakat deducted through salary (potongan gaji) also counts; avoid double counting."
+  ],
+  "efiling_field": "Form B, item B32 (Total rebate): Zakat and fitrah",
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": []
+}

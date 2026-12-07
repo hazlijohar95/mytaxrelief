@@ -1,0 +1,54 @@
+{
+  "slug": "angel-investor-exemption",
+  "name_en": "Angel investor exemption (tech start-ups)",
+  "name_ms": "Pengecualian pelabur malaikat",
+  "summary": "An approved angel investor who buys ordinary shares in a pre-seed or seed tech start-up gets aggregate income exempted equal to the amount invested.",
+  "topic": "investing",
+  "kind": "exemption",
+  "cap_rm": 500000,
+  "cap_basis": "per individual",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "dec-31",
+  "deadline_note": "Budget 2027 says the current window runs to 31 Dec 2026; the YA 2025 Form B notes still show 31 Dec 2023. Check before investing.",
+  "who": "Qualified angel investors approved by the Minister of Finance, investing in a qualified investee company; hold 2 years; RM5,000 to RM500,000 a year.",
+  "law": {
+    "ref": "Income Tax (Exemption) (No. 3) Order 2014 [P.U.(A) 167/2014] as amended",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/explanatorynotes_b2025_1.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/explanatorynotes_b2025_1.pdf",
+      "title": "Explanatory Notes Form B YA 2025, item B13(i)",
+      "quote": "The amount of aggregate income exempted is an amount equal to the amount of investment made by the angel investor in the investee company. ... (a) the investment must not be disposed of (fully or in part) within two (2) years from the date the investment is made; and (b) the amount of investment made per annum must not be less than RM5,000 and not more than RM500,000.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://belanjawan.mof.gov.my/pdf/belanjawan2027/ucapan/tax-measures.pdf",
+      "title": "Budget 2027 Tax Measures, Appendix 27",
+      "quote": "The tax incentive is effective for investments made from 1 January 2013 until 31 December 2026. ... it is proposed that the tax incentive be extended for 4 years. Effective Date For investment made from 1 January 2027 until 31 December 2030.",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Get approval from the Ministry of Finance before claiming.",
+    "Invest in ordinary shares of a qualified start-up.",
+    "Hold for 2 years."
+  ],
+  "need": [
+    "MOF approval letter",
+    "Share certificates",
+    "Proof of payment"
+  ],
+  "watch_out": [
+    "The exempt amount in B13 cannot exceed RM500,000 or aggregate income.",
+    "Conditions are in the MOF approval letter."
+  ],
+  "efiling_field": "Form B/BE item B13",
+  "ya2027": "Budget 2027 Appendix 27 proposes extending to investments made 1 Jan 2027 to 31 Dec 2030.",
+  "confidence": "medium",
+  "open_questions": [
+    "Conflict: Form B YA 2025 notes say investments 'not later than 31 December 2023'; Budget 2027 says the incentive covers investments to 31 Dec 2026. The extension order for 2024-2026 was not located."
+  ]
+}

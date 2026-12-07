@@ -1,0 +1,52 @@
+{
+  "slug": "capital-allowance-motor-vehicle-cap",
+  "name_en": "Car capital allowance: RM100,000 / RM50,000 cap",
+  "name_ms": "Had perbelanjaan layak kenderaan bermotor",
+  "summary": "For a car not licensed for commercial transport, the cost you can claim capital allowance on is capped at RM100,000 if the car is new and costs RM150,000 or less, and at RM50,000 otherwise.",
+  "topic": "self-employed",
+  "kind": "rule",
+  "cap_rm": 100000,
+  "cap_basis": "none",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": "capital-allowance-plant-machinery",
+  "deadline": "dec-31",
+  "deadline_note": "The car must be owned and in business use at 31 Dec 2026.",
+  "who": "Businesses buying a passenger car (not a taxi, bus, lorry or other commercially licensed vehicle).",
+  "law": {
+    "ref": "ITA 1967 Schedule 3 para 2(2) (cited via PR 6/2015)",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/PR_6_2015.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/PR_6_2015.pdf",
+      "title": "LHDN Public Ruling No. 6/2015",
+      "quote": "QE for a vehicle that is not licensed for transportation of goods or passengers on a commercial basis is restricted to RM100,000 subject to the following conditions: (i) the vehicle is new; and (ii) the total cost of the vehicle does not exceed RM150,000. If the above conditions are not met, the QE is restricted to RM50,000.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/PR_6_2015.pdf",
+      "title": "LHDN Public Ruling No. 6/2015, meaning of new",
+      "quote": "“New” refers to a vehicle that has never been used and does not include used vehicle or reconditioned vehicle.",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Check the car's total cost and whether it is new.",
+    "Cap qualifying expenditure at RM100,000 or RM50,000.",
+    "Apply 20% initial and 20% annual allowance on the capped amount, apportioned for private use."
+  ],
+  "need": [
+    "Sale and purchase invoice",
+    "Registration card",
+    "Log of business vs private use"
+  ],
+  "watch_out": [
+    "A recond car or a new car costing over RM150,000 is capped at RM50,000.",
+    "On disposal, the sale price is scaled down in the same ratio as the cap."
+  ],
+  "efiling_field": "Working Sheet HK-1.2",
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": []
+}

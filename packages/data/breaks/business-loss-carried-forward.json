@@ -1,0 +1,53 @@
+{
+  "slug": "business-loss-carried-forward",
+  "name_en": "Unused business losses carried forward (10 years)",
+  "name_ms": "Kerugian perniagaan dibawa ke hadapan",
+  "summary": "Unused business losses carry forward and can only be set against future business income, for up to 10 consecutive years of assessment; any balance after that is lost. The same 10-year limit applies to individuals and companies.",
+  "topic": "self-employed",
+  "kind": "deduction",
+  "cap_rm": null,
+  "cap_basis": "none",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "filing",
+  "deadline_note": "Claimed in each Form B; track the year each loss arose.",
+  "who": "Any person with unabsorbed business losses.",
+  "law": {
+    "ref": "ITA 1967 s.43(2), s.44(5F)",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/20240521-akta-cukai-pendapatan-1967-akta-53.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20240521-akta-cukai-pendapatan-1967-akta-53.pdf",
+      "title": "Income Tax Act 1967 (Act 53), s.44(5F)",
+      "quote": "(5F) Notwithstanding subsection (4) or (5), the amount ascertained under either of those subsections for any relevant year shall only be deductible in accordance with subsection 43(2) for a period of ten consecutive years of assessment and that period commences immediately following the relevant year of assessment and any amount or balance of the amount which is not deductible at the end of that period shall be disregarded for the purposes of this Act.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/explanatorynotes_b2025_1.pdf",
+      "title": "Explanatory Notes Form B YA 2025, item B5",
+      "quote": "Business / partnership losses suffered in earlier year / years of assessment brought forward to the current year to be set off against business / partnership income.",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Keep a loss schedule showing each year's loss and how much has been used.",
+    "Each year, set brought-forward losses against business income first, oldest first.",
+    "Drop any amount older than 10 years."
+  ],
+  "need": [
+    "Loss schedule (Working Sheet HK-1.3)",
+    "Prior years' tax computations"
+  ],
+  "watch_out": [
+    "Brought-forward losses cannot reduce employment or rental (s.4(d)) income.",
+    "Item B5 is capped at the amount in B4 (business income)."
+  ],
+  "efiling_field": "Form B, item B5 (Business losses brought forward)",
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": [
+    "Transitional start year for the 10-year count (losses from YA 2018 and earlier) not re-checked."
+  ]
+}

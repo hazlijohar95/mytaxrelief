@@ -1,0 +1,8 @@
+{
+  "name": "@etr/web",
+  "type": "module",
+  "private": true,
+  "scripts": { "typecheck": "tsc --noEmit" },
+  "dependencies": { "@etr/data": "workspace:*", "@etr/design": "workspace:*" },
+  "devDependencies": { "@types/bun": "latest", "typescript": "^5" }
+}

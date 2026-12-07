@@ -1,0 +1,740 @@
+[
+  {
+    "slug": "self-relief",
+    "name_en": "Individual and dependent relatives relief",
+    "name_ms": "Individu dan saudara tanggungan",
+    "summary": "Every resident individual assessed in their own name gets an automatic RM9,000 relief.",
+    "topic": "family",
+    "kind": "relief",
+    "cap_rm": 9000,
+    "cap_basis": "per individual",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "filing",
+    "deadline_note": "Nothing to spend. Claim it when you file Form BE (by 30 April 2027) or Form B (by 30 June 2027) for YA 2026.",
+    "who": "Any individual resident in Malaysia for YA 2026 who has total income and is assessed in their own name.",
+    "law": {
+      "ref": "ITA 1967 s.46(1)(a)",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+        "title": "LHDN Public Ruling No. 5/2026, Taxation of a Resident Individual Part I (4 Nov 2026), para 6.1",
+        "quote": "Paragraph 46(1)(a) of the ITA provides that a deduction of RM9,000 is allowed to every individual who has total income and is assessed in his own name.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/en/individu/pelepasan-cukai/",
+        "title": "LHDN Tax Relief page, Year of Assessment 2025 table, item 1",
+        "quote": "Individual and dependent relatives | 9,000",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://ef.hasil.gov.my/eBE2026/Pdf/Nota_BE_e.pdf",
+        "title": "LHDN Explanatory Notes, Form BE Year of Assessment 2025, item G1",
+        "quote": "Relief of RM9,000 for an individual in respect of himself and his dependent relatives is granted automatically.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Confirm you are tax resident for 2026 (generally 182 days or more in Malaysia).",
+      "File Form BE or Form B; the RM9,000 is pre-filled in e-Filing."
+    ],
+    "need": [
+      "Nothing specific beyond proof of residence status if asked"
+    ],
+    "watch_out": [
+      "Non-residents get no personal reliefs.",
+      "If you elect joint assessment in your spouse's name, you have no income assessed in your own name, so only your spouse claims this relief."
+    ],
+    "efiling_field": "Form BE 2025 Part G item G1 (granted automatically; YA 2026 form not yet released)",
+    "ya2027": "Budget 2027 proposes raising this relief from RM9,000 to RM12,000 from YA 2027 (Budget 2027 tax measures, Appendix 2: 'it is proposed that the individual income tax relief for individual and dependent relatives be increased from RM9,000 to RM12,000. Effective Date: From the year of assessment 2027.' https://belanjawan.mof.gov.my/pdf/belanjawan2027/ucapan/tax-measures.pdf). This is a proposal until the Finance Bill is passed and gazetted.",
+    "confidence": "high",
+    "open_questions": [
+      "Form BE 2026 item number not confirmed (the YA 2026 form is not yet published); Form BE 2025 uses item G1.",
+      "Whether the Finance Bill carrying the Budget 2027 RM12,000 increase has been passed was not checked."
+    ]
+  },
+  {
+    "slug": "disabled-individual",
+    "name_en": "Disabled individual relief",
+    "name_ms": "Individu kurang upaya",
+    "summary": "A further RM7,000 relief on top of self relief if you are registered as a person with disability (OKU) with the Social Welfare Department.",
+    "topic": "family",
+    "kind": "relief",
+    "cap_rm": 7000,
+    "cap_basis": "per individual",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "filing",
+    "deadline_note": "Nothing to spend. You must hold Social Welfare Department (JKM/DSW) certification when you claim for YA 2026.",
+    "who": "A resident individual certified in writing by the Department of Social Welfare (JKM) as a disabled person.",
+    "law": {
+      "ref": "ITA 1967 s.46(1)(e)",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+        "title": "LHDN Public Ruling No. 5/2026, para 6.4",
+        "quote": "Paragraph 46(1)(e) of the ITA allows a further deduction of RM7,000 if the individual is a disabled person. ... An individual is eligible to claim this deduction if he is certified in writing by the DSW as a disabled person.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+        "title": "LHDN Public Ruling No. 5/2026, para 3.6 (definition)",
+        "quote": "“Disabled person” means any individual who has been officially certified in writing by the Department of Social Welfare (DSW) as a person with a disability.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/en/individu/pelepasan-cukai/",
+        "title": "LHDN Tax Relief page, Year of Assessment 2025 table, item 4",
+        "quote": "Disabled individual | 7,000",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967, updated text as at 1 January 2026, s.46(1)(e)",
+        "quote": "(e) a further seven thousand ringgit for that individual if he is a disabled person;",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Register with the Social Welfare Department (JKM) and get your OKU card if you have not.",
+      "Tick the disabled individual relief when filing; it is a fixed RM7,000."
+    ],
+    "need": [
+      "JKM certification / OKU card"
+    ],
+    "watch_out": [
+      "A medical letter alone is not enough; LHDN requires JKM certification.",
+      "This is in addition to the RM9,000 self relief, not a replacement."
+    ],
+    "efiling_field": "Form BE 2025 Part G item G4 (YA 2026 form not yet released)",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": [
+      "Budget 2027 tax measures (Appendices 1-9) propose no change to this relief for YA 2027."
+    ]
+  },
+  {
+    "slug": "spouse-relief",
+    "name_en": "Spouse relief / alimony to former wife",
+    "name_ms": "Suami / Isteri / Bayaran alimoni kepada bekas isteri",
+    "summary": "RM4,000 relief for a spouse with no income (or who elects joint assessment), or for court-ordered alimony paid to a former wife, capped at RM4,000 in total.",
+    "topic": "family",
+    "kind": "relief",
+    "cap_rm": 4000,
+    "cap_basis": "per individual",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "dec-31",
+    "deadline_note": "For spouse relief: the marriage and living-together test applies to the 2026 basis year. For alimony: only amounts actually paid in 2026 count, and the relief is limited to what you paid.",
+    "who": "Husband claiming for wife (s.47(1)): wife lives with him in the basis year and has no total income, or elects joint assessment. Wife claiming for husband (s.45A): husband has no source of income, no total income to aggregate, or elects joint assessment in the wife's name; only one wife can claim. Alimony: payments to a former wife that you are required by law to make (court order or formal agreement). Not available if the spouse's foreign-source gross income exceeds RM4,000 (unless the spouse is disabled).",
+    "law": {
+      "ref": "ITA 1967 s.47(1)-(3), s.47(5), s.45A",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+        "title": "LHDN Public Ruling No. 5/2026, para 6.18.1",
+        "quote": "Under subsection 47(1) of the ITA, an individual resident in Malaysia who has a wife living together with him in the basis year is entitled to claim a deduction for the wife of RM4,000 for that YA.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+        "title": "LHDN Public Ruling No. 5/2026, para 6.18.3-6.18.5",
+        "quote": "An individual is also entitled to claim a deduction for the wife if his wife has no total income - subsection 47(5) of the ITA. However, an individual is not allowed for this deduction if the wife is assessed separately. ... the amount of deduction allowed shall not exceed RM4,000 and this deduction is part of the wife’s deduction under subsection 47(1) of the ITA. ... Voluntary payments of alimony to a former wife under a mutual agreement without any formal agreement would not qualify for a deduction.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+        "title": "LHDN Public Ruling No. 5/2026, para 6.19.1 and 6.19.3",
+        "quote": "Section 45A of the ITA allows a wife a deduction of RM4,000 for her husband where he – (a) has no source of income; (b) has no total income that can be aggregated with that of his wife; or (c) elects for a combined assessment with his wife and tax is assessed in the name of the wife. The deduction can be allowed to one wife only even though the husband has more than one wife. ... Where a husband (other than a husband who is a disabled person) has an income that is derived from sources outside Malaysia and his gross income from those sources is more than the amount of deduction allowed for a husband, the wife is not eligible to claim the husband’s deduction.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/en/individu/pelepasan-cukai/",
+        "title": "LHDN Tax Relief page, Year of Assessment 2025 table, item 14",
+        "quote": "Husband / wife / payment of alimony to former wife | 4,000 (Restricted)",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Check your spouse had no total income in 2026, or agree to file jointly in your name.",
+      "If you pay alimony, total the amounts actually paid in 2026 under the court order or formal agreement.",
+      "Claim the spouse/alimony relief when filing; the combined claim is capped at RM4,000."
+    ],
+    "need": [
+      "Marriage certificate",
+      "Spouse's IC number",
+      "Court order or formal divorce agreement and proof of alimony payments (if claiming alimony)"
+    ],
+    "watch_out": [
+      "Spouse relief and alimony share one RM4,000 cap; you cannot claim RM4,000 for each.",
+      "Alimony relief is limited to the amount actually paid if it is below RM4,000.",
+      "Informal or voluntary alimony does not qualify.",
+      "If your spouse works and files separately, you cannot claim this relief.",
+      "If the spouse divorced or died during 2026, the full RM4,000 is still allowed for YA 2026."
+    ],
+    "efiling_field": "Form BE 2025 Part G item G14 (YA 2026 form not yet released)",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": [
+      "Budget 2027 tax measures (Appendices 1-9) propose no change to this relief for YA 2027."
+    ]
+  },
+  {
+    "slug": "disabled-spouse",
+    "name_en": "Disabled spouse relief",
+    "name_ms": "Suami / Isteri kurang upaya",
+    "summary": "A further RM6,000 on top of the RM4,000 spouse relief if your husband or wife is a registered disabled person.",
+    "topic": "family",
+    "kind": "relief",
+    "cap_rm": 6000,
+    "cap_basis": "per individual",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "filing",
+    "deadline_note": "Nothing to spend. Your spouse must be JKM-certified as disabled and you must qualify for spouse relief for YA 2026.",
+    "who": "A resident individual who is entitled to spouse relief (husband under s.47(1), wife under s.45A) where the spouse is a disabled person certified by the Department of Social Welfare (JKM). The foreign-income bar on spouse relief does not apply to a disabled spouse.",
+    "law": {
+      "ref": "ITA 1967 s.47(1)(b) and s.45A(1), as amended by Finance Act 2024 (Act 862) s.8 and s.11",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+        "title": "LHDN Public Ruling No. 5/2026, para 6.18.1 and 6.19.2",
+        "quote": "Further deduction of RM6,000 is given if the wife is a disabled person. ... A further deduction of RM6,000 is given if the husband is a disabled person.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967, online updated text as at 1 January 2026, s.45A(1) and s.47(1)(b)",
+        "quote": "a deduction of four thousand ringgit for the husband and a further six thousand ringgit if he is a disabled person ... (b) a further six thousand ringgit for the wife if she is a disabled person.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/en/individu/pelepasan-cukai/",
+        "title": "LHDN Tax Relief page, Year of Assessment 2025 table, item 15",
+        "quote": "Disabled husband / wife | 6,000",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Make sure your spouse is registered with JKM and has an OKU card.",
+      "Claim spouse relief (RM4,000) and the disabled spouse relief (RM6,000) together when filing."
+    ],
+    "need": [
+      "Spouse's JKM certification / OKU card",
+      "Marriage certificate"
+    ],
+    "watch_out": [
+      "You only get this if you also qualify for spouse relief, so it is lost if your spouse files separately with their own income.",
+      "Older copies of the ITA (for example the text as at 21 May 2024) still show RM5,000; Finance Act 2024 raised it to RM6,000 from YA 2025."
+    ],
+    "efiling_field": "Form BE 2025 Part G item G15 (YA 2026 form not yet released)",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": [
+      "Budget 2027 tax measures (Appendices 1-9) propose no change to this relief for YA 2027."
+    ]
+  },
+  {
+    "slug": "child-under-18",
+    "name_en": "Child relief: unmarried child under 18",
+    "name_ms": "Anak – Di bawah umur 18 tahun",
+    "summary": "RM2,000 for each unmarried child who was under 18 at any time in 2026 and whom you maintain.",
+    "topic": "family",
+    "kind": "relief",
+    "cap_rm": 2000,
+    "cap_basis": "per child",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "filing",
+    "deadline_note": "The age and maintenance tests apply to the 2026 basis year. Claim when filing for YA 2026.",
+    "who": "A resident individual who pays wholly or partly for the maintenance of an unmarried child (own, step-child or legally adopted) who was under 18 at any time in 2026. The child's own total income must not exceed the relief amount. If two or more people (for example divorced parents) are each entitled, each gets 50%.",
+    "law": {
+      "ref": "ITA 1967 s.48(1)(a), s.48(2)(a), s.48(4), s.48(5)",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+        "title": "LHDN Public Ruling No. 5/2026, para 6.20.1-6.20.2(a)",
+        "quote": "Section 48 of the ITA allows an individual to claim a deduction for a child provided that the — (a) individual must be resident in Malaysia; (b) individual pays wholly or in part for the maintenance of the child; and (c) the child must be unmarried. ... A deduction of RM2,000 for an unmarried child who at any time in the basis year is under the age of 18 years – paragraphs 48(1)(a) and 48(2)(a) of the ITA.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+        "title": "LHDN Public Ruling No. 5/2026, para 6.20.5 and 6.20.7",
+        "quote": "Where two or more individuals are entitled to claim a deduction for payments in respect of the same child, the deduction for the child to be allowed to each of the individuals is 50% of the allowable deduction – subsection 48(4) of the ITA. ... The deduction for child is not allowed to an individual or spouse if the child is in receipt of his own income which his total income exceeds the amount of deduction that would otherwise be allowed – subsection 48(5) of the ITA.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/en/individu/pelepasan-cukai/",
+        "title": "LHDN Tax Relief page, Year of Assessment 2025 table, item 16a",
+        "quote": "Each unmarried child and under the age of 18 years old | 2,000",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "List each unmarried child who was under 18 at any point in 2026.",
+      "If you and your spouse file separately, decide which of you claims each child (you can split children between you).",
+      "Enter each child's name and MyKad/MyKid number in the child relief section (Working Sheet HK-17)."
+    ],
+    "need": [
+      "Child's birth certificate or MyKid",
+      "Adoption papers for an adopted child"
+    ],
+    "watch_out": [
+      "Husband and wife filing separately cannot both claim the same child; the wife may elect to take the whole relief for a child.",
+      "Divorced parents who both maintain the child each get 50% (RM1,000), not RM2,000 each.",
+      "Scholarships are not counted as the child's income, but a part-time or online-selling income above the relief amount kills the claim."
+    ],
+    "efiling_field": "Form BE 2025 Part G item G16a, with Working Sheet HK-17 (YA 2026 form not yet released)",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": [
+      "Budget 2027 tax measures (Appendices 1-9) propose no change to this relief for YA 2027."
+    ]
+  },
+  {
+    "slug": "child-18-pre-university",
+    "name_en": "Child relief: 18 and over in full-time pre-university study",
+    "name_ms": "Anak yang belum berkahwin dan berumur 18 tahun dan ke atas dan menerima pendidikan sepenuh masa (peringkat A-Level, sijil, matrikulasi, persediaan atau pra-ijazah)",
+    "summary": "RM2,000 for each unmarried child aged 18 or over in full-time study below diploma level, such as A-Level, certificate, matriculation or foundation.",
+    "topic": "family",
+    "kind": "relief",
+    "cap_rm": 2000,
+    "cap_basis": "per child",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "filing",
+    "deadline_note": "The child must be in full-time instruction at any time in 2026. Claim when filing for YA 2026.",
+    "who": "A resident individual who maintains (or pays the instruction of) an unmarried child aged 18 or over who at any time in 2026 is in full-time instruction at a university, college, school or similar establishment, but who does not qualify for the RM8,000 higher-education rate. Same child-income and 50% sharing rules as the under-18 relief.",
+    "law": {
+      "ref": "ITA 1967 s.48(1)(b)-(c), s.48(2)(a)",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+        "title": "LHDN Public Ruling No. 5/2026, para 6.20.2(c)",
+        "quote": "A deduction of RM2,000 for an unmarried child who at any time in the basis year is receiving full-time instruction / serving under articles / indentures– paragraphs 48(1)(b) and (c), and 48(2)(a) of the ITA.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/en/individu/pelepasan-cukai/",
+        "title": "LHDN Tax Relief page, Year of Assessment 2025 table, item 16b",
+        "quote": "Each unmarried child of 18 years and above who is receiving full-time education (\"A-Level\", certificate, matriculation or preparatory courses). | 2,000",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Confirm the child is unmarried and enrolled full-time in 2026.",
+      "Claim RM2,000 per child under the 18-and-over studying item; do not also claim the RM8,000 rate for the same child."
+    ],
+    "need": [
+      "Proof of full-time enrolment (offer letter or student status letter)",
+      "Child's MyKad"
+    ],
+    "watch_out": [
+      "Matriculation, foundation, pre-degree and A-Level only get RM2,000, not RM8,000.",
+      "If the child moves on to a diploma or degree during 2026, check whether the RM8,000 rate applies instead; you claim one rate per child, not both."
+    ],
+    "efiling_field": "Form BE 2025 Part G item G16b(i), with Working Sheet HK-17 (YA 2026 form not yet released)",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": [
+      "Neither the PR nor the BE notes say which rate applies when a child moves from foundation to degree in the same year; the 'at any time in the basis year' wording suggests the RM8,000 rate, but this is not confirmed."
+    ]
+  },
+  {
+    "slug": "child-18-higher-education",
+    "name_en": "Child relief: 18 and over in higher education",
+    "name_ms": "Anak yang belum berkahwin dan berumur 18 tahun dan ke atas yang mengikuti pengajian tinggi sepenuh masa",
+    "summary": "RM8,000 (instead of RM2,000) for each unmarried child over 18 studying full-time for a diploma or higher in Malaysia, a degree or higher overseas, or serving articles/indentures in Malaysia.",
+    "topic": "family",
+    "kind": "relief",
+    "cap_rm": 8000,
+    "cap_basis": "per child",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "filing",
+    "deadline_note": "The child must be in qualifying full-time study at any time in 2026. Claim when filing for YA 2026.",
+    "who": "A resident individual who maintains an unmarried child over 18 who is (a) in full-time study at a university, college or similar higher-education establishment in Malaysia, excluding matriculation, pre-degree and A-Level; (b) serving under articles or indentures to qualify in a trade or profession in Malaysia; or (c) in full-time study outside Malaysia for a degree (including Master's or Doctorate) or equivalent. The course and institution must be approved by the relevant government authority. The child's own total income must not exceed RM8,000.",
+    "law": {
+      "ref": "ITA 1967 s.48(3)(a)(i) and s.48(3)(b)",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+        "title": "LHDN Public Ruling No. 5/2026, para 6.20.2(c)",
+        "quote": "A deduction of four times the amount of deduction for a child under paragraphs 48(1)(b) or (c) of the ITA which is RM8,000 (RM2,000 x 4) for an unmarried child who is over the age of 18 years – Paragraph 48(3) ITA : (i) receiving full-time instruction (not including matriculation course or pre-degree or A-Level) at a university, college, or other similar educational establishment in Malaysia; or (ii) serving under articles or indentures with a view to qualify in a trade or profession in Malaysia; or (iii) receiving full-time instruction outside Malaysia in respect of a degree (including a degree at Master’s or Doctorate level) or the equivalent of a degree.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/en/individu/pelepasan-cukai/",
+        "title": "LHDN Tax Relief page, Year of Assessment 2025 table, item 16b (second row)",
+        "quote": "Each unmarried child of 18 years and above that: 1. receiving further education in Malaysia in respect of an award of diploma or higher (excluding matriculation/ preparatory courses). 2. receiving further education outside Malaysia in respect of an award of degree or its equivalent (including Master or Doctorate). 3. the instruction and educational establishment shall be approved by the relevant government authority. | 8,000",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+        "title": "LHDN Public Ruling No. 5/2026, Example 53",
+        "quote": "Fariz and his wife are not entitled to claim a deduction for their child as Julia's total income for the YA 2026 exceeds the allowable deduction for that YA which is RM8,000.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Check the course and institution are recognised (MOHE / MQA for Malaysian programmes).",
+      "Check the child's own 2026 income does not exceed RM8,000 (scholarships do not count).",
+      "Claim RM8,000 for the child in the child relief section; this replaces the RM2,000 rate."
+    ],
+    "need": [
+      "Offer letter or student status letter for 2026",
+      "Proof the programme is a diploma or above (Malaysia) or degree or above (overseas)",
+      "Child's MyKad"
+    ],
+    "watch_out": [
+      "Overseas diplomas and foundation courses do not qualify for RM8,000; overseas study must be degree level or above.",
+      "If the child earns more than RM8,000 (part-time work, online selling), you lose the relief for that child entirely.",
+      "Divorced parents who both maintain the child each get 50%."
+    ],
+    "efiling_field": "Form BE 2025 Part G item G16b(ii), with Working Sheet HK-17 (YA 2026 form not yet released)",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "disabled-child",
+    "name_en": "Disabled child relief",
+    "name_ms": "Anak kurang upaya",
+    "summary": "RM8,000 for each unmarried disabled child you maintain, at any age and whether or not the child is studying.",
+    "topic": "family",
+    "kind": "relief",
+    "cap_rm": 8000,
+    "cap_basis": "per child",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "filing",
+    "deadline_note": "Nothing to spend beyond maintaining the child in 2026. Claim when filing for YA 2026.",
+    "who": "A resident individual who maintains an unmarried child proved to the Director General's satisfaction to be physically or mentally disabled (in practice, JKM certification). No age limit. This replaces, not adds to, the RM2,000 child relief for that child.",
+    "law": {
+      "ref": "ITA 1967 s.48(1)(d), s.48(2)(b), as amended by Finance Act 2024 (Act 862) s.12",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+        "title": "LHDN Public Ruling No. 5/2026, para 6.20.2(b)",
+        "quote": "A deduction of RM8,000 for an unmarried child who is physically or mentally disabled regardless of age and whether the child is receiving full-time instruction – paragraphs 48(1)(d) and 48(2)(b) of the ITA.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967, updated text as at 1 January 2026, s.48(2)(b)",
+        "quote": "(b) in respect of children falling under paragraph (1)(d), eight thousand ringgit for each child.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/en/individu/pelepasan-cukai/",
+        "title": "LHDN Tax Relief page, Year of Assessment 2025 table, item 16c",
+        "quote": "Disabled child | 8,000",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Register the child with JKM and get the OKU card.",
+      "Claim RM8,000 for the child under the disabled child item (not the RM2,000 item)."
+    ],
+    "need": [
+      "Child's JKM certification / OKU card",
+      "Child's birth certificate or MyKid"
+    ],
+    "watch_out": [
+      "Claim RM8,000 under the disabled child item instead of RM2,000; do not claim both for the same child.",
+      "The child must be unmarried.",
+      "Separate assessment: husband and wife cannot both claim the same child."
+    ],
+    "efiling_field": "Form BE 2025 Part G item G16c(i), with Working Sheet HK-17 (YA 2026 form not yet released)",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "disabled-child-higher-education",
+    "name_en": "Disabled child in higher education (additional relief)",
+    "name_ms": "Pelepasan tambahan bagi anak kurang upaya berumur 18 tahun dan ke atas yang mengikuti diploma ke atas di dalam Malaysia atau ijazah ke atas di luar Malaysia",
+    "summary": "A further RM8,000 on top of the RM8,000 disabled child relief (RM16,000 in total) for an unmarried disabled child over 18 in diploma-or-higher study in Malaysia or degree-or-higher study overseas.",
+    "topic": "family",
+    "kind": "relief",
+    "cap_rm": 8000,
+    "cap_basis": "per child",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "filing",
+    "deadline_note": "The child must be in qualifying full-time study at any time in 2026. Claim when filing for YA 2026.",
+    "who": "A resident individual entitled to the disabled child relief, where the unmarried disabled child is over 18 and is in full-time higher education in Malaysia (diploma or above, excluding matriculation, pre-degree and A-Level), serving under articles or indentures in Malaysia, or in full-time study outside Malaysia for a degree or above. Course and institution must be approved by the relevant government authority.",
+    "law": {
+      "ref": "ITA 1967 s.48(3)(a)(ii) and s.48(3)(b)",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967, updated text as at 1 January 2026, s.48(3)(a)(ii)",
+        "quote": "in the case where that individual is entitled under paragraph (1)(d) to a deduction, in addition to a deduction specified under paragraph (2)(b), a further deduction of eight thousand ringgit: Provided that in the case of a child who is receiving full-time instruction outside Malaysia, it shall be in respect of an award of degree (including a degree at Master or Doctorate level) or the equivalent of a degree.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+        "title": "LHDN Public Ruling No. 5/2026, para 6.20.4 (summary table)",
+        "quote": "A child who is disabled and is receiving full-time instruction in and outside Malaysia | 16,000",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/en/individu/pelepasan-cukai/",
+        "title": "LHDN Tax Relief page, Year of Assessment 2025 table, item 16c (second row)",
+        "quote": "Additional exemption of RM8,000 disable child age 18 years old and above, not married and pursuing diplomas or above qualification in Malaysia @ bachelor degree or above outside Malaysia in program and in Higher Education Institute that is accredited by related Government authorities | 8,000",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Confirm the child is JKM-registered, unmarried and in a qualifying full-time programme in 2026.",
+      "Claim the RM8,000 disabled child relief and the additional RM8,000 together for that child."
+    ],
+    "need": [
+      "Child's JKM certification / OKU card",
+      "Offer letter or student status letter",
+      "Proof the programme and institution are recognised"
+    ],
+    "watch_out": [
+      "Overseas study must be degree level or above; overseas diplomas do not qualify.",
+      "Matriculation, foundation, pre-degree and A-Level do not qualify for the additional RM8,000."
+    ],
+    "efiling_field": "Form BE 2025 Part G item G16c(ii), with Working Sheet HK-17 (YA 2026 form not yet released)",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": [
+      "PR 5/2026 para 6.20.2(b) describes the further RM8,000 as for study 'in or outside Malaysia (a degree including a degree at Master's or Doctorate level)', which reads as degree-only even in Malaysia. The ITA, Form BE notes and LHDN relief page allow diploma or above in Malaysia. This entry follows the ITA."
+    ]
+  },
+  {
+    "slug": "parent-medical",
+    "name_en": "Medical, dental, special needs and carer expenses for parents and grandparents",
+    "name_ms": "Perbelanjaan untuk ibu bapa dan datuk nenek",
+    "summary": "Up to RM8,000 a year for medical treatment, dental treatment, complete medical examination, special needs and carer costs you pay for your parents or grandparents.",
+    "topic": "family",
+    "kind": "relief",
+    "cap_rm": 8000,
+    "cap_basis": "per individual",
+    "rebate_rm": null,
+    "shares_limit_with": "parent-medical-8000",
+    "sub_limit_of": null,
+    "deadline": "dec-31",
+    "deadline_note": "Only amounts you actually pay in 2026 count for YA 2026.",
+    "who": "A resident individual who pays these expenses for natural parents (or foster parents if adopted) or grandparents (parents of your parents). The parents/grandparents must be resident in Malaysia, treatment and care must be provided in Malaysia, and a doctor registered with the Malaysian Medical Council (or dentist with the Malaysian Dental Council) must certify that their condition needs the treatment, examination, special needs or carer. The carer cannot be you, your spouse or your child.",
+    "law": {
+      "ref": "ITA 1967 s.46(1)(c)",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+        "title": "LHDN Public Ruling No. 5/2026, para 6.2.1-6.2.2",
+        "quote": "Paragraph 46(1)(c) of the ITA provides that a deduction up to a maximum of RM8,000 is allowed to an individual on the expenses incurred by him for the medical treatment, dental treatment, complete medical examination, special needs or carer for his parents and grandparents. ... Parents refer to natural parents or foster parents where the individual is an adopted child. Meanwhile, grandparents refer to the parents of an individual's parents.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+        "title": "LHDN Public Ruling No. 5/2026, para 6.2.4",
+        "quote": "(a) the carer for parents and grandparents shall not include that individual, his wife or her husband, or the child of the individual; (b) the parents and grandparents shall be residents of Malaysia; (c) the medical treatment, dental treatment, complete medical examination and care services are provided in Malaysia; and (d) the medical practitioner or dental practitioner is registered with the Malaysian Medical Council or Malaysian Dental Council.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+        "title": "LHDN Public Ruling No. 5/2026, para 6.2.3(a)",
+        "quote": "Foreign-hired carers are required to possess valid visas or special work permits for the care of the parents and grandparents of the individual. Salaries paid to carers to take care of parents and grandparents who are physically and mentally healthy do not qualify for this deduction.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967, updated text as at 1 January 2026, s.46(1)(c)",
+        "quote": "an amount limited to a maximum of eight thousand ringgit in respect of medical treatment, dental treatment, complete medical examination, special needs or carer expenses expended in that basis year by that individual for his parents or grandparents and the claim is evidenced by certification of a medical practitioner or dental practitioner that the conditions of the parents or grandparents require medical treatment, dental treatment, complete medical examination, special needs or carer",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/en/individu/pelepasan-cukai/",
+        "title": "LHDN Tax Relief page, Year of Assessment 2025 table, item 2",
+        "quote": "Expenses for parents and grandparents: 1. Medical treatment, dental treatment, special needs and carer expenses(Medical condition certified by medical practitioner) 2. Complete medical examination (Restricted to RM1,000) | 8,000 (Restricted)",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://belanjawan.mof.gov.my/pdf/belanjawan2027/ucapan/tax-measures.pdf",
+        "title": "Budget 2027 tax measures, Appendix 3",
+        "quote": "it is proposed that the expenses for the care of parents and grandparents at home, day care centres and residential care centres be revised to cover all types of care expenses and not limited to medical care. The tax relief claim must be supported with a written declaration from the carer (excluding self, spouse or children) or a copy of the carer’s work permit together with receipts without requiring any verification from a registered medical practitioner. Effective Date From the year of assessment 2027.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Get a letter from an MMC-registered doctor (or MDC-registered dentist) confirming your parent's or grandparent's condition needs the treatment, examination, special needs item or carer.",
+      "Pay the bills yourself and keep official receipts in your name where possible.",
+      "For a carer, keep the carer's written certification or receipts, or the foreign carer's work permit.",
+      "Add up 2026 spending; claim up to RM8,000 (complete medical examination and vaccination capped at RM1,000 inside that)."
+    ],
+    "need": [
+      "Medical practitioner's certification of the parent's/grandparent's condition",
+      "Official receipts for treatment, dental work, special needs items",
+      "Carer's written certification, receipts or work permit",
+      "Proof of relationship (your birth certificate; your parent's for grandparents)"
+    ],
+    "watch_out": [
+      "Treatment or care outside Malaysia does not count.",
+      "Paying yourself, your spouse or your own child as carer does not qualify.",
+      "Carer salaries for healthy parents do not qualify.",
+      "The RM8,000 cap is per taxpayer, not per parent."
+    ],
+    "efiling_field": "Form BE 2025 Part G item G2 (YA 2026 form not yet released)",
+    "ya2027": "Budget 2027 proposes that, from YA 2027, care expenses for parents and grandparents at home, day care centres and residential care centres cover all types of care, not only medical care, and that carer claims need only the carer's written declaration or work permit plus receipts, without certification from a registered medical practitioner (Budget 2027 tax measures, Appendix 3). No change to the RM8,000 cap was proposed. This is a proposal until the Finance Bill is passed.",
+    "confidence": "high",
+    "open_questions": [
+      "Neither the ITA nor PR 5/2026 says how siblings split this relief when they share the cost of the same parent; each sibling appears to claim what they paid, up to their own RM8,000, but this is not stated."
+    ]
+  },
+  {
+    "slug": "parent-medical-exam",
+    "name_en": "Complete medical examination and vaccination for parents and grandparents",
+    "name_ms": "Pemeriksaan perubatan penuh (termasuk pemvaksinan) untuk ibu bapa dan datuk nenek",
+    "summary": "Up to RM1,000 of the RM8,000 parent relief can be complete medical examinations, including vaccinations with NPRA-registered vaccines.",
+    "topic": "family",
+    "kind": "relief",
+    "cap_rm": 1000,
+    "cap_basis": "per individual",
+    "rebate_rm": null,
+    "shares_limit_with": "parent-medical-8000",
+    "sub_limit_of": "parent-medical",
+    "deadline": "dec-31",
+    "deadline_note": "Only examinations and vaccinations paid for in 2026 count for YA 2026.",
+    "who": "Same conditions as the parent medical relief: parents/grandparents resident in Malaysia, examination done in Malaysia, MMC-registered doctor. From YA 2026, vaccinations count only if the vaccine is registered with the National Pharmaceutical Regulatory Agency (NPRA).",
+    "law": {
+      "ref": "ITA 1967 s.46(1)(c), proviso (ca) and (e), as amended by Finance Act 2025 (Act 874) s.6(a)(i)",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+        "title": "LHDN Public Ruling No. 5/2026, para 6.2.3(c)",
+        "quote": "complete medical examination for parents and grandparents including vaccination is limited to RM1,000. From YA 2026, the scope of vaccinations that are eligible for tax deduction must be vaccines that are registered and approved for use by the National Pharmaceutical Regulatory Agency (NPRA), Ministry of Health Malaysia (MOH).",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967, updated text as at 1 January 2026, s.46(1)(c) proviso (ca) and (e)",
+        "quote": "(ca) “complete medical examination” shall include any vaccination of a vaccine registered with the National Pharmaceutical Regulatory Agency; ... (e) the deduction for the complete medical examination shall be subject to a maximum amount of one thousand ringgit;",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+        "title": "LHDN Public Ruling No. 5/2026, Example 3",
+        "quote": "Vaccination of parents and grandparents 2,800 1,000 (Restricted to)",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Book the check-up or vaccination at a clinic in Malaysia.",
+      "Keep the official receipt and, for vaccines, the vaccine name.",
+      "Claim up to RM1,000 as part of the parent relief."
+    ],
+    "need": [
+      "Official receipt",
+      "Medical practitioner's certification",
+      "Vaccine name/registration if claiming a vaccination"
+    ],
+    "watch_out": [
+      "This is inside the RM8,000 cap, not on top of it.",
+      "It is separate from the RM1,000 medical examination limit for yourself, spouse and children under the medical expenses relief."
+    ],
+    "efiling_field": "Form BE 2025 Part G item G2 (YA 2026 form not yet released)",
+    "ya2027": "Budget 2027 Appendix 3 lists 'Full medical examination and vaccinations limited to RM1,000' as the current position and proposes no change to this sub-limit; the wider parent-care change is described under parent-medical.",
+    "confidence": "high",
+    "open_questions": [
+      "The Form BE 2025 notes say medical examination must be 'evidenced by a medical practitioner ... certifying that the medical condition of parents or grandparents requires ... complete medical examination'. It is unclear in practice whether LHDN asks for a doctor's letter for a routine check-up or vaccination."
+    ]
+  },
+  {
+    "slug": "disability-equipment",
+    "name_en": "Basic supporting equipment for a disabled person",
+    "name_ms": "Peralatan sokongan asas untuk kegunaan sendiri, suami / isteri, anak atau ibu bapa yang kurang upaya",
+    "summary": "Up to RM6,000 for buying necessary basic supporting equipment, such as a wheelchair or hearing aid, for yourself, your spouse, child or parent who is a registered disabled person.",
+    "topic": "family",
+    "kind": "relief",
+    "cap_rm": 6000,
+    "cap_basis": "per individual",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "dec-31",
+    "deadline_note": "The equipment must be bought (paid for) in 2026 to count for YA 2026.",
+    "who": "A resident individual who buys necessary basic supporting equipment for their own use (if disabled) or for a disabled spouse, child or parent. The disabled user must be registered with the Department of Social Welfare (JKM). Under joint assessment, or where a spouse has no total income, the spouse's spending is deemed spent by the spouse who is assessed.",
+    "law": {
+      "ref": "ITA 1967 s.46(1)(d), s.46(3)",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+        "title": "LHDN Public Ruling No. 5/2026, para 6.3.1-6.3.2",
+        "quote": "Paragraph 46(1)(d) of the ITA provides that a deduction of up to RM6,000 is allowed to the individual or spouse who has incurred the expenditure for the purchase of any necessary basic supporting equipment for the use by : (a) the individual, if he or she is a disabled person; (b) the spouse, if he or she is a disabled person; (c) his or her child, if the child is a disabled person; or (d) his or her parent, who is a disabled person. Basic supporting equipment includes a hemodialysis machine, wheelchair, artificial legs, and hearing aids but excludes spectacles and optical lenses. The purchase of basic supporting equipment for disabled persons not registered with the DSW is not allowed as deductions.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/en/individu/pelepasan-cukai/",
+        "title": "LHDN Tax Relief page, Year of Assessment 2025 table, item 3",
+        "quote": "Purchase of basic supporting equipment for disabled self, spouse, child or parent | 6,000 (Restricted)",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967, updated text as at 1 January 2026, s.46(3)",
+        "quote": "For the purposes of paragraphs (1)(d), (g), (h), (ha), (k), (p), (r), (s), (sa), (t) and (u) any amount expended by the wife or the husband in the year of assessment— (a) where subsection 45(2) applies, shall be deemed to have been expended by the husband of the wife who elects or by the wife of the husband who elects",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Make sure the person using the equipment is registered with JKM.",
+      "Buy the equipment and keep the receipt.",
+      "Claim up to RM6,000 for 2026 purchases."
+    ],
+    "need": [
+      "Receipt for the equipment",
+      "JKM certification / OKU card of the user"
+    ],
+    "watch_out": [
+      "Spectacles and optical lenses are excluded.",
+      "No relief if the user is not registered with JKM, even if clearly disabled (PR 5/2026 Example 4).",
+      "Grandparents are not listed; only self, spouse, child or parent."
+    ],
+    "efiling_field": "Form BE 2025 Part G item G3 (YA 2026 form not yet released)",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": [
+      "Budget 2027 tax measures propose no change to this relief.",
+      "No official exhaustive list of 'basic supporting equipment' was found; PR 5/2026 gives examples only."
+    ]
+  }
+]

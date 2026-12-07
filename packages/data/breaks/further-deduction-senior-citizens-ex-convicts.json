@@ -1,0 +1,61 @@
+{
+  "slug": "further-deduction-senior-citizens-ex-convicts",
+  "name_en": "Further deduction for hiring senior citizens, ex-convicts and other vulnerable persons",
+  "name_ms": "Potongan tambahan mengambil bekerja warga emas, bekas banduan dan golongan rentan",
+  "summary": "Employers get a further deduction for hiring senior citizens aged 60+ earning up to RM4,000 a month, and ex-convicts, parolees, former drug dependants and similar groups; Budget 2026 extended both to YA 2026 to 2030.",
+  "topic": "self-employed",
+  "kind": "deduction",
+  "cap_rm": null,
+  "cap_basis": "none",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "dec-31",
+  "deadline_note": "Remuneration paid in the 2026 basis period counts for YA 2026.",
+  "who": "Employers. For senior citizens: employee 60 or older, full-time, monthly pay not over RM4,000, not the employer and no family relationship with the employer.",
+  "law": {
+    "ref": "Income Tax (Deduction for Employment of Senior Citizen, Ex-Convict, Parolee, Supervised Person and Ex-Drug Dependant) Rules [P.U.(A) 164/2019 as amended]; Budget 2026 Appendices 33-34",
+    "url": "https://belanjawan.mof.gov.my/pdf/belanjawan2026/ucapan/tax-measures.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://belanjawan.mof.gov.my/pdf/belanjawan2026/ucapan/tax-measures.pdf",
+      "title": "Budget 2026 Tax Measures, Appendix 34",
+      "quote": "further tax deduction was given to employers hiring senior citizens aged 60 years and above, subject to the following conditions: i. the employee is hired on a full-time basis; ii. the employee’s monthly remuneration does not exceed RM4,000; iii. the employer and employee are not the same individual; and iv. the employee has no familial relationship with the employer. ... it is proposed further tax deduction for employers hiring senior citizens be extended for 5 years. Effective Date For the year of assessment 2026 to 2030.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://belanjawan.mof.gov.my/pdf/belanjawan2026/ucapan/tax-measures.pdf",
+      "title": "Budget 2026 Tax Measures, Appendix 33",
+      "quote": "extended to Prisoners Released on Licence under Prisons Act 1995 as well as drug / substance dependants and misusers undergoing treatment and rehabilitation ... and ii. this incentive be given for 5 years. Effective Date From the year of assessment 2026 to 2030.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://ef.hasil.gov.my/etftp2021/temp/kodtuntutanENG.pdf",
+      "title": "LHDN Appendix D Claim Codes (2021)",
+      "quote": "225 Deduction for employment of senior citizen, ex-convict, parolee, P.U. (A) 47/2021 Employer supervised person and ex-drug dependant YA 2019 - YA 2025 [Amendments to P.U. (A) 164/2019]",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Check the employee meets the group and pay conditions.",
+    "Keep proof of status (IC for age, prison or AADK documents).",
+    "Claim under claim code 225."
+  ],
+  "need": [
+    "Employment contract",
+    "Payroll records",
+    "Proof of status"
+  ],
+  "watch_out": [
+    "Family members do not qualify.",
+    "Extension to YA 2026-2030 is from the Budget; confirm the amending rules are gazetted."
+  ],
+  "efiling_field": "Claim code 225 (further deductions)",
+  "ya2027": "Already extended to YA 2030 by Budget 2026. No Budget 2027 change found.",
+  "confidence": "medium",
+  "open_questions": [
+    "Gazette extending P.U.(A) 164/2019 to YA 2026-2030 not located.",
+    "The further deduction amount (e.g. 100% of remuneration) not confirmed from the rules."
+  ]
+}

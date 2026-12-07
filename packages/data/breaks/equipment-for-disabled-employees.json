@@ -1,0 +1,45 @@
+{
+  "slug": "equipment-for-disabled-employees",
+  "name_en": "Equipment and renovation for disabled employees",
+  "name_ms": "Potongan peralatan dan ubah suai premis untuk pekerja kurang upaya",
+  "summary": "Spending on equipment, or on altering or renovating premises, needed to help a disabled employee do their work is deductible in full, including amounts that would otherwise be capital.",
+  "topic": "self-employed",
+  "kind": "deduction",
+  "cap_rm": null,
+  "cap_basis": "none",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "dec-31",
+  "deadline_note": "Expenditure incurred in the 2026 basis period counts for YA 2026.",
+  "who": "Any business that employs a disabled person.",
+  "law": {
+    "ref": "ITA 1967 s.34(6)(e)",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/20240521-akta-cukai-pendapatan-1967-akta-53.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20240521-akta-cukai-pendapatan-1967-akta-53.pdf",
+      "title": "Income Tax Act 1967 (Act 53), s.34(6)(e)",
+      "quote": "(e) an amount equal to the amount of expenditure incurred by the relevant person in the relevant period on the provision of any equipment, or on the alteration or renovation of premises, necessary to assist any disabled person employed by him in the production of gross income of his from the business;",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Keep records showing the employee is disabled and the equipment or works were needed for them.",
+    "Claim the cost as a special deduction (claim code 101 in LHDN's claim code list)."
+  ],
+  "need": [
+    "Employee's OKU card or JKM registration",
+    "Invoices for equipment or renovation"
+  ],
+  "watch_out": [
+    "Do not also claim capital allowances on the same cost."
+  ],
+  "efiling_field": "Claim code 101 (Appendix D claim codes, ITA s.34(6)(e)); field placement on Form B not confirmed",
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": [
+    "Current YA 2026 claim code list not located; code 101 is from LHDN's 2021 list."
+  ]
+}

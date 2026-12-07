@@ -1,0 +1,52 @@
+{
+  "slug": "aca-ict-equipment-standard",
+  "name_en": "ICT equipment allowance (3-year write-off)",
+  "name_ms": "Elaun modal dipercepatkan peralatan ICT",
+  "summary": "A resident buying ICT equipment or software for business can claim 40% initial plus 20% annual allowance, writing it off over three years.",
+  "topic": "self-employed",
+  "kind": "incentive",
+  "cap_rm": null,
+  "cap_basis": "none",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": "capital-allowance-plant-machinery",
+  "deadline": "dec-31",
+  "deadline_note": "Asset must be owned and in use for the business by 31 Dec 2026.",
+  "who": "A person resident in Malaysia who buys listed ICT equipment (computers, printers, scanners, network gear, software packages) for business use, and has not claimed another incentive on it.",
+  "law": {
+    "ref": "Income Tax (Accelerated Capital Allowance) (Information and Communication Technology Equipment) Rules 2024 [P.U.(A) 328/2024]",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Public-Consultation-Accelerated-Capital-Allowance.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Public-Consultation-Accelerated-Capital-Allowance.pdf",
+      "title": "LHDN draft Public Ruling on Accelerated Capital Allowance (public consultation 2026), para 7.8",
+      "quote": "ACA is granted at the rate of 40% for IA and 20% for AA. 7.8.5 This ITR is effective from the YA 2024 and applies on QE incurred by a resident in Malaysia in the basis period for a year of assessment for – (a) Purchase of any “information and communication technology equipment”",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://belanjawan.mof.gov.my/pdf/belanjawan2026/ucapan/tax-measures.pdf",
+      "title": "Budget 2026 Tax Measures, Appendix 21 (Current Position)",
+      "quote": "ICT Equipment and Computer Software 40 20",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Check the item is on the ICT list in the rules.",
+    "Claim 40% IA and 20% AA in the first year, then 20% AA each year until written off."
+  ],
+  "need": [
+    "Invoices",
+    "Asset register"
+  ],
+  "watch_out": [
+    "Not claimable if you already claimed another incentive (e.g. reinvestment allowance, other ACA) on the same item.",
+    "Items of RM2,000 or less may be better claimed as small value assets."
+  ],
+  "efiling_field": "Working Sheet HK-1.2",
+  "ya2027": null,
+  "confidence": "medium",
+  "open_questions": [
+    "Source is a draft Public Ruling issued for consultation; P.U.(A) 328/2024 itself was not read."
+  ]
+}

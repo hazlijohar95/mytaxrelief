@@ -1,0 +1,65 @@
+{
+  "slug": "rental-income-deductible-expenses",
+  "name_en": "Rental income: expenses you can deduct",
+  "name_ms": "Pendapatan sewa: perbelanjaan yang boleh ditolak",
+  "summary": "If you let a property without providing comprehensive maintenance services, rent is non-business income and you can deduct assessment, quit rent, loan interest, fire insurance, rent collection and renewal costs, and ordinary repairs.",
+  "topic": "investing",
+  "kind": "deduction",
+  "cap_rm": null,
+  "cap_basis": "none",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "dec-31",
+  "deadline_note": "Expenses for 2026 count against 2026 rent.",
+  "who": "Individuals who rent out houses, condos, shops or land under s.4(d) (no comprehensive, active maintenance services).",
+  "law": {
+    "ref": "ITA 1967 s.4(d), s.33(1); LHDN PR 12/2018",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/PR_12_2018.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/PR_12_2018.pdf",
+      "title": "LHDN Public Ruling No. 12/2018, Income from Letting of Real Property, para 8.2",
+      "quote": "Examples of direct expenses which are deductible from gross income of letting of real property are as follows: (a) Assessment and quit rent ... (b) Interest on loan Interest paid on loan taken to finance the purchase of real property which is rented out. (c) Fire insurance premium ... (d) Expense on rent collection Rent collection fee and legal expense incurred to enforce rent collection. (e) Expense on rent renewal Expense incurred to renew tenancy or to change tenant. (f) Expense on repair Expense on ordinary repair to maintain the real property in its existing state.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/PR_12_2018.pdf",
+      "title": "LHDN Public Ruling No. 12/2018, para 8.3",
+      "quote": "Examples of such expense are cost to obtain the first tenant such as advertising cost, legal cost to prepare rental agreement, stamp duty and commission for real property agent.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/PR_12_2018.pdf",
+      "title": "LHDN Public Ruling No. 12/2018, para 8.4.1",
+      "quote": "if the period the real property is not rented out occurs after it has been let out and it is clear that it is ready to be let out, then expenses during that period are allowable",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Total the rent received in 2026 for each property.",
+    "Deduct assessment, quit rent, loan interest, fire insurance and ordinary repairs for the let period.",
+    "Apportion expenses for months before the property was first let.",
+    "Declare the net rental income on Form BE or Form B."
+  ],
+  "need": [
+    "Tenancy agreement (stamped)",
+    "Rent records",
+    "Assessment and quit rent bills",
+    "Loan interest statement",
+    "Repair receipts"
+  ],
+  "watch_out": [
+    "Costs to get the first tenant (agent commission, stamp duty, legal fees, ads) are not deductible.",
+    "Renovations and upgrades are capital, not repairs.",
+    "No capital allowances on furniture for s.4(d) letting; allowances apply only when letting is a business (PR 12/2018 para 10.1)."
+  ],
+  "efiling_field": "Form BE/B: Rents from sources in Malaysia (item B9 on Form B YA 2025)",
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": [
+    "PR 12/2018 is the 2018 edition; a newer edition was not found.",
+    "Treatment of furniture replacement for s.4(d) letting not confirmed in the primary text read."
+  ]
+}

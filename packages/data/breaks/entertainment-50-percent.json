@@ -1,0 +1,51 @@
+{
+  "slug": "entertainment-50-percent",
+  "name_en": "Entertainment expenses: 50% limit",
+  "name_ms": "Perbelanjaan hiburan: had 50%",
+  "summary": "Only 50% of business entertainment (client meals, hospitality) is deductible, unless the expense falls in one of the listed exceptions such as staff entertainment or promotional samples, which stay 100% deductible.",
+  "topic": "self-employed",
+  "kind": "rule",
+  "cap_rm": null,
+  "cap_basis": "none",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "dec-31",
+  "deadline_note": "The expense must be incurred in the 2026 basis period.",
+  "who": "Any person with business income who spends on entertainment in connection with the business.",
+  "law": {
+    "ref": "ITA 1967 s.39(1)(l) and s.18 (definition of entertainment)",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/20240521-akta-cukai-pendapatan-1967-akta-53.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20240521-akta-cukai-pendapatan-1967-akta-53.pdf",
+      "title": "Income Tax Act 1967 (Act 53), s.39(1)(l)",
+      "quote": "(l) a sum equal to fifty percent of any expenses incurred in the provision of entertainment including any sums paid to an employee of that person for the purpose of defraying expenses incurred by that employee in the provision of entertainment: Provided that this paragraph shall not apply to the following expenses: (i) the provision of entertainment to his employees except where such provision is incidental to the provision of entertainment for others;",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20240521-akta-cukai-pendapatan-1967-akta-53.pdf",
+      "title": "Income Tax Act 1967 (Act 53), s.39(1)(l) further provisos",
+      "quote": "(iv) the provision of promotional samples of products of the business of that person; (v) the provision of entertainment for cultural or sporting events open to members of the public, wholly to promote the business of that person; (vi) the provision of promotional gifts within Malaysia consisting of articles incorporating a conspicuous advertisement or logo of the business; or (vii) the provision of entertainment which is related wholly to sales arising from the business of that person;",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Tag each entertainment expense as client, staff, promotional gift with logo, sample, or sales-related.",
+    "Deduct 100% of items that fall within the provisos.",
+    "Deduct 50% of the rest and add back the other 50%."
+  ],
+  "need": [
+    "Receipts showing who was entertained and why",
+    "Photos or samples of logo gifts"
+  ],
+  "watch_out": [
+    "Entertainment includes food, drink, recreation, hospitality and related travel or accommodation (s.18).",
+    "A staff dinner where clients also attend is no longer purely staff entertainment; the client share is restricted."
+  ],
+  "efiling_field": "Not entered directly; add back 50% in Working Sheet HK-1",
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": []
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "business-loss-current-year",
+  "name_en": "Business loss set against other income in the same year",
+  "name_ms": "Kerugian perniagaan tahun semasa",
+  "summary": "A loss from your business in 2026 can be deducted from your total income for YA 2026, including salary, rental and other income.",
+  "topic": "self-employed",
+  "kind": "deduction",
+  "cap_rm": null,
+  "cap_basis": "none",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "filing",
+  "deadline_note": "Claimed in the YA 2026 Form B, due 30 June 2027.",
+  "who": "Individuals with an adjusted loss from a business source.",
+  "law": {
+    "ref": "ITA 1967 s.44(2)",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/20240521-akta-cukai-pendapatan-1967-akta-53.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20240521-akta-cukai-pendapatan-1967-akta-53.pdf",
+      "title": "Income Tax Act 1967 (Act 53), s.44(2)",
+      "quote": "there shall be deducted pursuant to this subsection from the aggregate income of the relevant person for the relevant year the amount of any adjusted loss from a source of his for the basis period for the relevant year",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/explanatorynotes_b2025_1.pdf",
+      "title": "Explanatory Notes Form B YA 2025, item B15",
+      "quote": "Current year business / partnership losses can be deducted from the same year’s aggregate income.",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Compute the business loss in Working Sheet HK-1.3.",
+    "Enter it in the current year business loss field.",
+    "Any unused loss carries forward (see next entry)."
+  ],
+  "need": [
+    "Income statement",
+    "Tax computation"
+  ],
+  "watch_out": [
+    "A loss from non-business letting (s.4(d)) cannot be set off or carried forward (PR 12/2018)."
+  ],
+  "efiling_field": "Form B, item B15 (Current year business losses)",
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": []
+}

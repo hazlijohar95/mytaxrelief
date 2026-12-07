@@ -1,0 +1,44 @@
+{
+  "slug": "rpgt-individual-exemption-10k-or-10pct",
+  "name_en": "RPGT: exemption of RM10,000 or 10% of the gain",
+  "name_ms": "Pengecualian CKHT: RM10,000 atau 10% keuntungan",
+  "summary": "When an individual sells property, RM10,000 or 10% of the chargeable gain, whichever is higher, is exempt from RPGT on each disposal.",
+  "topic": "investing",
+  "kind": "exemption",
+  "cap_rm": null,
+  "cap_basis": "none",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "other",
+  "deadline_note": "Applied on each disposal; RPGT form due within 60 days of disposal.",
+  "who": "Individuals only. If you sell only part of your share, the RM10,000 is scaled by the proportion sold.",
+  "law": {
+    "ref": "RPGT Act 1976 Schedule 4 para 2",
+    "url": "https://www.hasil.gov.my/ckht/pengecualian/"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/ckht/pengecualian/",
+      "title": "LHDN, CKHT: Pengecualian (updated 22/06/2026)",
+      "quote": "Pengecualian perenggan 2 Jadual 4 hanya dinikmati oleh individu dan diberi seperti berikut: Pelupusan keseluruhan bahagian milik individu Pengecualian adalah sebanyak RM10,000 atau 10% daripada keuntungan yang boleh dikenakan cukai, yang mana lebih tinggi.",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Compute the chargeable gain (disposal price minus acquisition price and allowable costs).",
+    "Deduct the higher of RM10,000 or 10% of the gain.",
+    "Apply the rate for your holding period."
+  ],
+  "need": [
+    "Sale and purchase agreements (buy and sell)",
+    "Receipts for renovations and legal fees"
+  ],
+  "watch_out": [
+    "Partial disposals get a proportionate RM10,000."
+  ],
+  "efiling_field": "Form CKHT 1A (via e-CKHT, MyTax)",
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": []
+}

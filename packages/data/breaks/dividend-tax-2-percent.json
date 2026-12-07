@@ -1,0 +1,53 @@
+{
+  "slug": "dividend-tax-2-percent",
+  "name_en": "Dividend tax: 2% on Malaysian dividends above RM100,000",
+  "name_ms": "Cukai dividen 2%",
+  "summary": "Dividends from Malaysian companies are exempt up to RM100,000 a year; the part above RM100,000 is taxed at 2% on the related chargeable income.",
+  "topic": "investing",
+  "kind": "rule",
+  "cap_rm": 100000,
+  "cap_basis": "per individual",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "filing",
+  "deadline_note": "Declared in the YA 2026 return.",
+  "who": "Resident and non-resident individual shareholders, including those holding through nominees, receiving dividends from listed or unlisted Malaysian companies.",
+  "law": {
+    "ref": "ITA 1967 Schedule 1 Part XXII; Income Tax Rules (Determination of Individual Taxable Income Regarding Dividends) 2025 [P.U.(A) 148/2025]",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/explanatorynotes_b2025_1.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/explanatorynotes_b2025_1.pdf",
+      "title": "Explanatory Notes Form B YA 2025, item B8",
+      "quote": "(i) Dividend income received by individual shareholders from income paid, credited or distributed from company profits covering listed shares and unlisted shares in Malaysia. Dividend income includes payments in monetary or other forms; (ii) Individual shareholders consist of resident and non-resident individuals; and (iii) Individuals who hold shares through nomination. The imposition of tax on individuals for dividend income exceeding RM100,000 is at a rate of 2% on taxable income related to dividend income under Part XXII Schedule 1 of the ITA.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/explanatorynotes_b2025_1.pdf",
+      "title": "Explanatory Notes Form B YA 2025, item B8 example",
+      "quote": "The amount of RM100,000 should be deducted from the dividend statutory income.",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Add up dividends received in 2026 from Malaysian companies.",
+    "If over RM100,000, report the excess as dividend statutory income.",
+    "If filing jointly, enter your spouse's dividend income in the joint-assessment fields."
+  ],
+  "need": [
+    "Dividend vouchers",
+    "CDS statements"
+  ],
+  "watch_out": [
+    "The RM100,000 applies per individual.",
+    "Reliefs reduce the dividend chargeable income proportionately under P.U.(A) 148/2025."
+  ],
+  "efiling_field": "Form B/BE item B8 (statutory income from dividends); B22a/B22b for joint assessment",
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": [
+    "Which payouts are excluded (e.g. ASNB, unit trust distributions, exempt-account dividends) was not confirmed from a primary source."
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "slug": "capital-allowance-plant-machinery",
+  "name_en": "Capital allowances on business assets",
+  "name_ms": "Elaun modal",
+  "summary": "Instead of depreciation, claim an initial allowance of 20% plus an annual allowance of 20% (vehicles, heavy machinery), 14% (plant and machinery) or 10% (other assets such as furniture and office equipment); ICT equipment and software get 40% initial plus 20% annual.",
+  "topic": "self-employed",
+  "kind": "deduction",
+  "cap_rm": null,
+  "cap_basis": "none",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "dec-31",
+  "deadline_note": "You must own the asset and have it in use for the business at the end of the basis period (31 Dec 2026) to claim for YA 2026.",
+  "who": "Any person carrying on a business who incurs capital expenditure on plant or machinery used in the business, including sole proprietors and partners.",
+  "law": {
+    "ref": "ITA 1967 s.42 and Schedule 3; Income Tax (Qualifying Plant Annual Allowances) Rules",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/20240521-akta-cukai-pendapatan-1967-akta-53.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://belanjawan.mof.gov.my/pdf/belanjawan2026/ucapan/tax-measures.pdf",
+      "title": "Budget 2026 Tax Measures, Appendix 21 (Current Position)",
+      "quote": "Companies are allowed to claim capital allowance on qualifying capital expenditure incurred for business purposes under Schedule 3, Income Tax Act 1967 as follows: Types of Assets Initial Allowance (%) Annual Allowance (%) Motor Vehicle, Heavy Machinery 20 20 Plant and General Machinery 20 14 Others 20 10 ICT Equipment and Computer Software 40 20",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/PR_6_2015.pdf",
+      "title": "LHDN Public Ruling No. 6/2015, Qualifying Expenditure and Computation of Capital Allowances (worked examples)",
+      "quote": "IA (RM500,000 X 20%) 100,000 AA (RM500,000 X 14%) 70,000 170,000",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/explanatorynotes_b2025_1.pdf",
+      "title": "Explanatory Notes Form B YA 2025, item B1",
+      "quote": "Claim for depreciation on the use of business assets is disallowed. However, it is allowed in the form of capital allowance which is deductible from the adjusted business / partnership income. The applicable rate of allowance depends on the type of asset.",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Keep an asset register: cost, date first used, category.",
+    "In the year the asset is first used, claim initial allowance plus annual allowance.",
+    "Claim annual allowance each later year until the cost is fully written off.",
+    "On sale or disposal, compute the balancing allowance or charge.",
+    "For hire-purchase assets, claim only on the capital portion of instalments paid."
+  ],
+  "need": [
+    "Purchase invoices",
+    "Hire-purchase agreement and payment schedule",
+    "Asset register",
+    "Capital allowance schedule (Working Sheets HK-1.2 to HK-1.2A)"
+  ],
+  "watch_out": [
+    "Land never qualifies.",
+    "Apportion allowances for any private use of the asset.",
+    "Budget 2026 Appendix 21 describes these rates for 'Companies'; the same Schedule 3 rates apply to any person carrying on a business."
+  ],
+  "efiling_field": "Form B: capital allowance is deducted from adjusted income in Working Sheet HK-1; computed in HK-1.2 / HK-1.2A",
+  "ya2027": "No change to standard rates announced. Budget 2027 extends the 20% IA / 40% AA accelerated allowance to 31 Dec 2030 (see aca-budget-2026 entry).",
+  "confidence": "high",
+  "open_questions": [
+    "P.U.(A) 52/2000 (annual allowance rates) itself was not read; rates confirmed through MOF Budget 2026 and PR 6/2015."
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "slug": "bad-debts-deduction",
+  "name_en": "Bad and doubtful trade debts",
+  "name_ms": "Hutang lapuk dan hutang ragu",
+  "summary": "A trade debt you already counted as income can be deducted if, at year end, it is reasonably estimated to be wholly or partly irrecoverable.",
+  "topic": "self-employed",
+  "kind": "deduction",
+  "cap_rm": null,
+  "cap_basis": "none",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "dec-31",
+  "deadline_note": "The estimate is made as at the end of the basis period (31 Dec 2026 for a calendar-year business).",
+  "who": "Businesses that have included the debt in gross income in the current or an earlier year.",
+  "law": {
+    "ref": "ITA 1967 s.34(2)-(3)",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/20240521-akta-cukai-pendapatan-1967-akta-53.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20240521-akta-cukai-pendapatan-1967-akta-53.pdf",
+      "title": "Income Tax Act 1967 (Act 53), s.34(2)",
+      "quote": "(a) if at the end of the relevant period the debt is reasonably estimated in all the circumstances of the case to be wholly irrecoverable, an amount equal to the amount of the debt; (b) if at the end of the relevant period the debt is reasonably estimated in all the circumstances of the case to be partly irrecoverable, an amount equal to so much of the debt as is estimated to be irrecoverable,",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Before 31 December, review unpaid invoices and chase each one in writing.",
+    "List the specific debts you judge irrecoverable and record why.",
+    "Deduct only those specific debts; if one is later recovered, declare the recovery as income."
+  ],
+  "need": [
+    "Invoices",
+    "Demand letters, emails or lawyer's letters",
+    "Notes on the debtor's position"
+  ],
+  "watch_out": [
+    "A general percentage provision is not deductible (s.39).",
+    "Loans to friends that were never business income do not qualify."
+  ],
+  "efiling_field": "Working Sheet HK-1",
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": [
+    "Public Ruling on bad debts (cited locally as PR 1/2002) was not re-checked for a newer edition."
+  ]
+}

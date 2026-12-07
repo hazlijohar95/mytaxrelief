@@ -1,0 +1,55 @@
+{
+  "slug": "business-rent-repairs-interest",
+  "name_en": "Business premises rent, repairs and loan interest",
+  "name_ms": "Sewa premis, pembaikan dan faedah pinjaman perniagaan",
+  "summary": "Rent for premises you use for the business, ordinary repairs to premises and equipment, and interest on money borrowed for the business are deductible in full.",
+  "topic": "self-employed",
+  "kind": "deduction",
+  "cap_rm": null,
+  "cap_basis": "none",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "dec-31",
+  "deadline_note": "Only rent and interest payable for, and repairs incurred in, the 2026 basis period count for YA 2026.",
+  "who": "Sole proprietors and partners who rent premises, repair business assets or borrow for the business.",
+  "law": {
+    "ref": "ITA 1967 s.33(1)(a), (b), (c)",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/20240521-akta-cukai-pendapatan-1967-akta-53.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20240521-akta-cukai-pendapatan-1967-akta-53.pdf",
+      "title": "Income Tax Act 1967 (Act 53), s.33(1)(b) and (c)",
+      "quote": "(b) rent payable for that period (or for any part of that period) by that person in respect of any land or building or part thereof occupied by him in that period for the purpose of producing gross income from that source; (c) expenses incurred during that period for the repair of premises, plant, machinery or fixtures employed in the production of gross income from that source",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20240521-akta-cukai-pendapatan-1967-akta-53.pdf",
+      "title": "Income Tax Act 1967 (Act 53), s.33(1)(a)",
+      "quote": "any sum payable for that period (or for any part of that period) by way of interest upon any money borrowed by that person and— (i) employed in that period in the production of gross income from that source; or (ii) laid out on assets used or held in that period for the production of gross income from that source;",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Keep a stamped tenancy agreement for the premises in your or the business name.",
+    "If you work from part of your home, claim only the business share and keep your workings.",
+    "Separate repair costs (restoring to the old state) from improvements or rebuilding, which are capital."
+  ],
+  "need": [
+    "Tenancy agreement",
+    "Rent receipts",
+    "Loan statements showing interest",
+    "Repair invoices"
+  ],
+  "watch_out": [
+    "Rebuilding or reconstructing premises, plant or fixtures is excluded from s.33(1)(c).",
+    "Interest on a loan partly used for personal purposes must be apportioned (s.33(2))."
+  ],
+  "efiling_field": "Working Sheet HK-1 (adjusted income); not a separate Form B field",
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": [
+    "LHDN guidance on the home-office apportionment method for individuals was not located."
+  ]
+}

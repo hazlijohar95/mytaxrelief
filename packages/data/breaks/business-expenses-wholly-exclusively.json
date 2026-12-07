@@ -1,0 +1,52 @@
+{
+  "slug": "business-expenses-wholly-exclusively",
+  "name_en": "Business expenses (wholly and exclusively incurred)",
+  "name_ms": "Perbelanjaan perniagaan yang dibenarkan (dibelanjakan semata-mata dan sepenuhnya)",
+  "summary": "Sole proprietors, partners and freelancers deduct every expense incurred wholly and exclusively in earning their business income in the year; there is no RM cap.",
+  "topic": "self-employed",
+  "kind": "deduction",
+  "cap_rm": null,
+  "cap_basis": "none",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "dec-31",
+  "deadline_note": "The expense must be incurred during the basis period (1 Jan to 31 Dec 2026 for a calendar-year business) to count for YA 2026.",
+  "who": "Any individual with business income under s.4(a): sole proprietors, partners in a conventional partnership, freelancers and gig workers who file Form B.",
+  "law": {
+    "ref": "ITA 1967 s.33(1)",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/20240521-akta-cukai-pendapatan-1967-akta-53.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20240521-akta-cukai-pendapatan-1967-akta-53.pdf",
+      "title": "Income Tax Act 1967 (Act 53), updated text as at 21 May 2024, s.33(1)",
+      "quote": "the adjusted income of a person from a source for the basis period for a year of assessment shall be an amount ascertained by deducting from the gross income of that person from that source for that period all outgoings and expenses wholly and exclusively incurred during that period by that person in the production of gross income from that source",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Record every business expense with date, payee and purpose as it happens.",
+    "Keep personal spending out of the business account so each expense is clearly for the business.",
+    "Split mixed-use costs (phone, car, home office) and claim only the business share.",
+    "Total the deductible expenses in your income statement for the year and work out adjusted income.",
+    "Transfer adjusted business income to Form B (Working Sheet HK-1 helps)."
+  ],
+  "need": [
+    "Invoices, receipts or e-invoices in your business name",
+    "Bank statements",
+    "Your annual income statement and tax computation",
+    "Keep for 7 years"
+  ],
+  "watch_out": [
+    "Capital spending (equipment, renovation that creates a new asset) is not deducted here; claim capital allowances instead.",
+    "Depreciation in your accounts is not deductible; add it back.",
+    "Expenses for the period before the business started are generally not deductible (see pre-commencement entry)."
+  ],
+  "efiling_field": "Form B, Part B item B1 (statutory income from business), computed through Working Sheet HK-1",
+  "ya2027": "Budget 2027 proposes that, from YA 2028, salary paid to employees is deductible only if paid through a financial institution or cashless instrument, except for MSMEs (Budget 2027 tax measures, Appendix 14). No change for YA 2027.",
+  "confidence": "high",
+  "open_questions": [
+    "Budget 2027 Appendix 14 does not say how 'Micro, Small and Medium Enterprises' is defined for a sole proprietor."
+  ]
+}

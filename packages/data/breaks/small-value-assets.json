@@ -1,0 +1,60 @@
+{
+  "slug": "small-value-assets",
+  "name_en": "Small value assets: 100% write-off",
+  "name_ms": "Elaun khas aset bernilai rendah",
+  "summary": "Assets costing RM2,000 or less each can be written off 100% in the year bought; for individuals (sole proprietors and partners) the total claimed is capped at RM20,000 a year.",
+  "topic": "self-employed",
+  "kind": "deduction",
+  "cap_rm": 20000,
+  "cap_basis": "per individual",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": "capital-allowance-plant-machinery",
+  "deadline": "dec-31",
+  "deadline_note": "You must own the asset and have it in business use at the end of the basis period (31 Dec 2026).",
+  "who": "Any person carrying on a business. The no-limit rule applies only to resident companies that meet the MSME criteria; sole proprietors and partners are subject to the RM20,000 cap.",
+  "law": {
+    "ref": "ITA 1967 Schedule 3 para 19A; LHDN PR 4/2026",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/PR-No.4_2026-Special-Allowances-For-Small-Value-Assets.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20240521-akta-cukai-pendapatan-1967-akta-53.pdf",
+      "title": "Income Tax Act 1967 (Act 53), Schedule 3 para 19A(1)",
+      "quote": "the value of each asset being not more than two thousand ringgit, and at the end of the basis period he was the owner of the asset and it was in use for the purposes of the business, there shall be made in lieu of the amount of the allowance which would otherwise fall to be made to him under paragraph 10 or 15, an allowance equal to the amount of that expenditure for that year of assessment: Provided that where the total qualifying plant expenditure in respect of such asset for each year of assessment exceeds the amount of twenty thousand ringgit, the total allowance that shall be made in respect of that expenditure under this paragraph shall be equal to such amount.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/PR-No.4_2026-Special-Allowances-For-Small-Value-Assets.pdf",
+      "title": "LHDN Public Ruling No. 4/2026 (30 September 2026), Special Allowances for Small Value Assets",
+      "quote": "Pursuant to subparagraph 19A(3) of Schedule 3 of the ITA, an MSMC is eligible to claim special allowance on small value assets without any limit if the company is a resident, incorporated in Malaysia and fulfills the criteria of MSMC.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/PR-No.4_2026-Special-Allowances-For-Small-Value-Assets.pdf",
+      "title": "LHDN Public Ruling No. 4/2026, Step 2",
+      "quote": "Identify these small value assets which do not include assets that have an expected life span of not more than 2 years.",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "List assets bought in 2026 costing RM2,000 or less each, not on hire purchase.",
+    "Exclude items expected to last 2 years or less (those are revenue expenses).",
+    "Claim 100% on up to RM20,000 in total; claim normal capital allowances on the rest.",
+    "You may choose normal capital allowances instead for any asset."
+  ],
+  "need": [
+    "Invoices showing unit price",
+    "Asset register"
+  ],
+  "watch_out": [
+    "Hire-purchase assets do not qualify for the special allowance (PR 4/2026, Step 1).",
+    "If you sell the asset later, a balancing charge can arise."
+  ],
+  "efiling_field": "Working Sheet HK-1.2",
+  "ya2027": "Budget 2027 proposes raising the per-asset limit from RM2,000 to RM3,000 and the annual cap for 'companies other than MSMEs' from RM20,000 to RM30,000, from YA 2027 (Budget 2027 tax measures, Appendix 12). Not yet law.",
+  "confidence": "high",
+  "open_questions": [
+    "Budget 2027 Appendix 12 words the RM30,000 cap for 'companies other than MSMEs'; whether the higher cap will also apply to individuals depends on the Finance Bill wording."
+  ]
+}

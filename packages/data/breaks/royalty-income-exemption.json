@@ -1,0 +1,42 @@
+{
+  "slug": "royalty-income-exemption",
+  "name_en": "Royalty exemption for writers, artists and composers",
+  "name_ms": "Pengecualian royalti",
+  "summary": "Royalties from publishing artistic works or recordings are exempt up to RM10,000, translations up to RM12,000, and literary works, original paintings or musical compositions up to RM20,000.",
+  "topic": "investing",
+  "kind": "exemption",
+  "cap_rm": 20000,
+  "cap_basis": "per individual",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "filing",
+  "deadline_note": "Applied when declaring 2026 royalties.",
+  "who": "Resident individuals receiving royalties for the listed works.",
+  "law": {
+    "ref": "ITA 1967 Schedule 6 (as described in Form B notes)",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/explanatorynotes_b2025_1.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/explanatorynotes_b2025_1.pdf",
+      "title": "Explanatory Notes Form B YA 2025, Royalties",
+      "quote": "Royalties received in respect of the use of copyrights / patents are taxable if they exceed the following exemption limits: (i) Publication of artistic works / recording discs / tapes 10,000 (ii) Translation of books / literary works 12,000 (iii) Publication of literary works / original paintings / musical compositions 20,000",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Total your royalties by type.",
+    "Declare only the amount above the limit (Working Sheet HK-5)."
+  ],
+  "need": [
+    "Royalty statements from publishers or labels"
+  ],
+  "watch_out": [
+    "Royalties from patents are not on the exempt list."
+  ],
+  "efiling_field": "Form B/BE: Royalties from sources in Malaysia (Working Sheet HK-5)",
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": []
+}

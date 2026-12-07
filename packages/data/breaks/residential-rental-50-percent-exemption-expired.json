@@ -1,0 +1,48 @@
+{
+  "slug": "residential-rental-50-percent-exemption-expired",
+  "name_en": "50% residential rental exemption: no longer available",
+  "name_ms": "Pengecualian 50% pendapatan sewa kediaman: tidak lagi berkuat kuasa",
+  "summary": "The 50% exemption on residential rent of up to RM2,000 a month, which many websites still mention, is not available for YA 2026 based on the sources found.",
+  "topic": "investing",
+  "kind": "rule",
+  "cap_rm": null,
+  "cap_basis": "none",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "other",
+  "deadline_note": "No current order found.",
+  "who": "Resident citizen landlords of residential homes.",
+  "law": {
+    "ref": "Income Tax (Exemption) (No. 2) Order 2019 [P.U.(A) 55/2019], YA 2018 only",
+    "url": "https://www.parlimen.gov.my/ipms/eps/2019-04-03/ST.73.2019%20-%2073.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.parlimen.gov.my/ipms/eps/2019-04-03/ST.73.2019%20-%2073.pdf",
+      "title": "Income Tax (Exemption) (No. 2) Order 2019 [P.U.(A) 55/2019]",
+      "quote": "This Order is deemed to have effect for the year of assessment 2018. ... (b) the monthly rental amount received from each residential property does not exceed two thousand ringgit; (c) the tenancy agreement between the landlord and the tenant which has been executed and stamped comes into effect on or after 1 January 2018; and (d) the residential property is rented out for any period from 1 January 2018",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/explanatorynotes_b2025_1.pdf",
+      "title": "Explanatory Notes Form B YA 2025, item B9",
+      "quote": "Rental received in respect of houses, shop houses, land, plant, machines, furniture and other similar assets.",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Declare the full net rental income.",
+    "Do not claim the 50% exemption unless LHDN publishes a current order."
+  ],
+  "need": [],
+  "watch_out": [
+    "Blogs say the exemption was extended to YA 2025; no gazetted extension was found and the YA 2025 Form B notes do not mention any rental exemption."
+  ],
+  "efiling_field": null,
+  "ya2027": "Budget 2027 tax measures contain no rental income exemption.",
+  "confidence": "medium",
+  "open_questions": [
+    "Budget 2021 is reported to have extended this exemption to YA 2025 through later orders; those orders were not located. Either way, nothing covers YA 2026."
+  ]
+}

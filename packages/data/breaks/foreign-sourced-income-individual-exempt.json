@@ -1,0 +1,45 @@
+{
+  "slug": "foreign-sourced-income-individual-exempt",
+  "name_en": "Foreign income remitted by individuals is exempt until 2036",
+  "name_ms": "Pengecualian pendapatan sumber luar negara individu",
+  "summary": "Foreign-sourced income a resident individual brings into Malaysia is exempt from 1 Jan 2022 to 31 Dec 2036, except income of partnership businesses.",
+  "topic": "investing",
+  "kind": "exemption",
+  "cap_rm": null,
+  "cap_basis": "none",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "other",
+  "deadline_note": "Exemption runs to 31 Dec 2036.",
+  "who": "Resident individuals, excluding income from a partnership business.",
+  "law": {
+    "ref": "Income Tax (Exemption) (No. 6) Order 2022 as amended (cited via Budget 2026 Appendix 8)",
+    "url": "https://belanjawan.mof.gov.my/pdf/belanjawan2026/ucapan/tax-measures.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://belanjawan.mof.gov.my/pdf/belanjawan2026/ucapan/tax-measures.pdf",
+      "title": "Budget 2026 Tax Measures, Appendix 8 (Current Position)",
+      "quote": "tax exemptions are given on a periodic basis for the following FSI: ... ii. income received by individual taxpayers excluding partnership businesses, from 1 January 2022 to 31 December 2036;",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Keep records of the foreign income and remittance in case LHDN asks."
+  ],
+  "need": [
+    "Foreign bank statements",
+    "Remittance records"
+  ],
+  "watch_out": [
+    "The exemption order has conditions (e.g. the income must have been taxed abroad for some types); check the order.",
+    "Partnership business income is excluded."
+  ],
+  "efiling_field": null,
+  "ya2027": null,
+  "confidence": "medium",
+  "open_questions": [
+    "The exemption order and its conditions (subject-to-tax requirement for some income) were not read; figure confirmed only through MOF Budget text."
+  ]
+}

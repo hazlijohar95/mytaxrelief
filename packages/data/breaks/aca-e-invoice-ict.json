@@ -1,0 +1,55 @@
+{
+  "slug": "aca-e-invoice-ict",
+  "name_en": "Accelerated capital allowance for e-invoicing ICT equipment",
+  "name_ms": "Elaun modal dipercepatkan peralatan ICT untuk e-Invois",
+  "summary": "ICT equipment bought to implement e-invoicing gets 20% initial plus 40% annual allowance for YA 2024 to YA 2027, if you meet the e-invoice timeline and run a registered business.",
+  "topic": "self-employed",
+  "kind": "incentive",
+  "cap_rm": null,
+  "cap_basis": "none",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "dec-31",
+  "deadline_note": "Expenditure incurred in the 2026 basis period counts for YA 2026; the rules end at YA 2027.",
+  "who": "A person resident in Malaysia carrying on a business registered with SSM, a business registration body, a local authority or a statutory body, who complies with the e-invoice implementation timeline.",
+  "law": {
+    "ref": "Income Tax (Accelerated Capital Allowance) (ICT Equipment for the Implementation of Electronic Invoicing) Rules 2026 [P.U.(A) 162/2026]",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Public-Consultation-Accelerated-Capital-Allowance.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Public-Consultation-Accelerated-Capital-Allowance.pdf",
+      "title": "LHDN draft Public Ruling on Accelerated Capital Allowance, para 7.12",
+      "quote": "This ITR is effective from the YA 2024 to YA 2027 and applies in respect of QE incurred by a person resident in Malaysia within the basis period for a year of assessment in respect of: (a) the acquisition of any information and communication technology equipment for the purpose of implementing electronic invoicing; and (b) the installation of such information and communication equipment.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Public-Consultation-Accelerated-Capital-Allowance.pdf",
+      "title": "LHDN draft Public Ruling on ACA, para 7.12.2(d) and worked example",
+      "quote": "must carry on a business registered with: (i) the Companies Commission of Malaysia ; (ii) a business registration body; (iii) a local authority; or (iv) a statutory body. ... Initial allowance (20% x RM 40,000) 8,000 Annual allowance (40% x RM 40,000) 16,000",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Keep proof that each item was bought for e-invoicing.",
+    "Confirm you are issuing e-invoices under the LHDN timeline without relaxation.",
+    "Claim 20% IA and 40% AA."
+  ],
+  "need": [
+    "Invoices",
+    "Evidence of e-invoice implementation",
+    "SSM or other business registration"
+  ],
+  "watch_out": [
+    "You must not be relying on an e-invoice relaxation from LHDN.",
+    "Businesses exempt from e-invoicing may not meet the timeline condition."
+  ],
+  "efiling_field": "Working Sheet HK-1.2",
+  "ya2027": "Rules already run to YA 2027. No Budget 2027 change found.",
+  "confidence": "medium",
+  "open_questions": [
+    "Quoted from a draft Public Ruling issued for consultation; P.U.(A) 162/2026 text not read.",
+    "How the 'implementation timeline' condition applies to small sole proprietors below the e-invoice revenue threshold is unclear."
+  ]
+}

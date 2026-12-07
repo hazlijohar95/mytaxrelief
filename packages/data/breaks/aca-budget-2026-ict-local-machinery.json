@@ -1,0 +1,55 @@
+{
+  "slug": "aca-budget-2026-ict-local-machinery",
+  "name_en": "Accelerated capital allowance: ICT, software and locally made machinery (Budget 2026)",
+  "name_ms": "Elaun modal dipercepatkan: peralatan ICT, perisian dan jentera buatan tempatan",
+  "summary": "ICT equipment, computer software, custom software development fees, and heavy or general machinery bought from local manufacturers between 11 Oct 2025 and 31 Dec 2026 get 20% initial plus 40% annual allowance, so the cost is written off in two years.",
+  "topic": "self-employed",
+  "kind": "incentive",
+  "cap_rm": null,
+  "cap_basis": "none",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "dec-31",
+  "deadline_note": "Qualifying expenditure must be incurred by 31 Dec 2026 (Budget 2027 proposes extending to 31 Dec 2030).",
+  "who": "Announced for companies. Whether sole proprietors and partners qualify depends on the gazetted rules, which were not located.",
+  "law": {
+    "ref": "Budget 2026 tax measures Appendix 21; rules under ITA s.154 (gazette not located)",
+    "url": "https://belanjawan.mof.gov.my/pdf/belanjawan2026/ucapan/tax-measures.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://belanjawan.mof.gov.my/pdf/belanjawan2026/ucapan/tax-measures.pdf",
+      "title": "Budget 2026 Tax Measures, Appendix 21",
+      "quote": "it is proposed qualifying capital expenditures be given Accelerated Capital Allowance (ACA) which can be fully claimed by companies within 2 years as follows: ... Procurement of Heavy Machinery from local manufacturers ... Procurement of plant and general machinery acquired from local manufacturers ... Purchase of ICT equipment and computer software ... Consultation, licensing and incidental fees related to customised computer software development ... Initial Allowance: 20% Annual Allowance: 40% ... For qualifying capital expenditure incurred from 11 October 2025 to 31 December 2026.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://belanjawan.mof.gov.my/pdf/belanjawan2027/ucapan/tax-measures.pdf",
+      "title": "Budget 2027 Tax Measures, Appendix 28",
+      "quote": "it is proposed that the ACA incentive be extended for 4 years. Effective Date For qualifying capital expenditure incurred from 1 January 2027 until 31 December 2030.",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "If buying computers, software or machinery, complete the purchase and put the asset into use by 31 Dec 2026.",
+    "For machinery, get proof the supplier is a local manufacturer.",
+    "Check the gazetted rules before claiming as a sole proprietor."
+  ],
+  "need": [
+    "Invoices dated within the window",
+    "Supplier's manufacturer status evidence",
+    "Software development contracts"
+  ],
+  "watch_out": [
+    "The Budget text says 'companies'; do not assume a sole proprietor qualifies until the rules are confirmed.",
+    "Standard ICT allowance (40% IA / 20% AA) remains available if this ACA does not apply."
+  ],
+  "efiling_field": "Working Sheet HK-1.2",
+  "ya2027": "Budget 2027 Appendix 28 proposes extending this ACA to qualifying expenditure incurred 1 Jan 2027 to 31 Dec 2030.",
+  "confidence": "medium",
+  "open_questions": [
+    "Gazetted P.U.(A) for the Budget 2026 ACA was not found; the LHDN draft ACA Public Ruling lists rules only up to P.U.(A) 162/2026 and does not include it.",
+    "Eligibility of individuals (sole proprietors, partners) is unconfirmed."
+  ]
+}

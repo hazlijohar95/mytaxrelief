@@ -1,0 +1,45 @@
+{
+  "slug": "interest-income-exempt",
+  "name_en": "Bank and Tabung Haji interest is tax-free",
+  "name_ms": "Faedah simpanan bank dikecualikan cukai",
+  "summary": "Interest a resident individual earns on deposits with licensed banks, Islamic banks, development financial institutions, Tabung Haji, MBSB, Borneo Housing Finance and registered co-operatives is exempt.",
+  "topic": "investing",
+  "kind": "exemption",
+  "cap_rm": null,
+  "cap_basis": "none",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "other",
+  "deadline_note": "No action needed.",
+  "who": "Individuals resident in Malaysia.",
+  "law": {
+    "ref": "ITA 1967 Schedule 6 (as described in Form B notes item B10); Schedule 6 para 35 for government securities and approved sukuk",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/explanatorynotes_b2025_1.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/explanatorynotes_b2025_1.pdf",
+      "title": "Explanatory Notes Form B YA 2025, item B10",
+      "quote": "Income in respect of interest received by individuals resident in Malaysia from money deposited with the following institutions is tax exempt: (i) A bank or a finance company licensed or deemed to be licensed under the Financial Services Act 2013; (ii) A bank licensed under the Islamic Financial Services Act 2013; (iii) A development financial institution prescribed under the Development Financial Institutions Act 2002; (iv) The Lembaga Tabung Haji established under the Tabung Haji Act 1995; (v) The Malaysia Building Society Berhad ... (vi) The Borneo Housing Finance Berhad ... and (vii) Co-operative societies registered under the Co-operative Societies Act 1993.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20240521-akta-cukai-pendapatan-1967-akta-53.pdf",
+      "title": "Income Tax Act 1967, Schedule 6 para 35",
+      "quote": "Interest or discount paid or credited to any individual, unit trust and listed closed-end fund— (a) in respect of securities or bonds issued or guaranteed by the Government; or (b) in respect of debentures, or sukuk other than convertible loan stock, approved or authorized by, or lodged with, the Securities Commission; ... (d) in respect of Bon Simpanan Malaysia",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Do not declare exempt deposit interest."
+  ],
+  "need": [],
+  "watch_out": [
+    "Interest from private loans you make is taxable."
+  ],
+  "efiling_field": "Form B item B10 (interest) only for taxable interest",
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": []
+}

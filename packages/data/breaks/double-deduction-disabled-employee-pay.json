@@ -1,0 +1,47 @@
+{
+  "slug": "double-deduction-disabled-employee-pay",
+  "name_en": "Double deduction for wages of disabled employees",
+  "name_ms": "Potongan dua kali ganda saraan pekerja kurang upaya",
+  "summary": "A business that employs a disabled person can claim a further deduction on that person's remuneration on top of the normal deduction.",
+  "topic": "self-employed",
+  "kind": "deduction",
+  "cap_rm": null,
+  "cap_basis": "none",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "dec-31",
+  "deadline_note": "Remuneration paid in the 2026 basis period counts for YA 2026.",
+  "who": "A 'person' (includes individuals) who employs a disabled employee in the business.",
+  "law": {
+    "ref": "Income Tax (Deduction for Employment of Disabled Persons) Rules 1982 [P.U.(A) 73/1982], amended by P.U.(A) 204/2019",
+    "url": "https://ef.hasil.gov.my/etftp2021/temp/kodtuntutanENG.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://ef.hasil.gov.my/etftp2021/temp/kodtuntutanENG.pdf",
+      "title": "LHDN Appendix D Claim Codes (2021), further deductions",
+      "quote": "202 Remuneration of disabled employees P.U. (A) 73/1982 W.e.f YA 1982 Person P.U. (A) 204/2019 [Amendments to P.U. (A) 73/1982] W.e.f YA 2019",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Confirm the employee is registered as disabled.",
+    "Keep payroll records.",
+    "Claim the further deduction under claim code 202."
+  ],
+  "need": [
+    "Employee's disability registration",
+    "Payroll and EPF/SOCSO records"
+  ],
+  "watch_out": [
+    "The amendment P.U.(A) 204/2019 may add conditions (such as a pay ceiling); check before claiming."
+  ],
+  "efiling_field": "Claim code 202 (further deductions)",
+  "ya2027": null,
+  "confidence": "medium",
+  "open_questions": [
+    "P.U.(A) 73/1982 and P.U.(A) 204/2019 were not read; the further-deduction amount and any pay limit are unconfirmed.",
+    "Source is a 2021 claim code list; still in force for YA 2026 is assumed, not verified."
+  ]
+}

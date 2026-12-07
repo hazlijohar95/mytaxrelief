@@ -1,0 +1,55 @@
+{
+  "slug": "pre-commencement-expenses",
+  "name_en": "Expenses before the business starts",
+  "name_ms": "Perbelanjaan sebelum permulaan perniagaan",
+  "summary": "Revenue expenses incurred before a business starts are generally not deductible because there is no business source yet; capital spending on assets for a business you are about to start is treated as incurred on the day the business starts, so capital allowances can still be claimed.",
+  "topic": "self-employed",
+  "kind": "rule",
+  "cap_rm": null,
+  "cap_basis": "none",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "other",
+  "deadline_note": "The start date of the business decides which costs count.",
+  "who": "Anyone starting a sole proprietorship, partnership or freelance business.",
+  "law": {
+    "ref": "ITA 1967 s.33(1); Schedule 3 para 55 proviso",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/20240521-akta-cukai-pendapatan-1967-akta-53.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20240521-akta-cukai-pendapatan-1967-akta-53.pdf",
+      "title": "Income Tax Act 1967 (Act 53), Schedule 3 para 55 proviso",
+      "quote": "Provided that, where a person incurs expenditure for the purposes of a business of his which he is about to carry on, that expenditure shall be deemed to be incurred when he commences to carry on the business.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://ef.hasil.gov.my/etftp2021/temp/kodtuntutanENG.pdf",
+      "title": "LHDN Appendix D Claim Codes (2021): limited statutory exceptions",
+      "quote": "115 Pre-commencement of business training expenses incurred P.U. (A) 160/1996 Company",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Fix and document your business start date (first sale, SSM registration, or first client).",
+    "Buy equipment for the business and keep invoices; claim capital allowances from the start year.",
+    "Where possible, time revenue costs (marketing, subscriptions) after the start date."
+  ],
+  "need": [
+    "SSM registration",
+    "First invoice to a customer",
+    "Asset invoices"
+  ],
+  "watch_out": [
+    "Specific pre-commencement deductions in the claim code list (e.g. training, code 115) are for companies.",
+    "Initial costs to find the first tenant of a rental property are also not deductible (PR 12/2018)."
+  ],
+  "efiling_field": null,
+  "ya2027": null,
+  "confidence": "medium",
+  "open_questions": [
+    "No LHDN ruling on pre-commencement revenue expenses for individuals was read; the 'generally not deductible' position is inferred from s.33(1) wording ('in the production of gross income from that source').",
+    "Claim code 140 (P.U.(A) 361/2008, 'Resident person') relates to some pre-commencement expenses; its scope was not checked."
+  ]
+}

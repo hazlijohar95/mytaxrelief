@@ -1,0 +1,1454 @@
+[
+  {
+    "slug": "business-expenses-wholly-exclusively",
+    "name_en": "Business expenses (wholly and exclusively incurred)",
+    "name_ms": "Perbelanjaan perniagaan yang dibenarkan (dibelanjakan semata-mata dan sepenuhnya)",
+    "summary": "Sole proprietors, partners and freelancers deduct every expense incurred wholly and exclusively in earning their business income in the year; there is no RM cap.",
+    "topic": "self-employed",
+    "kind": "deduction",
+    "cap_rm": null,
+    "cap_basis": "none",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "dec-31",
+    "deadline_note": "The expense must be incurred during the basis period (1 Jan to 31 Dec 2026 for a calendar-year business) to count for YA 2026.",
+    "who": "Any individual with business income under s.4(a): sole proprietors, partners in a conventional partnership, freelancers and gig workers who file Form B.",
+    "law": { "ref": "ITA 1967 s.33(1)", "url": "https://www.hasil.gov.my/wp-content/uploads/20240521-akta-cukai-pendapatan-1967-akta-53.pdf" },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20240521-akta-cukai-pendapatan-1967-akta-53.pdf",
+        "title": "Income Tax Act 1967 (Act 53), updated text as at 21 May 2024, s.33(1)",
+        "quote": "the adjusted income of a person from a source for the basis period for a year of assessment shall be an amount ascertained by deducting from the gross income of that person from that source for that period all outgoings and expenses wholly and exclusively incurred during that period by that person in the production of gross income from that source",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Record every business expense with date, payee and purpose as it happens.",
+      "Keep personal spending out of the business account so each expense is clearly for the business.",
+      "Split mixed-use costs (phone, car, home office) and claim only the business share.",
+      "Total the deductible expenses in your income statement for the year and work out adjusted income.",
+      "Transfer adjusted business income to Form B (Working Sheet HK-1 helps)."
+    ],
+    "need": ["Invoices, receipts or e-invoices in your business name", "Bank statements", "Your annual income statement and tax computation", "Keep for 7 years"],
+    "watch_out": [
+      "Capital spending (equipment, renovation that creates a new asset) is not deducted here; claim capital allowances instead.",
+      "Depreciation in your accounts is not deductible; add it back.",
+      "Expenses for the period before the business started are generally not deductible (see pre-commencement entry)."
+    ],
+    "efiling_field": "Form B, Part B item B1 (statutory income from business), computed through Working Sheet HK-1",
+    "ya2027": "Budget 2027 proposes that, from YA 2028, salary paid to employees is deductible only if paid through a financial institution or cashless instrument, except for MSMEs (Budget 2027 tax measures, Appendix 14). No change for YA 2027.",
+    "confidence": "high",
+    "open_questions": ["Budget 2027 Appendix 14 does not say how 'Micro, Small and Medium Enterprises' is defined for a sole proprietor."]
+  },
+  {
+    "slug": "prohibited-deductions-s39",
+    "name_en": "Expenses you cannot deduct (s.39)",
+    "name_ms": "Perbelanjaan yang tidak dibenarkan (seksyen 39)",
+    "summary": "Domestic or private expenses, capital withdrawn, payments to unapproved funds and capital expenditure are not deductible against business income.",
+    "topic": "self-employed",
+    "kind": "rule",
+    "cap_rm": null,
+    "cap_basis": "none",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "filing",
+    "deadline_note": "Apply when preparing the YA 2026 tax computation; Form B is due 30 June 2027.",
+    "who": "Every person computing adjusted income from a source, including sole proprietors and partners.",
+    "law": { "ref": "ITA 1967 s.39(1)", "url": "https://www.hasil.gov.my/wp-content/uploads/20240521-akta-cukai-pendapatan-1967-akta-53.pdf" },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20240521-akta-cukai-pendapatan-1967-akta-53.pdf",
+        "title": "Income Tax Act 1967 (Act 53), s.39(1)",
+        "quote": "no deduction from the gross income from that source for that period shall be allowed in respect of— (a) domestic or private expenses; (b) any disbursements or expenses not being money wholly and exclusively laid out or expended for the purpose of producing the gross income; (c) any capital withdrawn or any sum employed or intended to be employed as capital; (d) any amount in respect of any payment to any pension, provident, savings, widows, widowers and orphans or other similar fund or society which is not an approved scheme;",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Go through your expense ledger and remove personal items (family meals, personal travel, your own clothing).",
+      "Add back drawings or salary you paid yourself; a sole proprietor cannot deduct his own 'salary'.",
+      "Add back capital spending and depreciation, then claim capital allowances separately."
+    ],
+    "need": ["Ledger showing which items were added back", "Tax computation"],
+    "watch_out": [
+      "Your own EPF contributions as a sole proprietor are not a business expense; claim them as personal relief instead (see EPF entry).",
+      "Income tax you pay is not deductible."
+    ],
+    "efiling_field": "Not entered directly; reflected in adjusted income on Working Sheet HK-1",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "entertainment-50-percent",
+    "name_en": "Entertainment expenses: 50% limit",
+    "name_ms": "Perbelanjaan hiburan: had 50%",
+    "summary": "Only 50% of business entertainment (client meals, hospitality) is deductible, unless the expense falls in one of the listed exceptions such as staff entertainment or promotional samples, which stay 100% deductible.",
+    "topic": "self-employed",
+    "kind": "rule",
+    "cap_rm": null,
+    "cap_basis": "none",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "dec-31",
+    "deadline_note": "The expense must be incurred in the 2026 basis period.",
+    "who": "Any person with business income who spends on entertainment in connection with the business.",
+    "law": { "ref": "ITA 1967 s.39(1)(l) and s.18 (definition of entertainment)", "url": "https://www.hasil.gov.my/wp-content/uploads/20240521-akta-cukai-pendapatan-1967-akta-53.pdf" },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20240521-akta-cukai-pendapatan-1967-akta-53.pdf",
+        "title": "Income Tax Act 1967 (Act 53), s.39(1)(l)",
+        "quote": "(l) a sum equal to fifty percent of any expenses incurred in the provision of entertainment including any sums paid to an employee of that person for the purpose of defraying expenses incurred by that employee in the provision of entertainment: Provided that this paragraph shall not apply to the following expenses: (i) the provision of entertainment to his employees except where such provision is incidental to the provision of entertainment for others;",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20240521-akta-cukai-pendapatan-1967-akta-53.pdf",
+        "title": "Income Tax Act 1967 (Act 53), s.39(1)(l) further provisos",
+        "quote": "(iv) the provision of promotional samples of products of the business of that person; (v) the provision of entertainment for cultural or sporting events open to members of the public, wholly to promote the business of that person; (vi) the provision of promotional gifts within Malaysia consisting of articles incorporating a conspicuous advertisement or logo of the business; or (vii) the provision of entertainment which is related wholly to sales arising from the business of that person;",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Tag each entertainment expense as client, staff, promotional gift with logo, sample, or sales-related.",
+      "Deduct 100% of items that fall within the provisos.",
+      "Deduct 50% of the rest and add back the other 50%."
+    ],
+    "need": ["Receipts showing who was entertained and why", "Photos or samples of logo gifts"],
+    "watch_out": [
+      "Entertainment includes food, drink, recreation, hospitality and related travel or accommodation (s.18).",
+      "A staff dinner where clients also attend is no longer purely staff entertainment; the client share is restricted."
+    ],
+    "efiling_field": "Not entered directly; add back 50% in Working Sheet HK-1",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "business-rent-repairs-interest",
+    "name_en": "Business premises rent, repairs and loan interest",
+    "name_ms": "Sewa premis, pembaikan dan faedah pinjaman perniagaan",
+    "summary": "Rent for premises you use for the business, ordinary repairs to premises and equipment, and interest on money borrowed for the business are deductible in full.",
+    "topic": "self-employed",
+    "kind": "deduction",
+    "cap_rm": null,
+    "cap_basis": "none",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "dec-31",
+    "deadline_note": "Only rent and interest payable for, and repairs incurred in, the 2026 basis period count for YA 2026.",
+    "who": "Sole proprietors and partners who rent premises, repair business assets or borrow for the business.",
+    "law": { "ref": "ITA 1967 s.33(1)(a), (b), (c)", "url": "https://www.hasil.gov.my/wp-content/uploads/20240521-akta-cukai-pendapatan-1967-akta-53.pdf" },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20240521-akta-cukai-pendapatan-1967-akta-53.pdf",
+        "title": "Income Tax Act 1967 (Act 53), s.33(1)(b) and (c)",
+        "quote": "(b) rent payable for that period (or for any part of that period) by that person in respect of any land or building or part thereof occupied by him in that period for the purpose of producing gross income from that source; (c) expenses incurred during that period for the repair of premises, plant, machinery or fixtures employed in the production of gross income from that source",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20240521-akta-cukai-pendapatan-1967-akta-53.pdf",
+        "title": "Income Tax Act 1967 (Act 53), s.33(1)(a)",
+        "quote": "any sum payable for that period (or for any part of that period) by way of interest upon any money borrowed by that person and— (i) employed in that period in the production of gross income from that source; or (ii) laid out on assets used or held in that period for the production of gross income from that source;",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Keep a stamped tenancy agreement for the premises in your or the business name.",
+      "If you work from part of your home, claim only the business share and keep your workings.",
+      "Separate repair costs (restoring to the old state) from improvements or rebuilding, which are capital."
+    ],
+    "need": ["Tenancy agreement", "Rent receipts", "Loan statements showing interest", "Repair invoices"],
+    "watch_out": [
+      "Rebuilding or reconstructing premises, plant or fixtures is excluded from s.33(1)(c).",
+      "Interest on a loan partly used for personal purposes must be apportioned (s.33(2))."
+    ],
+    "efiling_field": "Working Sheet HK-1 (adjusted income); not a separate Form B field",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": ["LHDN guidance on the home-office apportionment method for individuals was not located."]
+  },
+  {
+    "slug": "motor-vehicle-lease-rental-cap",
+    "name_en": "Leased car rental: deduction cap",
+    "name_ms": "Had potongan sewa kenderaan bermotor",
+    "summary": "Rental paid on a leased non-commercial car is deductible only up to RM50,000 in total, or RM100,000 if the car was new and cost RM150,000 or less.",
+    "topic": "self-employed",
+    "kind": "rule",
+    "cap_rm": 100000,
+    "cap_basis": "none",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "dec-31",
+    "deadline_note": "Rental paid in the 2026 basis period counts toward the cap, which applies over the life of the lease.",
+    "who": "Businesses leasing a passenger car not licensed for commercial transport of goods or passengers.",
+    "law": { "ref": "ITA 1967 s.39(1)(k)", "url": "https://www.hasil.gov.my/wp-content/uploads/20240521-akta-cukai-pendapatan-1967-akta-53.pdf" },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20240521-akta-cukai-pendapatan-1967-akta-53.pdf",
+        "title": "Income Tax Act 1967 (Act 53), s.39(1)(k)",
+        "quote": "(k) any sum paid by way of rentals in respect of a motor vehicle, other than a motor vehicle licensed by the appropriate authority for commercial transportation of goods or passengers, in excess of fifty thousand ringgit: Provided that if the motor vehicle has not been used by any person for any purpose prior to the rental and the total cost of the motor vehicle does not exceed one hundred and fifty thousand ringgit, any sum paid by way of rental in excess of one hundred thousand ringgit: Provided further that the maximum amount of deduction in respect of the rentals of such motor vehicle in the year of assessment and subsequent years of assessment shall not in the aggregate exceed fifty thousand ringgit or one hundred thousand ringgit, as the case may be, in respect of that motor vehicle;",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Check whether the leased car was new and its total cost was RM150,000 or less.",
+      "Track cumulative rental deducted on that car across all years.",
+      "Stop deducting once you reach RM50,000 (or RM100,000)."
+    ],
+    "need": ["Lease agreement showing the car's cost and condition", "Rental invoices", "Cumulative deduction schedule"],
+    "watch_out": ["The cap is an aggregate over all years, not per year.", "Apportion for private use of the car."],
+    "efiling_field": "Working Sheet HK-1 (add back excess rental)",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "bad-debts-deduction",
+    "name_en": "Bad and doubtful trade debts",
+    "name_ms": "Hutang lapuk dan hutang ragu",
+    "summary": "A trade debt you already counted as income can be deducted if, at year end, it is reasonably estimated to be wholly or partly irrecoverable.",
+    "topic": "self-employed",
+    "kind": "deduction",
+    "cap_rm": null,
+    "cap_basis": "none",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "dec-31",
+    "deadline_note": "The estimate is made as at the end of the basis period (31 Dec 2026 for a calendar-year business).",
+    "who": "Businesses that have included the debt in gross income in the current or an earlier year.",
+    "law": { "ref": "ITA 1967 s.34(2)-(3)", "url": "https://www.hasil.gov.my/wp-content/uploads/20240521-akta-cukai-pendapatan-1967-akta-53.pdf" },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20240521-akta-cukai-pendapatan-1967-akta-53.pdf",
+        "title": "Income Tax Act 1967 (Act 53), s.34(2)",
+        "quote": "(a) if at the end of the relevant period the debt is reasonably estimated in all the circumstances of the case to be wholly irrecoverable, an amount equal to the amount of the debt; (b) if at the end of the relevant period the debt is reasonably estimated in all the circumstances of the case to be partly irrecoverable, an amount equal to so much of the debt as is estimated to be irrecoverable,",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Before 31 December, review unpaid invoices and chase each one in writing.",
+      "List the specific debts you judge irrecoverable and record why.",
+      "Deduct only those specific debts; if one is later recovered, declare the recovery as income."
+    ],
+    "need": ["Invoices", "Demand letters, emails or lawyer's letters", "Notes on the debtor's position"],
+    "watch_out": ["A general percentage provision is not deductible (s.39).", "Loans to friends that were never business income do not qualify."],
+    "efiling_field": "Working Sheet HK-1",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": ["Public Ruling on bad debts (cited locally as PR 1/2002) was not re-checked for a newer edition."]
+  },
+  {
+    "slug": "capital-allowance-plant-machinery",
+    "name_en": "Capital allowances on business assets",
+    "name_ms": "Elaun modal",
+    "summary": "Instead of depreciation, claim an initial allowance of 20% plus an annual allowance of 20% (vehicles, heavy machinery), 14% (plant and machinery) or 10% (other assets such as furniture and office equipment); ICT equipment and software get 40% initial plus 20% annual.",
+    "topic": "self-employed",
+    "kind": "deduction",
+    "cap_rm": null,
+    "cap_basis": "none",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "dec-31",
+    "deadline_note": "You must own the asset and have it in use for the business at the end of the basis period (31 Dec 2026) to claim for YA 2026.",
+    "who": "Any person carrying on a business who incurs capital expenditure on plant or machinery used in the business, including sole proprietors and partners.",
+    "law": { "ref": "ITA 1967 s.42 and Schedule 3; Income Tax (Qualifying Plant Annual Allowances) Rules", "url": "https://www.hasil.gov.my/wp-content/uploads/20240521-akta-cukai-pendapatan-1967-akta-53.pdf" },
+    "sources": [
+      {
+        "url": "https://belanjawan.mof.gov.my/pdf/belanjawan2026/ucapan/tax-measures.pdf",
+        "title": "Budget 2026 Tax Measures, Appendix 21 (Current Position)",
+        "quote": "Companies are allowed to claim capital allowance on qualifying capital expenditure incurred for business purposes under Schedule 3, Income Tax Act 1967 as follows: Types of Assets Initial Allowance (%) Annual Allowance (%) Motor Vehicle, Heavy Machinery 20 20 Plant and General Machinery 20 14 Others 20 10 ICT Equipment and Computer Software 40 20",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/PR_6_2015.pdf",
+        "title": "LHDN Public Ruling No. 6/2015, Qualifying Expenditure and Computation of Capital Allowances (worked examples)",
+        "quote": "IA (RM500,000 X 20%) 100,000 AA (RM500,000 X 14%) 70,000 170,000",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/explanatorynotes_b2025_1.pdf",
+        "title": "Explanatory Notes Form B YA 2025, item B1",
+        "quote": "Claim for depreciation on the use of business assets is disallowed. However, it is allowed in the form of capital allowance which is deductible from the adjusted business / partnership income. The applicable rate of allowance depends on the type of asset.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Keep an asset register: cost, date first used, category.",
+      "In the year the asset is first used, claim initial allowance plus annual allowance.",
+      "Claim annual allowance each later year until the cost is fully written off.",
+      "On sale or disposal, compute the balancing allowance or charge.",
+      "For hire-purchase assets, claim only on the capital portion of instalments paid."
+    ],
+    "need": ["Purchase invoices", "Hire-purchase agreement and payment schedule", "Asset register", "Capital allowance schedule (Working Sheets HK-1.2 to HK-1.2A)"],
+    "watch_out": [
+      "Land never qualifies.",
+      "Apportion allowances for any private use of the asset.",
+      "Budget 2026 Appendix 21 describes these rates for 'Companies'; the same Schedule 3 rates apply to any person carrying on a business."
+    ],
+    "efiling_field": "Form B: capital allowance is deducted from adjusted income in Working Sheet HK-1; computed in HK-1.2 / HK-1.2A",
+    "ya2027": "No change to standard rates announced. Budget 2027 extends the 20% IA / 40% AA accelerated allowance to 31 Dec 2030 (see aca-budget-2026 entry).",
+    "confidence": "high",
+    "open_questions": ["P.U.(A) 52/2000 (annual allowance rates) itself was not read; rates confirmed through MOF Budget 2026 and PR 6/2015."]
+  },
+  {
+    "slug": "capital-allowance-motor-vehicle-cap",
+    "name_en": "Car capital allowance: RM100,000 / RM50,000 cap",
+    "name_ms": "Had perbelanjaan layak kenderaan bermotor",
+    "summary": "For a car not licensed for commercial transport, the cost you can claim capital allowance on is capped at RM100,000 if the car is new and costs RM150,000 or less, and at RM50,000 otherwise.",
+    "topic": "self-employed",
+    "kind": "rule",
+    "cap_rm": 100000,
+    "cap_basis": "none",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": "capital-allowance-plant-machinery",
+    "deadline": "dec-31",
+    "deadline_note": "The car must be owned and in business use at 31 Dec 2026.",
+    "who": "Businesses buying a passenger car (not a taxi, bus, lorry or other commercially licensed vehicle).",
+    "law": { "ref": "ITA 1967 Schedule 3 para 2(2) (cited via PR 6/2015)", "url": "https://www.hasil.gov.my/wp-content/uploads/PR_6_2015.pdf" },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/PR_6_2015.pdf",
+        "title": "LHDN Public Ruling No. 6/2015",
+        "quote": "QE for a vehicle that is not licensed for transportation of goods or passengers on a commercial basis is restricted to RM100,000 subject to the following conditions: (i) the vehicle is new; and (ii) the total cost of the vehicle does not exceed RM150,000. If the above conditions are not met, the QE is restricted to RM50,000.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/PR_6_2015.pdf",
+        "title": "LHDN Public Ruling No. 6/2015, meaning of new",
+        "quote": "“New” refers to a vehicle that has never been used and does not include used vehicle or reconditioned vehicle.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Check the car's total cost and whether it is new.",
+      "Cap qualifying expenditure at RM100,000 or RM50,000.",
+      "Apply 20% initial and 20% annual allowance on the capped amount, apportioned for private use."
+    ],
+    "need": ["Sale and purchase invoice", "Registration card", "Log of business vs private use"],
+    "watch_out": [
+      "A recond car or a new car costing over RM150,000 is capped at RM50,000.",
+      "On disposal, the sale price is scaled down in the same ratio as the cap."
+    ],
+    "efiling_field": "Working Sheet HK-1.2",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "small-value-assets",
+    "name_en": "Small value assets: 100% write-off",
+    "name_ms": "Elaun khas aset bernilai rendah",
+    "summary": "Assets costing RM2,000 or less each can be written off 100% in the year bought; for individuals (sole proprietors and partners) the total claimed is capped at RM20,000 a year.",
+    "topic": "self-employed",
+    "kind": "deduction",
+    "cap_rm": 20000,
+    "cap_basis": "per individual",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": "capital-allowance-plant-machinery",
+    "deadline": "dec-31",
+    "deadline_note": "You must own the asset and have it in business use at the end of the basis period (31 Dec 2026).",
+    "who": "Any person carrying on a business. The no-limit rule applies only to resident companies that meet the MSME criteria; sole proprietors and partners are subject to the RM20,000 cap.",
+    "law": { "ref": "ITA 1967 Schedule 3 para 19A; LHDN PR 4/2026", "url": "https://www.hasil.gov.my/wp-content/uploads/PR-No.4_2026-Special-Allowances-For-Small-Value-Assets.pdf" },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20240521-akta-cukai-pendapatan-1967-akta-53.pdf",
+        "title": "Income Tax Act 1967 (Act 53), Schedule 3 para 19A(1)",
+        "quote": "the value of each asset being not more than two thousand ringgit, and at the end of the basis period he was the owner of the asset and it was in use for the purposes of the business, there shall be made in lieu of the amount of the allowance which would otherwise fall to be made to him under paragraph 10 or 15, an allowance equal to the amount of that expenditure for that year of assessment: Provided that where the total qualifying plant expenditure in respect of such asset for each year of assessment exceeds the amount of twenty thousand ringgit, the total allowance that shall be made in respect of that expenditure under this paragraph shall be equal to such amount.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/PR-No.4_2026-Special-Allowances-For-Small-Value-Assets.pdf",
+        "title": "LHDN Public Ruling No. 4/2026 (30 September 2026), Special Allowances for Small Value Assets",
+        "quote": "Pursuant to subparagraph 19A(3) of Schedule 3 of the ITA, an MSMC is eligible to claim special allowance on small value assets without any limit if the company is a resident, incorporated in Malaysia and fulfills the criteria of MSMC.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/PR-No.4_2026-Special-Allowances-For-Small-Value-Assets.pdf",
+        "title": "LHDN Public Ruling No. 4/2026, Step 2",
+        "quote": "Identify these small value assets which do not include assets that have an expected life span of not more than 2 years.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "List assets bought in 2026 costing RM2,000 or less each, not on hire purchase.",
+      "Exclude items expected to last 2 years or less (those are revenue expenses).",
+      "Claim 100% on up to RM20,000 in total; claim normal capital allowances on the rest.",
+      "You may choose normal capital allowances instead for any asset."
+    ],
+    "need": ["Invoices showing unit price", "Asset register"],
+    "watch_out": [
+      "Hire-purchase assets do not qualify for the special allowance (PR 4/2026, Step 1).",
+      "If you sell the asset later, a balancing charge can arise."
+    ],
+    "efiling_field": "Working Sheet HK-1.2",
+    "ya2027": "Budget 2027 proposes raising the per-asset limit from RM2,000 to RM3,000 and the annual cap for 'companies other than MSMEs' from RM20,000 to RM30,000, from YA 2027 (Budget 2027 tax measures, Appendix 12). Not yet law.",
+    "confidence": "high",
+    "open_questions": ["Budget 2027 Appendix 12 words the RM30,000 cap for 'companies other than MSMEs'; whether the higher cap will also apply to individuals depends on the Finance Bill wording."]
+  },
+  {
+    "slug": "aca-budget-2026-ict-local-machinery",
+    "name_en": "Accelerated capital allowance: ICT, software and locally made machinery (Budget 2026)",
+    "name_ms": "Elaun modal dipercepatkan: peralatan ICT, perisian dan jentera buatan tempatan",
+    "summary": "ICT equipment, computer software, custom software development fees, and heavy or general machinery bought from local manufacturers between 11 Oct 2025 and 31 Dec 2026 get 20% initial plus 40% annual allowance, so the cost is written off in two years.",
+    "topic": "self-employed",
+    "kind": "incentive",
+    "cap_rm": null,
+    "cap_basis": "none",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "dec-31",
+    "deadline_note": "Qualifying expenditure must be incurred by 31 Dec 2026 (Budget 2027 proposes extending to 31 Dec 2030).",
+    "who": "Announced for companies. Whether sole proprietors and partners qualify depends on the gazetted rules, which were not located.",
+    "law": { "ref": "Budget 2026 tax measures Appendix 21; rules under ITA s.154 (gazette not located)", "url": "https://belanjawan.mof.gov.my/pdf/belanjawan2026/ucapan/tax-measures.pdf" },
+    "sources": [
+      {
+        "url": "https://belanjawan.mof.gov.my/pdf/belanjawan2026/ucapan/tax-measures.pdf",
+        "title": "Budget 2026 Tax Measures, Appendix 21",
+        "quote": "it is proposed qualifying capital expenditures be given Accelerated Capital Allowance (ACA) which can be fully claimed by companies within 2 years as follows: ... Procurement of Heavy Machinery from local manufacturers ... Procurement of plant and general machinery acquired from local manufacturers ... Purchase of ICT equipment and computer software ... Consultation, licensing and incidental fees related to customised computer software development ... Initial Allowance: 20% Annual Allowance: 40% ... For qualifying capital expenditure incurred from 11 October 2025 to 31 December 2026.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://belanjawan.mof.gov.my/pdf/belanjawan2027/ucapan/tax-measures.pdf",
+        "title": "Budget 2027 Tax Measures, Appendix 28",
+        "quote": "it is proposed that the ACA incentive be extended for 4 years. Effective Date For qualifying capital expenditure incurred from 1 January 2027 until 31 December 2030.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "If buying computers, software or machinery, complete the purchase and put the asset into use by 31 Dec 2026.",
+      "For machinery, get proof the supplier is a local manufacturer.",
+      "Check the gazetted rules before claiming as a sole proprietor."
+    ],
+    "need": ["Invoices dated within the window", "Supplier's manufacturer status evidence", "Software development contracts"],
+    "watch_out": [
+      "The Budget text says 'companies'; do not assume a sole proprietor qualifies until the rules are confirmed.",
+      "Standard ICT allowance (40% IA / 20% AA) remains available if this ACA does not apply."
+    ],
+    "efiling_field": "Working Sheet HK-1.2",
+    "ya2027": "Budget 2027 Appendix 28 proposes extending this ACA to qualifying expenditure incurred 1 Jan 2027 to 31 Dec 2030.",
+    "confidence": "medium",
+    "open_questions": [
+      "Gazetted P.U.(A) for the Budget 2026 ACA was not found; the LHDN draft ACA Public Ruling lists rules only up to P.U.(A) 162/2026 and does not include it.",
+      "Eligibility of individuals (sole proprietors, partners) is unconfirmed."
+    ]
+  },
+  {
+    "slug": "aca-ict-equipment-standard",
+    "name_en": "ICT equipment allowance (3-year write-off)",
+    "name_ms": "Elaun modal dipercepatkan peralatan ICT",
+    "summary": "A resident buying ICT equipment or software for business can claim 40% initial plus 20% annual allowance, writing it off over three years.",
+    "topic": "self-employed",
+    "kind": "incentive",
+    "cap_rm": null,
+    "cap_basis": "none",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": "capital-allowance-plant-machinery",
+    "deadline": "dec-31",
+    "deadline_note": "Asset must be owned and in use for the business by 31 Dec 2026.",
+    "who": "A person resident in Malaysia who buys listed ICT equipment (computers, printers, scanners, network gear, software packages) for business use, and has not claimed another incentive on it.",
+    "law": { "ref": "Income Tax (Accelerated Capital Allowance) (Information and Communication Technology Equipment) Rules 2024 [P.U.(A) 328/2024]", "url": "https://www.hasil.gov.my/wp-content/uploads/Public-Consultation-Accelerated-Capital-Allowance.pdf" },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Public-Consultation-Accelerated-Capital-Allowance.pdf",
+        "title": "LHDN draft Public Ruling on Accelerated Capital Allowance (public consultation 2026), para 7.8",
+        "quote": "ACA is granted at the rate of 40% for IA and 20% for AA. 7.8.5 This ITR is effective from the YA 2024 and applies on QE incurred by a resident in Malaysia in the basis period for a year of assessment for – (a) Purchase of any “information and communication technology equipment”",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://belanjawan.mof.gov.my/pdf/belanjawan2026/ucapan/tax-measures.pdf",
+        "title": "Budget 2026 Tax Measures, Appendix 21 (Current Position)",
+        "quote": "ICT Equipment and Computer Software 40 20",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": ["Check the item is on the ICT list in the rules.", "Claim 40% IA and 20% AA in the first year, then 20% AA each year until written off."],
+    "need": ["Invoices", "Asset register"],
+    "watch_out": ["Not claimable if you already claimed another incentive (e.g. reinvestment allowance, other ACA) on the same item.", "Items of RM2,000 or less may be better claimed as small value assets."],
+    "efiling_field": "Working Sheet HK-1.2",
+    "ya2027": null,
+    "confidence": "medium",
+    "open_questions": ["Source is a draft Public Ruling issued for consultation; P.U.(A) 328/2024 itself was not read."]
+  },
+  {
+    "slug": "aca-e-invoice-ict",
+    "name_en": "Accelerated capital allowance for e-invoicing ICT equipment",
+    "name_ms": "Elaun modal dipercepatkan peralatan ICT untuk e-Invois",
+    "summary": "ICT equipment bought to implement e-invoicing gets 20% initial plus 40% annual allowance for YA 2024 to YA 2027, if you meet the e-invoice timeline and run a registered business.",
+    "topic": "self-employed",
+    "kind": "incentive",
+    "cap_rm": null,
+    "cap_basis": "none",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "dec-31",
+    "deadline_note": "Expenditure incurred in the 2026 basis period counts for YA 2026; the rules end at YA 2027.",
+    "who": "A person resident in Malaysia carrying on a business registered with SSM, a business registration body, a local authority or a statutory body, who complies with the e-invoice implementation timeline.",
+    "law": { "ref": "Income Tax (Accelerated Capital Allowance) (ICT Equipment for the Implementation of Electronic Invoicing) Rules 2026 [P.U.(A) 162/2026]", "url": "https://www.hasil.gov.my/wp-content/uploads/Public-Consultation-Accelerated-Capital-Allowance.pdf" },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Public-Consultation-Accelerated-Capital-Allowance.pdf",
+        "title": "LHDN draft Public Ruling on Accelerated Capital Allowance, para 7.12",
+        "quote": "This ITR is effective from the YA 2024 to YA 2027 and applies in respect of QE incurred by a person resident in Malaysia within the basis period for a year of assessment in respect of: (a) the acquisition of any information and communication technology equipment for the purpose of implementing electronic invoicing; and (b) the installation of such information and communication equipment.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Public-Consultation-Accelerated-Capital-Allowance.pdf",
+        "title": "LHDN draft Public Ruling on ACA, para 7.12.2(d) and worked example",
+        "quote": "must carry on a business registered with: (i) the Companies Commission of Malaysia ; (ii) a business registration body; (iii) a local authority; or (iv) a statutory body. ... Initial allowance (20% x RM 40,000) 8,000 Annual allowance (40% x RM 40,000) 16,000",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Keep proof that each item was bought for e-invoicing.",
+      "Confirm you are issuing e-invoices under the LHDN timeline without relaxation.",
+      "Claim 20% IA and 40% AA."
+    ],
+    "need": ["Invoices", "Evidence of e-invoice implementation", "SSM or other business registration"],
+    "watch_out": ["You must not be relying on an e-invoice relaxation from LHDN.", "Businesses exempt from e-invoicing may not meet the timeline condition."],
+    "efiling_field": "Working Sheet HK-1.2",
+    "ya2027": "Rules already run to YA 2027. No Budget 2027 change found.",
+    "confidence": "medium",
+    "open_questions": ["Quoted from a draft Public Ruling issued for consultation; P.U.(A) 162/2026 text not read.", "How the 'implementation timeline' condition applies to small sole proprietors below the e-invoice revenue threshold is unclear."]
+  },
+  {
+    "slug": "e-invoice-implementation-deduction",
+    "name_en": "Deduction for e-invoice software consultancy (ESG deduction)",
+    "name_ms": "Potongan perbelanjaan pelaksanaan e-Invois (ESG)",
+    "summary": "MSMEs can deduct up to RM50,000 a year (YA 2024 to 2027) for consultancy fees to build customised e-invoice software and for external e-invoice implementation services.",
+    "topic": "self-employed",
+    "kind": "deduction",
+    "cap_rm": 50000,
+    "cap_basis": "per individual",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "dec-31",
+    "deadline_note": "Expenditure must be incurred in the 2026 basis period for YA 2026; the rules end at YA 2027.",
+    "who": "LHDN's Public Ruling describes the deduction for resident micro, small and medium companies (MSMCs). Whether unincorporated businesses qualify was not confirmed.",
+    "law": { "ref": "Income Tax (Deduction for Expenditure in relation to Environmental Preservation, Social and Governance) Rules 2025 [P.U.(A) 193/2025]", "url": "https://www.hasil.gov.my/wp-content/uploads/pr-8-2025-tax-treatment-for-micro-small-and-medium-companies.pdf" },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/pr-8-2025-tax-treatment-for-micro-small-and-medium-companies.pdf",
+        "title": "LHDN Public Ruling No. 8/2025, Tax Treatment for Micro, Small and Medium Companies, para 6.7",
+        "quote": "MSMCs resident in Malaysia are eligible to claim a tax deduction for expenditure incurred in relation to ESG for the YA 2024 to 2027 under the Income Tax (Deduction for Expenditure in Relation to Environmental Preservation, Social and Governance) Rules 2025 [P.U.(A) 193/2025], subject to a maximum of RM50,000 per YA. 6.7.2. ESG-related expenditure eligible for deduction includes: (a) consultation fees for the development of customized software for the implementation of e-Invoice in the business; and (b) services of external service providers related to the implementation of e-Invoice.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/pr-8-2025-tax-treatment-for-micro-small-and-medium-companies.pdf",
+        "title": "LHDN Public Ruling No. 8/2025, para 6.7.3",
+        "quote": "However, this deduction does not include: (a) expenditure incurred at the planning stage or initial procedures for the development of such customized software; and (b) consultation fees related to the issuance of e-Invoices through the MyInvois Portal.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": ["Keep the consultancy contract and invoices that show the work is for e-invoice implementation.", "Do not also claim the same cost under s.33.", "Confirm eligibility for an unincorporated business before claiming."],
+    "need": ["Consultant or vendor invoices", "Scope-of-work document"],
+    "watch_out": ["Planning-stage costs and MyInvois Portal consultancy are excluded.", "Cannot be combined with a s.33 claim or another s.154 rule on the same cost."],
+    "efiling_field": null,
+    "ya2027": null,
+    "confidence": "low",
+    "open_questions": ["P.U.(A) 193/2025 itself was not read; eligibility of sole proprietors and partnerships is unknown. Secondary sites describe it as available to 'MSMEs' generally.", "Form B field or claim code for this deduction not found."]
+  },
+  {
+    "slug": "equipment-for-disabled-employees",
+    "name_en": "Equipment and renovation for disabled employees",
+    "name_ms": "Potongan peralatan dan ubah suai premis untuk pekerja kurang upaya",
+    "summary": "Spending on equipment, or on altering or renovating premises, needed to help a disabled employee do their work is deductible in full, including amounts that would otherwise be capital.",
+    "topic": "self-employed",
+    "kind": "deduction",
+    "cap_rm": null,
+    "cap_basis": "none",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "dec-31",
+    "deadline_note": "Expenditure incurred in the 2026 basis period counts for YA 2026.",
+    "who": "Any business that employs a disabled person.",
+    "law": { "ref": "ITA 1967 s.34(6)(e)", "url": "https://www.hasil.gov.my/wp-content/uploads/20240521-akta-cukai-pendapatan-1967-akta-53.pdf" },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20240521-akta-cukai-pendapatan-1967-akta-53.pdf",
+        "title": "Income Tax Act 1967 (Act 53), s.34(6)(e)",
+        "quote": "(e) an amount equal to the amount of expenditure incurred by the relevant person in the relevant period on the provision of any equipment, or on the alteration or renovation of premises, necessary to assist any disabled person employed by him in the production of gross income of his from the business;",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": ["Keep records showing the employee is disabled and the equipment or works were needed for them.", "Claim the cost as a special deduction (claim code 101 in LHDN's claim code list)."],
+    "need": ["Employee's OKU card or JKM registration", "Invoices for equipment or renovation"],
+    "watch_out": ["Do not also claim capital allowances on the same cost."],
+    "efiling_field": "Claim code 101 (Appendix D claim codes, ITA s.34(6)(e)); field placement on Form B not confirmed",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": ["Current YA 2026 claim code list not located; code 101 is from LHDN's 2021 list."]
+  },
+  {
+    "slug": "double-deduction-disabled-employee-pay",
+    "name_en": "Double deduction for wages of disabled employees",
+    "name_ms": "Potongan dua kali ganda saraan pekerja kurang upaya",
+    "summary": "A business that employs a disabled person can claim a further deduction on that person's remuneration on top of the normal deduction.",
+    "topic": "self-employed",
+    "kind": "deduction",
+    "cap_rm": null,
+    "cap_basis": "none",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "dec-31",
+    "deadline_note": "Remuneration paid in the 2026 basis period counts for YA 2026.",
+    "who": "A 'person' (includes individuals) who employs a disabled employee in the business.",
+    "law": { "ref": "Income Tax (Deduction for Employment of Disabled Persons) Rules 1982 [P.U.(A) 73/1982], amended by P.U.(A) 204/2019", "url": "https://ef.hasil.gov.my/etftp2021/temp/kodtuntutanENG.pdf" },
+    "sources": [
+      {
+        "url": "https://ef.hasil.gov.my/etftp2021/temp/kodtuntutanENG.pdf",
+        "title": "LHDN Appendix D Claim Codes (2021), further deductions",
+        "quote": "202 Remuneration of disabled employees P.U. (A) 73/1982 W.e.f YA 1982 Person P.U. (A) 204/2019 [Amendments to P.U. (A) 73/1982] W.e.f YA 2019",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": ["Confirm the employee is registered as disabled.", "Keep payroll records.", "Claim the further deduction under claim code 202."],
+    "need": ["Employee's disability registration", "Payroll and EPF/SOCSO records"],
+    "watch_out": ["The amendment P.U.(A) 204/2019 may add conditions (such as a pay ceiling); check before claiming."],
+    "efiling_field": "Claim code 202 (further deductions)",
+    "ya2027": null,
+    "confidence": "medium",
+    "open_questions": ["P.U.(A) 73/1982 and P.U.(A) 204/2019 were not read; the further-deduction amount and any pay limit are unconfirmed.", "Source is a 2021 claim code list; still in force for YA 2026 is assumed, not verified."]
+  },
+  {
+    "slug": "further-deduction-senior-citizens-ex-convicts",
+    "name_en": "Further deduction for hiring senior citizens, ex-convicts and other vulnerable persons",
+    "name_ms": "Potongan tambahan mengambil bekerja warga emas, bekas banduan dan golongan rentan",
+    "summary": "Employers get a further deduction for hiring senior citizens aged 60+ earning up to RM4,000 a month, and ex-convicts, parolees, former drug dependants and similar groups; Budget 2026 extended both to YA 2026 to 2030.",
+    "topic": "self-employed",
+    "kind": "deduction",
+    "cap_rm": null,
+    "cap_basis": "none",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "dec-31",
+    "deadline_note": "Remuneration paid in the 2026 basis period counts for YA 2026.",
+    "who": "Employers. For senior citizens: employee 60 or older, full-time, monthly pay not over RM4,000, not the employer and no family relationship with the employer.",
+    "law": { "ref": "Income Tax (Deduction for Employment of Senior Citizen, Ex-Convict, Parolee, Supervised Person and Ex-Drug Dependant) Rules [P.U.(A) 164/2019 as amended]; Budget 2026 Appendices 33-34", "url": "https://belanjawan.mof.gov.my/pdf/belanjawan2026/ucapan/tax-measures.pdf" },
+    "sources": [
+      {
+        "url": "https://belanjawan.mof.gov.my/pdf/belanjawan2026/ucapan/tax-measures.pdf",
+        "title": "Budget 2026 Tax Measures, Appendix 34",
+        "quote": "further tax deduction was given to employers hiring senior citizens aged 60 years and above, subject to the following conditions: i. the employee is hired on a full-time basis; ii. the employee’s monthly remuneration does not exceed RM4,000; iii. the employer and employee are not the same individual; and iv. the employee has no familial relationship with the employer. ... it is proposed further tax deduction for employers hiring senior citizens be extended for 5 years. Effective Date For the year of assessment 2026 to 2030.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://belanjawan.mof.gov.my/pdf/belanjawan2026/ucapan/tax-measures.pdf",
+        "title": "Budget 2026 Tax Measures, Appendix 33",
+        "quote": "extended to Prisoners Released on Licence under Prisons Act 1995 as well as drug / substance dependants and misusers undergoing treatment and rehabilitation ... and ii. this incentive be given for 5 years. Effective Date From the year of assessment 2026 to 2030.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://ef.hasil.gov.my/etftp2021/temp/kodtuntutanENG.pdf",
+        "title": "LHDN Appendix D Claim Codes (2021)",
+        "quote": "225 Deduction for employment of senior citizen, ex-convict, parolee, P.U. (A) 47/2021 Employer supervised person and ex-drug dependant YA 2019 - YA 2025 [Amendments to P.U. (A) 164/2019]",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": ["Check the employee meets the group and pay conditions.", "Keep proof of status (IC for age, prison or AADK documents).", "Claim under claim code 225."],
+    "need": ["Employment contract", "Payroll records", "Proof of status"],
+    "watch_out": ["Family members do not qualify.", "Extension to YA 2026-2030 is from the Budget; confirm the amending rules are gazetted."],
+    "efiling_field": "Claim code 225 (further deductions)",
+    "ya2027": "Already extended to YA 2030 by Budget 2026. No Budget 2027 change found.",
+    "confidence": "medium",
+    "open_questions": ["Gazette extending P.U.(A) 164/2019 to YA 2026-2030 not located.", "The further deduction amount (e.g. 100% of remuneration) not confirmed from the rules."]
+  },
+  {
+    "slug": "hrd-training-double-deduction",
+    "name_en": "Double deduction for approved staff training (companies only)",
+    "name_ms": "Potongan dua kali latihan pekerja yang diluluskan",
+    "summary": "The double deduction for approved employee training is listed for companies; a sole proprietor deducts training costs and HRD Corp levy only once as a normal business expense.",
+    "topic": "self-employed",
+    "kind": "rule",
+    "cap_rm": null,
+    "cap_basis": "none",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "dec-31",
+    "deadline_note": "Training costs incurred in the 2026 basis period are deductible for YA 2026.",
+    "who": "Companies in manufacturing, non-manufacturing, hotel or tour operating business for the double deduction. Individuals: normal s.33 deduction only.",
+    "law": { "ref": "Income Tax (Deduction for Approved Training) Rules [P.U.(A) 61/1992 as amended]; ITA s.33", "url": "https://ef.hasil.gov.my/etftp2021/temp/kodtuntutanENG.pdf" },
+    "sources": [
+      {
+        "url": "https://ef.hasil.gov.my/etftp2021/temp/kodtuntutanENG.pdf",
+        "title": "LHDN Appendix D Claim Codes (2021), double deductions",
+        "quote": "203 Expenditure on approved training of employees for companies in P.U. (A) 61/1992 & Company manufacturing, non-manufacturing sector, hotel or tour operating P.U. (A) 212/1992 business",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": ["Deduct staff training fees and any HRD Corp levy you pay as ordinary business expenses."],
+    "need": ["Training invoices", "HRD Corp levy statements"],
+    "watch_out": ["Do not claim a double deduction as a sole proprietor."],
+    "efiling_field": null,
+    "ya2027": null,
+    "confidence": "medium",
+    "open_questions": ["Whether HRD Corp levy is treated as a s.33 deduction for individuals was not confirmed in a primary source.", "Claim code list is from 2021."]
+  },
+  {
+    "slug": "zakat-business-individual-rebate",
+    "name_en": "Zakat paid by a sole proprietor (tax rebate)",
+    "name_ms": "Rebat zakat (termasuk zakat perniagaan individu)",
+    "summary": "For individuals, zakat (including on business) paid to a state religious authority is a rebate that reduces tax ringgit for ringgit, up to the tax charged; the 2.5% zakat perniagaan deduction is only for companies and other non-individuals.",
+    "topic": "self-employed",
+    "kind": "rebate",
+    "cap_rm": null,
+    "cap_basis": "none",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "dec-31",
+    "deadline_note": "Zakat must be paid in 2026 to count for YA 2026.",
+    "who": "Muslim individuals who pay obligatory zakat or fitrah to an appropriate religious authority and have a receipt.",
+    "law": { "ref": "ITA 1967 s.6A(3) and s.6A(4); s.44(11A) excludes individuals", "url": "https://www.hasil.gov.my/wp-content/uploads/20240521-akta-cukai-pendapatan-1967-akta-53.pdf" },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20240521-akta-cukai-pendapatan-1967-akta-53.pdf",
+        "title": "Income Tax Act 1967 (Act 53), s.6A(3)-(4)",
+        "quote": "(3) A rebate shall be granted for a year of assessment for any zakat, fitrah or any other Islamic religious dues payment of which is obligatory and which are paid in the basis year for that year of assessment to, and evidenced by a receipt issued by, an appropriate religious authority established under any written law. ... (4) Where the total amount of the rebate under subsections (2), (2A) and (3) exceeds the income tax charged (before any such rebate) for any year of assessment, the excess shall not be paid to the individual",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20240521-akta-cukai-pendapatan-1967-akta-53.pdf",
+        "title": "Income Tax Act 1967 (Act 53), s.44(11A)",
+        "quote": "There shall be deducted pursuant to this subsection from the aggregate income of a person other than an offshore company excluding chargeable offshore company and individual for the relevant year ... an amount equal to the payment of zakat perniagaan",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": ["Pay zakat to your state zakat body by 31 Dec 2026.", "Keep the official receipt in your name.", "Enter the amount paid in the zakat rebate field."],
+    "need": ["Official zakat receipt in your name"],
+    "watch_out": ["Any rebate above your tax charged is lost, not refunded.", "Zakat deducted through salary (potongan gaji) also counts; avoid double counting."],
+    "efiling_field": "Form B, item B32 (Total rebate): Zakat and fitrah",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "pre-commencement-expenses",
+    "name_en": "Expenses before the business starts",
+    "name_ms": "Perbelanjaan sebelum permulaan perniagaan",
+    "summary": "Revenue expenses incurred before a business starts are generally not deductible because there is no business source yet; capital spending on assets for a business you are about to start is treated as incurred on the day the business starts, so capital allowances can still be claimed.",
+    "topic": "self-employed",
+    "kind": "rule",
+    "cap_rm": null,
+    "cap_basis": "none",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "other",
+    "deadline_note": "The start date of the business decides which costs count.",
+    "who": "Anyone starting a sole proprietorship, partnership or freelance business.",
+    "law": { "ref": "ITA 1967 s.33(1); Schedule 3 para 55 proviso", "url": "https://www.hasil.gov.my/wp-content/uploads/20240521-akta-cukai-pendapatan-1967-akta-53.pdf" },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20240521-akta-cukai-pendapatan-1967-akta-53.pdf",
+        "title": "Income Tax Act 1967 (Act 53), Schedule 3 para 55 proviso",
+        "quote": "Provided that, where a person incurs expenditure for the purposes of a business of his which he is about to carry on, that expenditure shall be deemed to be incurred when he commences to carry on the business.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://ef.hasil.gov.my/etftp2021/temp/kodtuntutanENG.pdf",
+        "title": "LHDN Appendix D Claim Codes (2021): limited statutory exceptions",
+        "quote": "115 Pre-commencement of business training expenses incurred P.U. (A) 160/1996 Company",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Fix and document your business start date (first sale, SSM registration, or first client).",
+      "Buy equipment for the business and keep invoices; claim capital allowances from the start year.",
+      "Where possible, time revenue costs (marketing, subscriptions) after the start date."
+    ],
+    "need": ["SSM registration", "First invoice to a customer", "Asset invoices"],
+    "watch_out": ["Specific pre-commencement deductions in the claim code list (e.g. training, code 115) are for companies.", "Initial costs to find the first tenant of a rental property are also not deductible (PR 12/2018)."],
+    "efiling_field": null,
+    "ya2027": null,
+    "confidence": "medium",
+    "open_questions": ["No LHDN ruling on pre-commencement revenue expenses for individuals was read; the 'generally not deductible' position is inferred from s.33(1) wording ('in the production of gross income from that source').", "Claim code 140 (P.U.(A) 361/2008, 'Resident person') relates to some pre-commencement expenses; its scope was not checked."]
+  },
+  {
+    "slug": "business-loss-current-year",
+    "name_en": "Business loss set against other income in the same year",
+    "name_ms": "Kerugian perniagaan tahun semasa",
+    "summary": "A loss from your business in 2026 can be deducted from your total income for YA 2026, including salary, rental and other income.",
+    "topic": "self-employed",
+    "kind": "deduction",
+    "cap_rm": null,
+    "cap_basis": "none",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "filing",
+    "deadline_note": "Claimed in the YA 2026 Form B, due 30 June 2027.",
+    "who": "Individuals with an adjusted loss from a business source.",
+    "law": { "ref": "ITA 1967 s.44(2)", "url": "https://www.hasil.gov.my/wp-content/uploads/20240521-akta-cukai-pendapatan-1967-akta-53.pdf" },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20240521-akta-cukai-pendapatan-1967-akta-53.pdf",
+        "title": "Income Tax Act 1967 (Act 53), s.44(2)",
+        "quote": "there shall be deducted pursuant to this subsection from the aggregate income of the relevant person for the relevant year the amount of any adjusted loss from a source of his for the basis period for the relevant year",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/explanatorynotes_b2025_1.pdf",
+        "title": "Explanatory Notes Form B YA 2025, item B15",
+        "quote": "Current year business / partnership losses can be deducted from the same year’s aggregate income.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": ["Compute the business loss in Working Sheet HK-1.3.", "Enter it in the current year business loss field.", "Any unused loss carries forward (see next entry)."],
+    "need": ["Income statement", "Tax computation"],
+    "watch_out": ["A loss from non-business letting (s.4(d)) cannot be set off or carried forward (PR 12/2018)."],
+    "efiling_field": "Form B, item B15 (Current year business losses)",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "business-loss-carried-forward",
+    "name_en": "Unused business losses carried forward (10 years)",
+    "name_ms": "Kerugian perniagaan dibawa ke hadapan",
+    "summary": "Unused business losses carry forward and can only be set against future business income, for up to 10 consecutive years of assessment; any balance after that is lost. The same 10-year limit applies to individuals and companies.",
+    "topic": "self-employed",
+    "kind": "deduction",
+    "cap_rm": null,
+    "cap_basis": "none",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "filing",
+    "deadline_note": "Claimed in each Form B; track the year each loss arose.",
+    "who": "Any person with unabsorbed business losses.",
+    "law": { "ref": "ITA 1967 s.43(2), s.44(5F)", "url": "https://www.hasil.gov.my/wp-content/uploads/20240521-akta-cukai-pendapatan-1967-akta-53.pdf" },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20240521-akta-cukai-pendapatan-1967-akta-53.pdf",
+        "title": "Income Tax Act 1967 (Act 53), s.44(5F)",
+        "quote": "(5F) Notwithstanding subsection (4) or (5), the amount ascertained under either of those subsections for any relevant year shall only be deductible in accordance with subsection 43(2) for a period of ten consecutive years of assessment and that period commences immediately following the relevant year of assessment and any amount or balance of the amount which is not deductible at the end of that period shall be disregarded for the purposes of this Act.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/explanatorynotes_b2025_1.pdf",
+        "title": "Explanatory Notes Form B YA 2025, item B5",
+        "quote": "Business / partnership losses suffered in earlier year / years of assessment brought forward to the current year to be set off against business / partnership income.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": ["Keep a loss schedule showing each year's loss and how much has been used.", "Each year, set brought-forward losses against business income first, oldest first.", "Drop any amount older than 10 years."],
+    "need": ["Loss schedule (Working Sheet HK-1.3)", "Prior years' tax computations"],
+    "watch_out": ["Brought-forward losses cannot reduce employment or rental (s.4(d)) income.", "Item B5 is capped at the amount in B4 (business income)."],
+    "efiling_field": "Form B, item B5 (Business losses brought forward)",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": ["Transitional start year for the 10-year count (losses from YA 2018 and earlier) not re-checked."]
+  },
+  {
+    "slug": "basis-period-timing",
+    "name_en": "Timing: spend by 31 December",
+    "name_ms": "Tempoh asas: perbelanjaan sebelum 31 Disember",
+    "summary": "For a business with a 31 December year end, an expense counts for YA 2026 only if incurred by 31 Dec 2026, and an asset gets capital allowances for YA 2026 only if owned and in use at 31 Dec 2026.",
+    "topic": "filing",
+    "kind": "rule",
+    "cap_rm": null,
+    "cap_basis": "none",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "dec-31",
+    "deadline_note": "31 Dec 2026 for most individuals; Form B for YA 2026 is due 30 June 2027.",
+    "who": "Sole proprietors and partners whose accounts close on 31 December.",
+    "law": { "ref": "ITA 1967 s.33(1) ('incurred during that period'); Schedule 3 para 19A and para 13", "url": "https://www.hasil.gov.my/wp-content/uploads/20240521-akta-cukai-pendapatan-1967-akta-53.pdf" },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20240521-akta-cukai-pendapatan-1967-akta-53.pdf",
+        "title": "Income Tax Act 1967 (Act 53), s.33(1)",
+        "quote": "all outgoings and expenses wholly and exclusively incurred during that period by that person in the production of gross income from that source",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20240521-akta-cukai-pendapatan-1967-akta-53.pdf",
+        "title": "Income Tax Act 1967 (Act 53), Schedule 3 para 19A(1)",
+        "quote": "at the end of the basis period he was the owner of the asset and it was in use for the purposes of the business",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": ["Before 31 December, review planned purchases you need anyway.", "Make sure assets are delivered and in use by 31 December, not just ordered.", "Collect invoices dated in 2026."],
+    "need": ["Delivery orders", "Invoices dated 2026"],
+    "watch_out": ["Spending only to cut tax still costs more than the tax saved.", "A deposit paid is not the same as the asset being in use."],
+    "efiling_field": null,
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "rental-income-deductible-expenses",
+    "name_en": "Rental income: expenses you can deduct",
+    "name_ms": "Pendapatan sewa: perbelanjaan yang boleh ditolak",
+    "summary": "If you let a property without providing comprehensive maintenance services, rent is non-business income and you can deduct assessment, quit rent, loan interest, fire insurance, rent collection and renewal costs, and ordinary repairs.",
+    "topic": "investing",
+    "kind": "deduction",
+    "cap_rm": null,
+    "cap_basis": "none",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "dec-31",
+    "deadline_note": "Expenses for 2026 count against 2026 rent.",
+    "who": "Individuals who rent out houses, condos, shops or land under s.4(d) (no comprehensive, active maintenance services).",
+    "law": { "ref": "ITA 1967 s.4(d), s.33(1); LHDN PR 12/2018", "url": "https://www.hasil.gov.my/wp-content/uploads/PR_12_2018.pdf" },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/PR_12_2018.pdf",
+        "title": "LHDN Public Ruling No. 12/2018, Income from Letting of Real Property, para 8.2",
+        "quote": "Examples of direct expenses which are deductible from gross income of letting of real property are as follows: (a) Assessment and quit rent ... (b) Interest on loan Interest paid on loan taken to finance the purchase of real property which is rented out. (c) Fire insurance premium ... (d) Expense on rent collection Rent collection fee and legal expense incurred to enforce rent collection. (e) Expense on rent renewal Expense incurred to renew tenancy or to change tenant. (f) Expense on repair Expense on ordinary repair to maintain the real property in its existing state.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/PR_12_2018.pdf",
+        "title": "LHDN Public Ruling No. 12/2018, para 8.3",
+        "quote": "Examples of such expense are cost to obtain the first tenant such as advertising cost, legal cost to prepare rental agreement, stamp duty and commission for real property agent.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/PR_12_2018.pdf",
+        "title": "LHDN Public Ruling No. 12/2018, para 8.4.1",
+        "quote": "if the period the real property is not rented out occurs after it has been let out and it is clear that it is ready to be let out, then expenses during that period are allowable",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Total the rent received in 2026 for each property.",
+      "Deduct assessment, quit rent, loan interest, fire insurance and ordinary repairs for the let period.",
+      "Apportion expenses for months before the property was first let.",
+      "Declare the net rental income on Form BE or Form B."
+    ],
+    "need": ["Tenancy agreement (stamped)", "Rent records", "Assessment and quit rent bills", "Loan interest statement", "Repair receipts"],
+    "watch_out": [
+      "Costs to get the first tenant (agent commission, stamp duty, legal fees, ads) are not deductible.",
+      "Renovations and upgrades are capital, not repairs.",
+      "No capital allowances on furniture for s.4(d) letting; allowances apply only when letting is a business (PR 12/2018 para 10.1)."
+    ],
+    "efiling_field": "Form BE/B: Rents from sources in Malaysia (item B9 on Form B YA 2025)",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": ["PR 12/2018 is the 2018 edition; a newer edition was not found.", "Treatment of furniture replacement for s.4(d) letting not confirmed in the primary text read."]
+  },
+  {
+    "slug": "rental-loss-non-business",
+    "name_en": "Rental loss: cannot offset salary",
+    "name_ms": "Kerugian sewa bukan perniagaan",
+    "summary": "A loss from non-business letting cannot be set off against other income and cannot be carried forward; it is lost.",
+    "topic": "investing",
+    "kind": "rule",
+    "cap_rm": null,
+    "cap_basis": "none",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "filing",
+    "deadline_note": "Applies when filing YA 2026.",
+    "who": "Landlords taxed under s.4(d).",
+    "law": { "ref": "LHDN PR 12/2018 para 7", "url": "https://www.hasil.gov.my/wp-content/uploads/PR_12_2018.pdf" },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/PR_12_2018.pdf",
+        "title": "LHDN Public Ruling No. 12/2018",
+        "quote": "Adjusted loss from the letting of real property under paragraph 4(d) of the ITA amounting to RM3,000 cannot be deducted against the aggregate income and cannot be carried forward to subsequent years of assessment.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/PR_12_2018.pdf",
+        "title": "LHDN Public Ruling No. 12/2018, para 7.1(b)",
+        "quote": "all real properties is a non-business source, all the real properties can be grouped as one non-business source under paragraph 4(d) of the ITA.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": ["Group all your non-business rental properties as one source so profits and losses between them net off.", "Accept that any net loss is not usable."],
+    "need": ["Per-property income and expense schedule"],
+    "watch_out": ["Do not enter a rental loss to reduce employment income."],
+    "efiling_field": null,
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "residential-rental-50-percent-exemption-expired",
+    "name_en": "50% residential rental exemption: no longer available",
+    "name_ms": "Pengecualian 50% pendapatan sewa kediaman: tidak lagi berkuat kuasa",
+    "summary": "The 50% exemption on residential rent of up to RM2,000 a month, which many websites still mention, is not available for YA 2026 based on the sources found.",
+    "topic": "investing",
+    "kind": "rule",
+    "cap_rm": null,
+    "cap_basis": "none",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "other",
+    "deadline_note": "No current order found.",
+    "who": "Resident citizen landlords of residential homes.",
+    "law": { "ref": "Income Tax (Exemption) (No. 2) Order 2019 [P.U.(A) 55/2019], YA 2018 only", "url": "https://www.parlimen.gov.my/ipms/eps/2019-04-03/ST.73.2019%20-%2073.pdf" },
+    "sources": [
+      {
+        "url": "https://www.parlimen.gov.my/ipms/eps/2019-04-03/ST.73.2019%20-%2073.pdf",
+        "title": "Income Tax (Exemption) (No. 2) Order 2019 [P.U.(A) 55/2019]",
+        "quote": "This Order is deemed to have effect for the year of assessment 2018. ... (b) the monthly rental amount received from each residential property does not exceed two thousand ringgit; (c) the tenancy agreement between the landlord and the tenant which has been executed and stamped comes into effect on or after 1 January 2018; and (d) the residential property is rented out for any period from 1 January 2018",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/explanatorynotes_b2025_1.pdf",
+        "title": "Explanatory Notes Form B YA 2025, item B9",
+        "quote": "Rental received in respect of houses, shop houses, land, plant, machines, furniture and other similar assets.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": ["Declare the full net rental income.", "Do not claim the 50% exemption unless LHDN publishes a current order."],
+    "need": [],
+    "watch_out": ["Blogs say the exemption was extended to YA 2025; no gazetted extension was found and the YA 2025 Form B notes do not mention any rental exemption."],
+    "efiling_field": null,
+    "ya2027": "Budget 2027 tax measures contain no rental income exemption.",
+    "confidence": "medium",
+    "open_questions": ["Budget 2021 is reported to have extended this exemption to YA 2025 through later orders; those orders were not located. Either way, nothing covers YA 2026."]
+  },
+  {
+    "slug": "dividend-tax-2-percent",
+    "name_en": "Dividend tax: 2% on Malaysian dividends above RM100,000",
+    "name_ms": "Cukai dividen 2%",
+    "summary": "Dividends from Malaysian companies are exempt up to RM100,000 a year; the part above RM100,000 is taxed at 2% on the related chargeable income.",
+    "topic": "investing",
+    "kind": "rule",
+    "cap_rm": 100000,
+    "cap_basis": "per individual",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "filing",
+    "deadline_note": "Declared in the YA 2026 return.",
+    "who": "Resident and non-resident individual shareholders, including those holding through nominees, receiving dividends from listed or unlisted Malaysian companies.",
+    "law": { "ref": "ITA 1967 Schedule 1 Part XXII; Income Tax Rules (Determination of Individual Taxable Income Regarding Dividends) 2025 [P.U.(A) 148/2025]", "url": "https://www.hasil.gov.my/wp-content/uploads/explanatorynotes_b2025_1.pdf" },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/explanatorynotes_b2025_1.pdf",
+        "title": "Explanatory Notes Form B YA 2025, item B8",
+        "quote": "(i) Dividend income received by individual shareholders from income paid, credited or distributed from company profits covering listed shares and unlisted shares in Malaysia. Dividend income includes payments in monetary or other forms; (ii) Individual shareholders consist of resident and non-resident individuals; and (iii) Individuals who hold shares through nomination. The imposition of tax on individuals for dividend income exceeding RM100,000 is at a rate of 2% on taxable income related to dividend income under Part XXII Schedule 1 of the ITA.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/explanatorynotes_b2025_1.pdf",
+        "title": "Explanatory Notes Form B YA 2025, item B8 example",
+        "quote": "The amount of RM100,000 should be deducted from the dividend statutory income.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": ["Add up dividends received in 2026 from Malaysian companies.", "If over RM100,000, report the excess as dividend statutory income.", "If filing jointly, enter your spouse's dividend income in the joint-assessment fields."],
+    "need": ["Dividend vouchers", "CDS statements"],
+    "watch_out": ["The RM100,000 applies per individual.", "Reliefs reduce the dividend chargeable income proportionately under P.U.(A) 148/2025."],
+    "efiling_field": "Form B/BE item B8 (statutory income from dividends); B22a/B22b for joint assessment",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": ["Which payouts are excluded (e.g. ASNB, unit trust distributions, exempt-account dividends) was not confirmed from a primary source."]
+  },
+  {
+    "slug": "llp-profit-distribution-2-percent",
+    "name_en": "LLP profit distributions: 2% above RM100,000",
+    "name_ms": "Agihan keuntungan PLT: 2% melebihi RM100,000",
+    "summary": "From YA 2026, profit an individual partner receives from a Malaysian LLP is exempt up to RM100,000; the excess is taxed at 2% on the related chargeable income.",
+    "topic": "investing",
+    "kind": "rule",
+    "cap_rm": 100000,
+    "cap_basis": "per individual",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "filing",
+    "deadline_note": "First applies to YA 2026, filed in 2027.",
+    "who": "Resident and non-resident individuals who are partners of a limited liability partnership.",
+    "law": { "ref": "ITA 1967 s.54C, Schedule 1 Part XXIII, Schedule 6 para 12D (inserted by Finance Act 2025, Act 874)", "url": "https://494075.fs1.hubspotusercontent-na1.net/hubfs/494075/compliance-portal/act-874-finance-act-2025.pdf" },
+    "sources": [
+      {
+        "url": "https://494075.fs1.hubspotusercontent-na1.net/hubfs/494075/compliance-portal/act-874-finance-act-2025.pdf",
+        "title": "Finance Act 2025 (Act 874), s.17 inserting Part XXIII Schedule 1 ITA",
+        "quote": "income tax shall be charged upon the income of an individual, who is a partner of a limited liability partnership, which consists of profits derived from Malaysia paid, credited or distributed, whether in cash or in kind, to the individual by the limited liability partnership, in excess of one hundred thousand ringgit at the rate of two per cent on every ringgit of the chargeable income in respect of such profits.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://494075.fs1.hubspotusercontent-na1.net/hubfs/494075/compliance-portal/act-874-finance-act-2025.pdf",
+        "title": "Finance Act 2025 (Act 874), s.18 inserting Schedule 6 para 12D",
+        "quote": "12d. Any profit paid, credited or distributed, whether in cash or in kind, to a partner who is an individual, by a limited liability partnership, amounting to one hundred thousand ringgit or less.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://belanjawan.mof.gov.my/pdf/belanjawan2026/ucapan/tax-measures.pdf",
+        "title": "Budget 2026 Tax Measures, Appendix 7",
+        "quote": "Partners are required to report the profit distributions received from LLP in the Income Tax Return Form for the basis year of the year of assessment. Effective Date From the year of assessment 2026.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": ["Add up LLP profit distributions received in 2026.", "Report them in your YA 2026 return.", "Tax applies only to the part above RM100,000."],
+    "need": ["LLP distribution records", "LLP's accounts"],
+    "watch_out": ["Remuneration from the LLP (e.g. salary) is taxed normally at progressive rates, separately from profit distributions."],
+    "efiling_field": null,
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": ["Finance Act text was read from a third-party hosted copy of the gazetted Act; lom.agc.gov.my copy not retrieved.", "Form B field for LLP distributions for YA 2026 not yet published."]
+  },
+  {
+    "slug": "interest-income-exempt",
+    "name_en": "Bank and Tabung Haji interest is tax-free",
+    "name_ms": "Faedah simpanan bank dikecualikan cukai",
+    "summary": "Interest a resident individual earns on deposits with licensed banks, Islamic banks, development financial institutions, Tabung Haji, MBSB, Borneo Housing Finance and registered co-operatives is exempt.",
+    "topic": "investing",
+    "kind": "exemption",
+    "cap_rm": null,
+    "cap_basis": "none",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "other",
+    "deadline_note": "No action needed.",
+    "who": "Individuals resident in Malaysia.",
+    "law": { "ref": "ITA 1967 Schedule 6 (as described in Form B notes item B10); Schedule 6 para 35 for government securities and approved sukuk", "url": "https://www.hasil.gov.my/wp-content/uploads/explanatorynotes_b2025_1.pdf" },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/explanatorynotes_b2025_1.pdf",
+        "title": "Explanatory Notes Form B YA 2025, item B10",
+        "quote": "Income in respect of interest received by individuals resident in Malaysia from money deposited with the following institutions is tax exempt: (i) A bank or a finance company licensed or deemed to be licensed under the Financial Services Act 2013; (ii) A bank licensed under the Islamic Financial Services Act 2013; (iii) A development financial institution prescribed under the Development Financial Institutions Act 2002; (iv) The Lembaga Tabung Haji established under the Tabung Haji Act 1995; (v) The Malaysia Building Society Berhad ... (vi) The Borneo Housing Finance Berhad ... and (vii) Co-operative societies registered under the Co-operative Societies Act 1993.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20240521-akta-cukai-pendapatan-1967-akta-53.pdf",
+        "title": "Income Tax Act 1967, Schedule 6 para 35",
+        "quote": "Interest or discount paid or credited to any individual, unit trust and listed closed-end fund— (a) in respect of securities or bonds issued or guaranteed by the Government; or (b) in respect of debentures, or sukuk other than convertible loan stock, approved or authorized by, or lodged with, the Securities Commission; ... (d) in respect of Bon Simpanan Malaysia",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": ["Do not declare exempt deposit interest."],
+    "need": [],
+    "watch_out": ["Interest from private loans you make is taxable."],
+    "efiling_field": "Form B item B10 (interest) only for taxable interest",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "foreign-sourced-income-individual-exempt",
+    "name_en": "Foreign income remitted by individuals is exempt until 2036",
+    "name_ms": "Pengecualian pendapatan sumber luar negara individu",
+    "summary": "Foreign-sourced income a resident individual brings into Malaysia is exempt from 1 Jan 2022 to 31 Dec 2036, except income of partnership businesses.",
+    "topic": "investing",
+    "kind": "exemption",
+    "cap_rm": null,
+    "cap_basis": "none",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "other",
+    "deadline_note": "Exemption runs to 31 Dec 2036.",
+    "who": "Resident individuals, excluding income from a partnership business.",
+    "law": { "ref": "Income Tax (Exemption) (No. 6) Order 2022 as amended (cited via Budget 2026 Appendix 8)", "url": "https://belanjawan.mof.gov.my/pdf/belanjawan2026/ucapan/tax-measures.pdf" },
+    "sources": [
+      {
+        "url": "https://belanjawan.mof.gov.my/pdf/belanjawan2026/ucapan/tax-measures.pdf",
+        "title": "Budget 2026 Tax Measures, Appendix 8 (Current Position)",
+        "quote": "tax exemptions are given on a periodic basis for the following FSI: ... ii. income received by individual taxpayers excluding partnership businesses, from 1 January 2022 to 31 December 2036;",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": ["Keep records of the foreign income and remittance in case LHDN asks."],
+    "need": ["Foreign bank statements", "Remittance records"],
+    "watch_out": ["The exemption order has conditions (e.g. the income must have been taxed abroad for some types); check the order.", "Partnership business income is excluded."],
+    "efiling_field": null,
+    "ya2027": null,
+    "confidence": "medium",
+    "open_questions": ["The exemption order and its conditions (subject-to-tax requirement for some income) were not read; figure confirmed only through MOF Budget text."]
+  },
+  {
+    "slug": "cgt-not-for-individuals",
+    "name_en": "Capital gains tax does not apply to individuals",
+    "name_ms": "Cukai keuntungan modal tidak dikenakan ke atas individu",
+    "summary": "Malaysia's capital gains tax on unlisted shares and foreign capital assets is charged only on companies, LLPs, trust bodies and co-operatives, so an individual selling shares directly is not charged CGT.",
+    "topic": "investing",
+    "kind": "rule",
+    "cap_rm": null,
+    "cap_basis": "none",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "other",
+    "deadline_note": "No action needed.",
+    "who": "Individuals holding shares in their own name.",
+    "law": { "ref": "ITA 1967 Part XIX/s.65C; LHDN Guidelines on Capital Gains Tax for Unlisted Shares (21 Sep 2026)", "url": "https://www.hasil.gov.my/wp-content/uploads/Guidelines-on-Capital-Gains-Tax-for-Unlisted-Shares.pdf" },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Guidelines-on-Capital-Gains-Tax-for-Unlisted-Shares.pdf",
+        "title": "LHDN Guidelines on Capital Gains Tax for Unlisted Shares (21 September 2026), para 4.1",
+        "quote": "A company, limited liability partnership, trust body or co-operative society including a Labuan entity that is subject to tax under the ITA (disposer), is chargeable person to CGT.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": ["No CGT filing needed for shares held personally."],
+    "need": [],
+    "watch_out": [
+      "If you trade shares as a business, gains can be taxed as business income.",
+      "Shares in a real property company are subject to RPGT for individuals (see RPGT entries)."
+    ],
+    "efiling_field": null,
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "rpgt-individual-exemption-10k-or-10pct",
+    "name_en": "RPGT: exemption of RM10,000 or 10% of the gain",
+    "name_ms": "Pengecualian CKHT: RM10,000 atau 10% keuntungan",
+    "summary": "When an individual sells property, RM10,000 or 10% of the chargeable gain, whichever is higher, is exempt from RPGT on each disposal.",
+    "topic": "investing",
+    "kind": "exemption",
+    "cap_rm": null,
+    "cap_basis": "none",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "other",
+    "deadline_note": "Applied on each disposal; RPGT form due within 60 days of disposal.",
+    "who": "Individuals only. If you sell only part of your share, the RM10,000 is scaled by the proportion sold.",
+    "law": { "ref": "RPGT Act 1976 Schedule 4 para 2", "url": "https://www.hasil.gov.my/ckht/pengecualian/" },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/ckht/pengecualian/",
+        "title": "LHDN, CKHT: Pengecualian (updated 22/06/2026)",
+        "quote": "Pengecualian perenggan 2 Jadual 4 hanya dinikmati oleh individu dan diberi seperti berikut: Pelupusan keseluruhan bahagian milik individu Pengecualian adalah sebanyak RM10,000 atau 10% daripada keuntungan yang boleh dikenakan cukai, yang mana lebih tinggi.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": ["Compute the chargeable gain (disposal price minus acquisition price and allowable costs).", "Deduct the higher of RM10,000 or 10% of the gain.", "Apply the rate for your holding period."],
+    "need": ["Sale and purchase agreements (buy and sell)", "Receipts for renovations and legal fees"],
+    "watch_out": ["Partial disposals get a proportionate RM10,000."],
+    "efiling_field": "Form CKHT 1A (via e-CKHT, MyTax)",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "rpgt-private-residence-once",
+    "name_en": "RPGT: once-in-a-lifetime private residence exemption",
+    "name_ms": "Pengecualian CKHT kediaman persendirian (sekali seumur hidup)",
+    "summary": "A Malaysian citizen or permanent resident can elect once in a lifetime to fully exempt the gain on selling one private residence.",
+    "topic": "investing",
+    "kind": "exemption",
+    "cap_rm": null,
+    "cap_basis": "none",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "other",
+    "deadline_note": "Elect through Form CKHT 3 when filing the disposal; the election cannot be withdrawn.",
+    "who": "Individual Malaysian citizens or permanent residents. The home must be owned by you and occupied, or certified fit to be occupied, as a residence.",
+    "law": { "ref": "RPGT Act 1976 s.8", "url": "https://www.hasil.gov.my/ckht/pengecualian/" },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/ckht/pengecualian/",
+        "title": "LHDN, CKHT: Pengecualian",
+        "quote": "Pengecualian hanya layak dinikmati oleh individu sekali seumur hidup. ... Hanya individu warganegara Malaysia atau pemastautin tetap Malaysia sahaja yang layak mendapat pengecualian; Pengecualian diberi untuk satu kediaman persendirian sahaja; dan Pemilihan pengecualian hendaklah dibuat melalui Borang CKHT 3 secara elektronik melalui e-CKHT dan tidak boleh ditarik balik.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": ["Decide whether this sale is the best use of your one-time election (e.g. a short holding period with a large gain).", "Submit Form CKHT 3 electronically with the disposal return."],
+    "need": ["Proof of occupation (utility bills, address on IC)", "Sale and purchase agreements"],
+    "watch_out": ["Once used, it is gone for life.", "If you sell after 5 full years, the rate for citizens is 0% anyway, so the election may be wasted."],
+    "efiling_field": "Form CKHT 3 (e-CKHT)",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "rpgt-rates-citizens-0-after-5-years",
+    "name_en": "RPGT rates for Malaysian individuals: 0% from the sixth year",
+    "name_ms": "Kadar CKHT individu warganegara",
+    "summary": "For Malaysian citizens and partnerships, RPGT is 30% if sold within 3 years, 20% in the fourth year, 15% in the fifth year and 0% in the sixth year onward.",
+    "topic": "investing",
+    "kind": "rule",
+    "cap_rm": null,
+    "cap_basis": "none",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "other",
+    "deadline_note": "Holding period runs from acquisition date to disposal date (dates of the agreements).",
+    "who": "Disposers under Part I Schedule 5: Malaysian individuals and partnerships. Non-citizen non-PR individuals pay 30% for 5 years and 10% after.",
+    "law": { "ref": "RPGT Act 1976 Schedule 5 Part I", "url": "https://www.hasil.gov.my/wp-content/uploads/navigasi-hasil-2026.pdf" },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/navigasi-hasil-2026.pdf",
+        "title": "LHDN Navigasi HASiL 2026, Real Property Gains Tax, Part I Schedule 5",
+        "quote": "The disposers in Part I are other than the disposers of the Part II and III categories. For example Malaysian individuals and partnerships. ... W.e.f. 1.1.2022: Within two years 30; In the third year 30; In the fourth year 20; In the fifth year 15; In the sixth year and thereafter 0",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/navigasi-hasil-2026.pdf",
+        "title": "LHDN Navigasi HASiL 2026, RPGT payment",
+        "quote": "3% : Disposers other than those subject to 5% and 7%. ... Payment of tax balance within 30 days from the date of disposal.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": ["Check the date of your purchase agreement.", "If close to the 5-year mark, consider timing the sale agreement after it.", "Buyer retains 3% of the price and pays it to LHDN; you file e-CKHT within 60 days and settle any balance within 30 days."],
+    "need": ["Purchase and sale agreements", "Proof of costs"],
+    "watch_out": ["RPGT is self-assessed from 1 Jan 2025.", "Allowable losses carried forward are limited to 9 years from YA 2026 (Finance Act 2025 s.20)."],
+    "efiling_field": "Form CKHT 1A (e-CKHT)",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": ["Rates table was extracted from a PDF with columns; the quoted text is re-assembled from table cells."]
+  },
+  {
+    "slug": "equity-crowdfunding-exemption",
+    "name_en": "Equity crowdfunding investment exemption",
+    "name_ms": "Pengecualian pelaburan ekuiti urun dana (ECF)",
+    "summary": "Individuals who invest through an SC-approved ECF platform get income exempted equal to 50% of the amount invested, up to RM50,000 a year and 10% of aggregate income.",
+    "topic": "investing",
+    "kind": "exemption",
+    "cap_rm": 50000,
+    "cap_basis": "per individual",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "dec-31",
+    "deadline_note": "Investment must be made by 31 Dec 2026 (current window 1 Jan 2021 to 31 Dec 2026).",
+    "who": "Resident individuals investing in cash for shares through an approved ECF platform, or through an LLP nominee or nominee company; no family ties with the investee company; hold for 2 years.",
+    "law": { "ref": "Income Tax (Exemption) (No. 4) Order 2022 [P.U.(A) 142/2022], amended by P.U.(A) 367/2024", "url": "https://www.hasil.gov.my/wp-content/uploads/explanatorynotes_b2025_1.pdf" },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/explanatorynotes_b2025_1.pdf",
+        "title": "Explanatory Notes Form B YA 2025, item B13(ii)",
+        "quote": "Tax incentive for an investment made by an individual resident in an investee company on or after 1 January 2021 but not later than 31 December 2026 ... (a) The investment is not disposed of (in full or in part) within two (2) years from the date the investment is made; and (b) an amount equal to fifty per cent of the amount of investment made by the qualifying individual and shall not exceed fifty thousand ringgit for each year of assessment; and (c) limited to ten per cent of the aggregate income of the qualifying individual",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://belanjawan.mof.gov.my/pdf/belanjawan2027/ucapan/tax-measures.pdf",
+        "title": "Budget 2027 Tax Measures, Appendix 26",
+        "quote": "The investors must not have family ties with the investee company; ... it is proposed that the tax incentive be extended for 4 years. Effective Date For investment made from 1 January 2027 until 31 December 2030.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": ["Invest through an SC-approved ECF platform by 31 Dec 2026.", "Keep the SC verification of investor, investee and amount.", "Hold the shares for at least 2 years.", "Claim 50% of the investment (max RM50,000, and max 10% of aggregate income)."],
+    "need": ["Platform investment confirmation", "SC verification", "Share certificates"],
+    "watch_out": ["Any excess over 10% of aggregate income is lost, not carried forward.", "Selling within 2 years breaks the condition."],
+    "efiling_field": "Form B/BE item B13 (approved investment under angel investor / equity crowdfunding)",
+    "ya2027": "Budget 2027 Appendix 26 proposes extending the incentive to investments made 1 Jan 2027 to 31 Dec 2030.",
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "angel-investor-exemption",
+    "name_en": "Angel investor exemption (tech start-ups)",
+    "name_ms": "Pengecualian pelabur malaikat",
+    "summary": "An approved angel investor who buys ordinary shares in a pre-seed or seed tech start-up gets aggregate income exempted equal to the amount invested.",
+    "topic": "investing",
+    "kind": "exemption",
+    "cap_rm": 500000,
+    "cap_basis": "per individual",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "dec-31",
+    "deadline_note": "Budget 2027 says the current window runs to 31 Dec 2026; the YA 2025 Form B notes still show 31 Dec 2023. Check before investing.",
+    "who": "Qualified angel investors approved by the Minister of Finance, investing in a qualified investee company; hold 2 years; RM5,000 to RM500,000 a year.",
+    "law": { "ref": "Income Tax (Exemption) (No. 3) Order 2014 [P.U.(A) 167/2014] as amended", "url": "https://www.hasil.gov.my/wp-content/uploads/explanatorynotes_b2025_1.pdf" },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/explanatorynotes_b2025_1.pdf",
+        "title": "Explanatory Notes Form B YA 2025, item B13(i)",
+        "quote": "The amount of aggregate income exempted is an amount equal to the amount of investment made by the angel investor in the investee company. ... (a) the investment must not be disposed of (fully or in part) within two (2) years from the date the investment is made; and (b) the amount of investment made per annum must not be less than RM5,000 and not more than RM500,000.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://belanjawan.mof.gov.my/pdf/belanjawan2027/ucapan/tax-measures.pdf",
+        "title": "Budget 2027 Tax Measures, Appendix 27",
+        "quote": "The tax incentive is effective for investments made from 1 January 2013 until 31 December 2026. ... it is proposed that the tax incentive be extended for 4 years. Effective Date For investment made from 1 January 2027 until 31 December 2030.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": ["Get approval from the Ministry of Finance before claiming.", "Invest in ordinary shares of a qualified start-up.", "Hold for 2 years."],
+    "need": ["MOF approval letter", "Share certificates", "Proof of payment"],
+    "watch_out": ["The exempt amount in B13 cannot exceed RM500,000 or aggregate income.", "Conditions are in the MOF approval letter."],
+    "efiling_field": "Form B/BE item B13",
+    "ya2027": "Budget 2027 Appendix 27 proposes extending to investments made 1 Jan 2027 to 31 Dec 2030.",
+    "confidence": "medium",
+    "open_questions": ["Conflict: Form B YA 2025 notes say investments 'not later than 31 December 2023'; Budget 2027 says the incentive covers investments to 31 Dec 2026. The extension order for 2024-2026 was not located."]
+  },
+  {
+    "slug": "royalty-income-exemption",
+    "name_en": "Royalty exemption for writers, artists and composers",
+    "name_ms": "Pengecualian royalti",
+    "summary": "Royalties from publishing artistic works or recordings are exempt up to RM10,000, translations up to RM12,000, and literary works, original paintings or musical compositions up to RM20,000.",
+    "topic": "investing",
+    "kind": "exemption",
+    "cap_rm": 20000,
+    "cap_basis": "per individual",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "filing",
+    "deadline_note": "Applied when declaring 2026 royalties.",
+    "who": "Resident individuals receiving royalties for the listed works.",
+    "law": { "ref": "ITA 1967 Schedule 6 (as described in Form B notes)", "url": "https://www.hasil.gov.my/wp-content/uploads/explanatorynotes_b2025_1.pdf" },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/explanatorynotes_b2025_1.pdf",
+        "title": "Explanatory Notes Form B YA 2025, Royalties",
+        "quote": "Royalties received in respect of the use of copyrights / patents are taxable if they exceed the following exemption limits: (i) Publication of artistic works / recording discs / tapes 10,000 (ii) Translation of books / literary works 12,000 (iii) Publication of literary works / original paintings / musical compositions 20,000",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": ["Total your royalties by type.", "Declare only the amount above the limit (Working Sheet HK-5)."],
+    "need": ["Royalty statements from publishers or labels"],
+    "watch_out": ["Royalties from patents are not on the exempt list."],
+    "efiling_field": "Form B/BE: Royalties from sources in Malaysia (Working Sheet HK-5)",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "i-saraan-epf-incentive",
+    "name_en": "i-Saraan: government top-up on self-employed EPF savings",
+    "name_ms": "Insentif khas i-Saraan KWSP",
+    "summary": "Self-employed EPF members under 60 who contribute voluntarily get a government incentive of 20% of contributions, up to RM500 a year (RM5,000 lifetime); this is a cash top-up, not a tax relief.",
+    "topic": "self-employed",
+    "kind": "incentive",
+    "cap_rm": 500,
+    "cap_basis": "per individual",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "dec-31",
+    "deadline_note": "The incentive is based on contributions made in the current year.",
+    "who": "Malaysian citizens, registered EPF members, below 60, self-employed or without fixed income.",
+    "law": { "ref": "EPF i-Saraan programme (not a tax provision)", "url": "https://www.kwsp.gov.my/en/member/savings/i-saraan" },
+    "sources": [
+      {
+        "url": "https://www.kwsp.gov.my/en/member/savings/i-saraan",
+        "title": "KWSP, i-Saraan (search-result extract; page blocked direct fetch)",
+        "quote": "The i-Saraan special incentive rate is 20% of the total voluntary contributions made in the current year, up to a maximum of RM500 per year. ... the maximum annual special incentive remains RM500 per year and RM5,000 for a lifetime, or until the member reaches the age of 60, whichever comes first.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": ["Register for i-Saraan through KWSP i-Akaun.", "Contribute at least RM2,500 in 2026 to get the full RM500.", "Claim your contributions under the EPF/life insurance relief (see savings entries)."],
+    "need": ["EPF statement"],
+    "watch_out": ["e-hailing and p-hailing drivers use i-Saraan Plus, which has a different incentive."],
+    "efiling_field": null,
+    "ya2027": null,
+    "confidence": "medium",
+    "open_questions": ["kwsp.gov.my returned HTTP 403 to direct fetch; quote taken from the search engine's extract of the official page."]
+  }
+]

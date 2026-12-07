@@ -1,0 +1,54 @@
+{
+  "slug": "e-invoice-implementation-deduction",
+  "name_en": "Deduction for e-invoice software consultancy (ESG deduction)",
+  "name_ms": "Potongan perbelanjaan pelaksanaan e-Invois (ESG)",
+  "summary": "MSMEs can deduct up to RM50,000 a year (YA 2024 to 2027) for consultancy fees to build customised e-invoice software and for external e-invoice implementation services.",
+  "topic": "self-employed",
+  "kind": "deduction",
+  "cap_rm": 50000,
+  "cap_basis": "per individual",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "dec-31",
+  "deadline_note": "Expenditure must be incurred in the 2026 basis period for YA 2026; the rules end at YA 2027.",
+  "who": "LHDN's Public Ruling describes the deduction for resident micro, small and medium companies (MSMCs). Whether unincorporated businesses qualify was not confirmed.",
+  "law": {
+    "ref": "Income Tax (Deduction for Expenditure in relation to Environmental Preservation, Social and Governance) Rules 2025 [P.U.(A) 193/2025]",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/pr-8-2025-tax-treatment-for-micro-small-and-medium-companies.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/pr-8-2025-tax-treatment-for-micro-small-and-medium-companies.pdf",
+      "title": "LHDN Public Ruling No. 8/2025, Tax Treatment for Micro, Small and Medium Companies, para 6.7",
+      "quote": "MSMCs resident in Malaysia are eligible to claim a tax deduction for expenditure incurred in relation to ESG for the YA 2024 to 2027 under the Income Tax (Deduction for Expenditure in Relation to Environmental Preservation, Social and Governance) Rules 2025 [P.U.(A) 193/2025], subject to a maximum of RM50,000 per YA. 6.7.2. ESG-related expenditure eligible for deduction includes: (a) consultation fees for the development of customized software for the implementation of e-Invoice in the business; and (b) services of external service providers related to the implementation of e-Invoice.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/pr-8-2025-tax-treatment-for-micro-small-and-medium-companies.pdf",
+      "title": "LHDN Public Ruling No. 8/2025, para 6.7.3",
+      "quote": "However, this deduction does not include: (a) expenditure incurred at the planning stage or initial procedures for the development of such customized software; and (b) consultation fees related to the issuance of e-Invoices through the MyInvois Portal.",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Keep the consultancy contract and invoices that show the work is for e-invoice implementation.",
+    "Do not also claim the same cost under s.33.",
+    "Confirm eligibility for an unincorporated business before claiming."
+  ],
+  "need": [
+    "Consultant or vendor invoices",
+    "Scope-of-work document"
+  ],
+  "watch_out": [
+    "Planning-stage costs and MyInvois Portal consultancy are excluded.",
+    "Cannot be combined with a s.33 claim or another s.154 rule on the same cost."
+  ],
+  "efiling_field": null,
+  "ya2027": null,
+  "confidence": "low",
+  "open_questions": [
+    "P.U.(A) 193/2025 itself was not read; eligibility of sole proprietors and partnerships is unknown. Secondary sites describe it as available to 'MSMEs' generally.",
+    "Form B field or claim code for this deduction not found."
+  ]
+}

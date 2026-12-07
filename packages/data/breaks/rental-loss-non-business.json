@@ -1,0 +1,48 @@
+{
+  "slug": "rental-loss-non-business",
+  "name_en": "Rental loss: cannot offset salary",
+  "name_ms": "Kerugian sewa bukan perniagaan",
+  "summary": "A loss from non-business letting cannot be set off against other income and cannot be carried forward; it is lost.",
+  "topic": "investing",
+  "kind": "rule",
+  "cap_rm": null,
+  "cap_basis": "none",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "filing",
+  "deadline_note": "Applies when filing YA 2026.",
+  "who": "Landlords taxed under s.4(d).",
+  "law": {
+    "ref": "LHDN PR 12/2018 para 7",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/PR_12_2018.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/PR_12_2018.pdf",
+      "title": "LHDN Public Ruling No. 12/2018",
+      "quote": "Adjusted loss from the letting of real property under paragraph 4(d) of the ITA amounting to RM3,000 cannot be deducted against the aggregate income and cannot be carried forward to subsequent years of assessment.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/PR_12_2018.pdf",
+      "title": "LHDN Public Ruling No. 12/2018, para 7.1(b)",
+      "quote": "all real properties is a non-business source, all the real properties can be grouped as one non-business source under paragraph 4(d) of the ITA.",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Group all your non-business rental properties as one source so profits and losses between them net off.",
+    "Accept that any net loss is not usable."
+  ],
+  "need": [
+    "Per-property income and expense schedule"
+  ],
+  "watch_out": [
+    "Do not enter a rental loss to reduce employment income."
+  ],
+  "efiling_field": null,
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": []
+}

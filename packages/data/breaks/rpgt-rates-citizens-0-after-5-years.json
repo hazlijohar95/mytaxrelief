@@ -1,0 +1,53 @@
+{
+  "slug": "rpgt-rates-citizens-0-after-5-years",
+  "name_en": "RPGT rates for Malaysian individuals: 0% from the sixth year",
+  "name_ms": "Kadar CKHT individu warganegara",
+  "summary": "For Malaysian citizens and partnerships, RPGT is 30% if sold within 3 years, 20% in the fourth year, 15% in the fifth year and 0% in the sixth year onward.",
+  "topic": "investing",
+  "kind": "rule",
+  "cap_rm": null,
+  "cap_basis": "none",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "other",
+  "deadline_note": "Holding period runs from acquisition date to disposal date (dates of the agreements).",
+  "who": "Disposers under Part I Schedule 5: Malaysian individuals and partnerships. Non-citizen non-PR individuals pay 30% for 5 years and 10% after.",
+  "law": {
+    "ref": "RPGT Act 1976 Schedule 5 Part I",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/navigasi-hasil-2026.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/navigasi-hasil-2026.pdf",
+      "title": "LHDN Navigasi HASiL 2026, Real Property Gains Tax, Part I Schedule 5",
+      "quote": "The disposers in Part I are other than the disposers of the Part II and III categories. For example Malaysian individuals and partnerships. ... W.e.f. 1.1.2022: Within two years 30; In the third year 30; In the fourth year 20; In the fifth year 15; In the sixth year and thereafter 0",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/navigasi-hasil-2026.pdf",
+      "title": "LHDN Navigasi HASiL 2026, RPGT payment",
+      "quote": "3% : Disposers other than those subject to 5% and 7%. ... Payment of tax balance within 30 days from the date of disposal.",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Check the date of your purchase agreement.",
+    "If close to the 5-year mark, consider timing the sale agreement after it.",
+    "Buyer retains 3% of the price and pays it to LHDN; you file e-CKHT within 60 days and settle any balance within 30 days."
+  ],
+  "need": [
+    "Purchase and sale agreements",
+    "Proof of costs"
+  ],
+  "watch_out": [
+    "RPGT is self-assessed from 1 Jan 2025.",
+    "Allowable losses carried forward are limited to 9 years from YA 2026 (Finance Act 2025 s.20)."
+  ],
+  "efiling_field": "Form CKHT 1A (e-CKHT)",
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": [
+    "Rates table was extracted from a PDF with columns; the quoted text is re-assembled from table cells."
+  ]
+}

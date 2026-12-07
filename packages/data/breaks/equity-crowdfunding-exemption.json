@@ -1,0 +1,53 @@
+{
+  "slug": "equity-crowdfunding-exemption",
+  "name_en": "Equity crowdfunding investment exemption",
+  "name_ms": "Pengecualian pelaburan ekuiti urun dana (ECF)",
+  "summary": "Individuals who invest through an SC-approved ECF platform get income exempted equal to 50% of the amount invested, up to RM50,000 a year and 10% of aggregate income.",
+  "topic": "investing",
+  "kind": "exemption",
+  "cap_rm": 50000,
+  "cap_basis": "per individual",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "dec-31",
+  "deadline_note": "Investment must be made by 31 Dec 2026 (current window 1 Jan 2021 to 31 Dec 2026).",
+  "who": "Resident individuals investing in cash for shares through an approved ECF platform, or through an LLP nominee or nominee company; no family ties with the investee company; hold for 2 years.",
+  "law": {
+    "ref": "Income Tax (Exemption) (No. 4) Order 2022 [P.U.(A) 142/2022], amended by P.U.(A) 367/2024",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/explanatorynotes_b2025_1.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/explanatorynotes_b2025_1.pdf",
+      "title": "Explanatory Notes Form B YA 2025, item B13(ii)",
+      "quote": "Tax incentive for an investment made by an individual resident in an investee company on or after 1 January 2021 but not later than 31 December 2026 ... (a) The investment is not disposed of (in full or in part) within two (2) years from the date the investment is made; and (b) an amount equal to fifty per cent of the amount of investment made by the qualifying individual and shall not exceed fifty thousand ringgit for each year of assessment; and (c) limited to ten per cent of the aggregate income of the qualifying individual",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://belanjawan.mof.gov.my/pdf/belanjawan2027/ucapan/tax-measures.pdf",
+      "title": "Budget 2027 Tax Measures, Appendix 26",
+      "quote": "The investors must not have family ties with the investee company; ... it is proposed that the tax incentive be extended for 4 years. Effective Date For investment made from 1 January 2027 until 31 December 2030.",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Invest through an SC-approved ECF platform by 31 Dec 2026.",
+    "Keep the SC verification of investor, investee and amount.",
+    "Hold the shares for at least 2 years.",
+    "Claim 50% of the investment (max RM50,000, and max 10% of aggregate income)."
+  ],
+  "need": [
+    "Platform investment confirmation",
+    "SC verification",
+    "Share certificates"
+  ],
+  "watch_out": [
+    "Any excess over 10% of aggregate income is lost, not carried forward.",
+    "Selling within 2 years breaks the condition."
+  ],
+  "efiling_field": "Form B/BE item B13 (approved investment under angel investor / equity crowdfunding)",
+  "ya2027": "Budget 2027 Appendix 26 proposes extending the incentive to investments made 1 Jan 2027 to 31 Dec 2030.",
+  "confidence": "high",
+  "open_questions": []
+}

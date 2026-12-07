@@ -1,0 +1,6 @@
+{
+  "name": "@etr/design",
+  "type": "module",
+  "private": true,
+  "exports": { "./css": "./src/index.css", "./fonts/*": "./fonts/*" }
+}

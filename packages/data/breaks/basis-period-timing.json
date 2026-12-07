@@ -1,0 +1,51 @@
+{
+  "slug": "basis-period-timing",
+  "name_en": "Timing: spend by 31 December",
+  "name_ms": "Tempoh asas: perbelanjaan sebelum 31 Disember",
+  "summary": "For a business with a 31 December year end, an expense counts for YA 2026 only if incurred by 31 Dec 2026, and an asset gets capital allowances for YA 2026 only if owned and in use at 31 Dec 2026.",
+  "topic": "filing",
+  "kind": "rule",
+  "cap_rm": null,
+  "cap_basis": "none",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "dec-31",
+  "deadline_note": "31 Dec 2026 for most individuals; Form B for YA 2026 is due 30 June 2027.",
+  "who": "Sole proprietors and partners whose accounts close on 31 December.",
+  "law": {
+    "ref": "ITA 1967 s.33(1) ('incurred during that period'); Schedule 3 para 19A and para 13",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/20240521-akta-cukai-pendapatan-1967-akta-53.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20240521-akta-cukai-pendapatan-1967-akta-53.pdf",
+      "title": "Income Tax Act 1967 (Act 53), s.33(1)",
+      "quote": "all outgoings and expenses wholly and exclusively incurred during that period by that person in the production of gross income from that source",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20240521-akta-cukai-pendapatan-1967-akta-53.pdf",
+      "title": "Income Tax Act 1967 (Act 53), Schedule 3 para 19A(1)",
+      "quote": "at the end of the basis period he was the owner of the asset and it was in use for the purposes of the business",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Before 31 December, review planned purchases you need anyway.",
+    "Make sure assets are delivered and in use by 31 December, not just ordered.",
+    "Collect invoices dated in 2026."
+  ],
+  "need": [
+    "Delivery orders",
+    "Invoices dated 2026"
+  ],
+  "watch_out": [
+    "Spending only to cut tax still costs more than the tax saved.",
+    "A deposit paid is not the same as the asset being in use."
+  ],
+  "efiling_field": null,
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": []
+}
