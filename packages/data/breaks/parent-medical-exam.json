@@ -1,0 +1,60 @@
+{
+  "slug": "parent-medical-exam",
+  "name_en": "Complete medical examination and vaccination for parents and grandparents",
+  "name_ms": "Pemeriksaan perubatan penuh (termasuk pemvaksinan) untuk ibu bapa dan datuk nenek",
+  "summary": "Up to RM1,000 of the RM8,000 parent relief can be complete medical examinations, including vaccinations with NPRA-registered vaccines.",
+  "topic": "family",
+  "kind": "relief",
+  "cap_rm": 1000,
+  "cap_basis": "per individual",
+  "rebate_rm": null,
+  "shares_limit_with": "parent-medical-8000",
+  "sub_limit_of": "parent-medical",
+  "deadline": "dec-31",
+  "deadline_note": "Only examinations and vaccinations paid for in 2026 count for YA 2026.",
+  "who": "Same conditions as the parent medical relief: parents/grandparents resident in Malaysia, examination done in Malaysia, MMC-registered doctor. From YA 2026, vaccinations count only if the vaccine is registered with the National Pharmaceutical Regulatory Agency (NPRA).",
+  "law": {
+    "ref": "ITA 1967 s.46(1)(c), proviso (ca) and (e), as amended by Finance Act 2025 (Act 874) s.6(a)(i)",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+      "title": "LHDN Public Ruling No. 5/2026, para 6.2.3(c)",
+      "quote": "complete medical examination for parents and grandparents including vaccination is limited to RM1,000. From YA 2026, the scope of vaccinations that are eligible for tax deduction must be vaccines that are registered and approved for use by the National Pharmaceutical Regulatory Agency (NPRA), Ministry of Health Malaysia (MOH).",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967, updated text as at 1 January 2026, s.46(1)(c) proviso (ca) and (e)",
+      "quote": "(ca) “complete medical examination” shall include any vaccination of a vaccine registered with the National Pharmaceutical Regulatory Agency; ... (e) the deduction for the complete medical examination shall be subject to a maximum amount of one thousand ringgit;",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+      "title": "LHDN Public Ruling No. 5/2026, Example 3",
+      "quote": "Vaccination of parents and grandparents 2,800 1,000 (Restricted to)",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Book the check-up or vaccination at a clinic in Malaysia.",
+    "Keep the official receipt and, for vaccines, the vaccine name.",
+    "Claim up to RM1,000 as part of the parent relief."
+  ],
+  "need": [
+    "Official receipt",
+    "Medical practitioner's certification",
+    "Vaccine name/registration if claiming a vaccination"
+  ],
+  "watch_out": [
+    "This is inside the RM8,000 cap, not on top of it.",
+    "It is separate from the RM1,000 medical examination limit for yourself, spouse and children under the medical expenses relief."
+  ],
+  "efiling_field": "Form BE 2025 Part G item G2 (YA 2026 form not yet released)",
+  "ya2027": "Budget 2027 Appendix 3 lists 'Full medical examination and vaccinations limited to RM1,000' as the current position and proposes no change to this sub-limit; the wider parent-care change is described under parent-medical.",
+  "confidence": "high",
+  "open_questions": [
+    "The Form BE 2025 notes say medical examination must be 'evidenced by a medical practitioner ... certifying that the medical condition of parents or grandparents requires ... complete medical examination'. It is unclear in practice whether LHDN asks for a doctor's letter for a routine check-up or vaccination."
+  ]
+}

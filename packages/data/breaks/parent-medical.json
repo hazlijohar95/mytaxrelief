@@ -1,0 +1,82 @@
+{
+  "slug": "parent-medical",
+  "name_en": "Medical, dental, special needs and carer expenses for parents and grandparents",
+  "name_ms": "Perbelanjaan untuk ibu bapa dan datuk nenek",
+  "summary": "Up to RM8,000 a year for medical treatment, dental treatment, complete medical examination, special needs and carer costs you pay for your parents or grandparents.",
+  "topic": "family",
+  "kind": "relief",
+  "cap_rm": 8000,
+  "cap_basis": "per individual",
+  "rebate_rm": null,
+  "shares_limit_with": "parent-medical-8000",
+  "sub_limit_of": null,
+  "deadline": "dec-31",
+  "deadline_note": "Only amounts you actually pay in 2026 count for YA 2026.",
+  "who": "A resident individual who pays these expenses for natural parents (or foster parents if adopted) or grandparents (parents of your parents). The parents/grandparents must be resident in Malaysia, treatment and care must be provided in Malaysia, and a doctor registered with the Malaysian Medical Council (or dentist with the Malaysian Dental Council) must certify that their condition needs the treatment, examination, special needs or carer. The carer cannot be you, your spouse or your child.",
+  "law": {
+    "ref": "ITA 1967 s.46(1)(c)",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+      "title": "LHDN Public Ruling No. 5/2026, para 6.2.1-6.2.2",
+      "quote": "Paragraph 46(1)(c) of the ITA provides that a deduction up to a maximum of RM8,000 is allowed to an individual on the expenses incurred by him for the medical treatment, dental treatment, complete medical examination, special needs or carer for his parents and grandparents. ... Parents refer to natural parents or foster parents where the individual is an adopted child. Meanwhile, grandparents refer to the parents of an individual's parents.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+      "title": "LHDN Public Ruling No. 5/2026, para 6.2.4",
+      "quote": "(a) the carer for parents and grandparents shall not include that individual, his wife or her husband, or the child of the individual; (b) the parents and grandparents shall be residents of Malaysia; (c) the medical treatment, dental treatment, complete medical examination and care services are provided in Malaysia; and (d) the medical practitioner or dental practitioner is registered with the Malaysian Medical Council or Malaysian Dental Council.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+      "title": "LHDN Public Ruling No. 5/2026, para 6.2.3(a)",
+      "quote": "Foreign-hired carers are required to possess valid visas or special work permits for the care of the parents and grandparents of the individual. Salaries paid to carers to take care of parents and grandparents who are physically and mentally healthy do not qualify for this deduction.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967, updated text as at 1 January 2026, s.46(1)(c)",
+      "quote": "an amount limited to a maximum of eight thousand ringgit in respect of medical treatment, dental treatment, complete medical examination, special needs or carer expenses expended in that basis year by that individual for his parents or grandparents and the claim is evidenced by certification of a medical practitioner or dental practitioner that the conditions of the parents or grandparents require medical treatment, dental treatment, complete medical examination, special needs or carer",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/en/individu/pelepasan-cukai/",
+      "title": "LHDN Tax Relief page, Year of Assessment 2025 table, item 2",
+      "quote": "Expenses for parents and grandparents: 1. Medical treatment, dental treatment, special needs and carer expenses(Medical condition certified by medical practitioner) 2. Complete medical examination (Restricted to RM1,000) | 8,000 (Restricted)",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://belanjawan.mof.gov.my/pdf/belanjawan2027/ucapan/tax-measures.pdf",
+      "title": "Budget 2027 tax measures, Appendix 3",
+      "quote": "it is proposed that the expenses for the care of parents and grandparents at home, day care centres and residential care centres be revised to cover all types of care expenses and not limited to medical care. The tax relief claim must be supported with a written declaration from the carer (excluding self, spouse or children) or a copy of the carer’s work permit together with receipts without requiring any verification from a registered medical practitioner. Effective Date From the year of assessment 2027.",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Get a letter from an MMC-registered doctor (or MDC-registered dentist) confirming your parent's or grandparent's condition needs the treatment, examination, special needs item or carer.",
+    "Pay the bills yourself and keep official receipts in your name where possible.",
+    "For a carer, keep the carer's written certification or receipts, or the foreign carer's work permit.",
+    "Add up 2026 spending; claim up to RM8,000 (complete medical examination and vaccination capped at RM1,000 inside that)."
+  ],
+  "need": [
+    "Medical practitioner's certification of the parent's/grandparent's condition",
+    "Official receipts for treatment, dental work, special needs items",
+    "Carer's written certification, receipts or work permit",
+    "Proof of relationship (your birth certificate; your parent's for grandparents)"
+  ],
+  "watch_out": [
+    "Treatment or care outside Malaysia does not count.",
+    "Paying yourself, your spouse or your own child as carer does not qualify.",
+    "Carer salaries for healthy parents do not qualify.",
+    "The RM8,000 cap is per taxpayer, not per parent."
+  ],
+  "efiling_field": "Form BE 2025 Part G item G2 (YA 2026 form not yet released)",
+  "ya2027": "Budget 2027 proposes that, from YA 2027, care expenses for parents and grandparents at home, day care centres and residential care centres cover all types of care, not only medical care, and that carer claims need only the carer's written declaration or work permit plus receipts, without certification from a registered medical practitioner (Budget 2027 tax measures, Appendix 3). No change to the RM8,000 cap was proposed. This is a proposal until the Finance Bill is passed.",
+  "confidence": "high",
+  "open_questions": [
+    "Neither the ITA nor PR 5/2026 says how siblings split this relief when they share the cost of the same parent; each sibling appears to claim what they paid, up to their own RM8,000, but this is not stated."
+  ]
+}

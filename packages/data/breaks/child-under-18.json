@@ -1,0 +1,60 @@
+{
+  "slug": "child-under-18",
+  "name_en": "Child relief: unmarried child under 18",
+  "name_ms": "Anak – Di bawah umur 18 tahun",
+  "summary": "RM2,000 for each unmarried child who was under 18 at any time in 2026 and whom you maintain.",
+  "topic": "family",
+  "kind": "relief",
+  "cap_rm": 2000,
+  "cap_basis": "per child",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "filing",
+  "deadline_note": "The age and maintenance tests apply to the 2026 basis year. Claim when filing for YA 2026.",
+  "who": "A resident individual who pays wholly or partly for the maintenance of an unmarried child (own, step-child or legally adopted) who was under 18 at any time in 2026. The child's own total income must not exceed the relief amount. If two or more people (for example divorced parents) are each entitled, each gets 50%.",
+  "law": {
+    "ref": "ITA 1967 s.48(1)(a), s.48(2)(a), s.48(4), s.48(5)",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+      "title": "LHDN Public Ruling No. 5/2026, para 6.20.1-6.20.2(a)",
+      "quote": "Section 48 of the ITA allows an individual to claim a deduction for a child provided that the — (a) individual must be resident in Malaysia; (b) individual pays wholly or in part for the maintenance of the child; and (c) the child must be unmarried. ... A deduction of RM2,000 for an unmarried child who at any time in the basis year is under the age of 18 years – paragraphs 48(1)(a) and 48(2)(a) of the ITA.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+      "title": "LHDN Public Ruling No. 5/2026, para 6.20.5 and 6.20.7",
+      "quote": "Where two or more individuals are entitled to claim a deduction for payments in respect of the same child, the deduction for the child to be allowed to each of the individuals is 50% of the allowable deduction – subsection 48(4) of the ITA. ... The deduction for child is not allowed to an individual or spouse if the child is in receipt of his own income which his total income exceeds the amount of deduction that would otherwise be allowed – subsection 48(5) of the ITA.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/en/individu/pelepasan-cukai/",
+      "title": "LHDN Tax Relief page, Year of Assessment 2025 table, item 16a",
+      "quote": "Each unmarried child and under the age of 18 years old | 2,000",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "List each unmarried child who was under 18 at any point in 2026.",
+    "If you and your spouse file separately, decide which of you claims each child (you can split children between you).",
+    "Enter each child's name and MyKad/MyKid number in the child relief section (Working Sheet HK-17)."
+  ],
+  "need": [
+    "Child's birth certificate or MyKid",
+    "Adoption papers for an adopted child"
+  ],
+  "watch_out": [
+    "Husband and wife filing separately cannot both claim the same child; the wife may elect to take the whole relief for a child.",
+    "Divorced parents who both maintain the child each get 50% (RM1,000), not RM2,000 each.",
+    "Scholarships are not counted as the child's income, but a part-time or online-selling income above the relief amount kills the claim."
+  ],
+  "efiling_field": "Form BE 2025 Part G item G16a, with Working Sheet HK-17 (YA 2026 form not yet released)",
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": [
+    "Budget 2027 tax measures (Appendices 1-9) propose no change to this relief for YA 2027."
+  ]
+}

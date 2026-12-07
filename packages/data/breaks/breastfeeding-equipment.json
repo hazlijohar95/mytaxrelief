@@ -1,0 +1,67 @@
+{
+  "slug": "breastfeeding-equipment",
+  "name_en": "Breastfeeding equipment",
+  "name_ms": "Pembelian peralatan penyusuan ibu untuk kegunaan diri sendiri bagi anak berumur 2 tahun dan ke bawah",
+  "summary": "Up to RM1,000, once every two years, for a breastfeeding mother who buys breastfeeding equipment for her own use for a child aged 2 or below.",
+  "topic": "family",
+  "kind": "relief",
+  "cap_rm": 1000,
+  "cap_basis": "per individual",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "dec-31",
+  "deadline_note": "The equipment must be bought in 2026 to count for YA 2026. If you claimed this for YA 2025, you cannot claim it for YA 2026.",
+  "who": "A breastfeeding mother who buys qualifying equipment for her own use for her child aged 2 or below. Cap is RM1,000 regardless of number of children. Not allowed in the year of assessment immediately after a year in which it was claimed. Under joint assessment it is allowed only if the assessment is in the wife's name.",
+  "law": {
+    "ref": "ITA 1967 s.46(1)(q)",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967, updated text as at 1 January 2026, s.46(1)(q)",
+      "quote": "(q) an amount limited to a maximum of one thousand ringgit expended in that basis year for that year of assessment by that individual for the purchase of breastfeeding equipment for that individual’s own use for a child of that individual aged two years old and below, as evidenced by receipts issued in respect of the purchase: Provided that— (a) for the purpose of this paragraph, breastfeeding equipment refers to a breast pump kit and an ice pack, a breast milk collection and storage equipment, and a cooler set or bag; (b) the deduction under this paragraph shall not be allowed for a year of assessment immediately following that year of assessment;",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+      "title": "LHDN Public Ruling No. 5/2026, para 6.12.1-6.12.2 and 6.12.5",
+      "quote": "Effective from the YA 2017, paragraph 46(1)(q) of the ITA provides for a tax deduction on the purchase of breastfeeding equipment, exclusively for working women who are still breastfeeding their children. The amount of deduction allowed for the purchase of breastfeeding equipment is limited to a maximum of RM1,000 expended in that basis year for that YA, regardless of the number of children, and the deduction is allowed once in every two YAs. ... For the case of a combined assessment, this deduction is allowed where the assessment is made in the name of the wife.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/en/individu/pelepasan-cukai/",
+      "title": "LHDN Tax Relief page, Year of Assessment 2025 table, item 11",
+      "quote": "Purchase of breastfeeding equipment for own use for a child aged 2 years and below (Deduction allowed once in every TWO (2) years of assessment | 1,000 (Restricted)",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://belanjawan.mof.gov.my/pdf/belanjawan2027/ucapan/tax-measures.pdf",
+      "title": "Budget 2027 tax measures, Appendix 4",
+      "quote": "ii. Breastfeeding equipment for children aged 2 years and below paid by self or spouse limited to RM1,000. The individual income tax relief for the purchase of breastfeeding equipment be merged into the individual income tax relief for Health and Well-being expenses. Effective Date From the year of assessment 2027.",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Check whether you claimed this relief for YA 2025; if so, skip YA 2026.",
+    "Buy qualifying items (breast pump kit and ice pack, milk collection and storage equipment, cooler set or bag) and keep receipts.",
+    "Claim up to RM1,000 in your own return, or in a joint return only if it is in your name."
+  ],
+  "need": [
+    "Receipts for the equipment",
+    "Child's birth certificate or MyKid (to show age 2 or below)"
+  ],
+  "watch_out": [
+    "Fathers cannot claim it for YA 2026, and it is lost if a joint assessment is raised in the husband's name.",
+    "Bottles, sterilisers and formula are not on the qualifying list.",
+    "Claimed in YA 2025? Then YA 2026 is barred, even for a new baby (PR 5/2026 Example 28)."
+  ],
+  "efiling_field": "Form BE 2025 Part G item G11 (YA 2026 form not yet released)",
+  "ya2027": "Budget 2027 proposes that from YA 2027 this separate relief is merged into the renamed 'Health and Well-being' relief (overall cap RM10,000), with breastfeeding equipment for a child aged 2 or below paid by self or spouse limited to RM1,000 (Budget 2027 tax measures, Appendix 4). The appendix does not say whether the once-every-two-years rule continues. Proposal until the Finance Bill is passed.",
+  "confidence": "high",
+  "open_questions": [
+    "PR 5/2026 says 'exclusively for working women'; the ITA text does not mention employment, and Form BE notes say 'exclusively for women taxpayers'. Any woman with total income assessed in her name appears eligible.",
+    "Budget 2027 Appendix 4 does not state whether the once-in-two-years limit survives the merger."
+  ]
+}

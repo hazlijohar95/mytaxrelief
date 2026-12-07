@@ -1,0 +1,76 @@
+{
+  "slug": "joint-assessment",
+  "name_en": "Joint or separate assessment for married couples",
+  "name_ms": "Taksiran bersama atau taksiran berasingan",
+  "summary": "A married couple living together can file separately (the default) or elect to combine one spouse's total income into the other's return; the choice changes which reliefs each can claim.",
+  "topic": "family",
+  "kind": "rule",
+  "cap_rm": null,
+  "cap_basis": "none",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "filing",
+  "deadline_note": "The election is made in the return for YA 2026 (Form BE by 30 April 2027, Form B by 30 June 2027).",
+  "who": "A husband and wife who lived together throughout 2026 and did not cease to live together or be married in 2026. The spouse who elects must have total income to aggregate; if that spouse is not resident, they must be a Malaysian citizen. A husband can elect into only one wife's name, and only if no wife has elected into his.",
+  "law": {
+    "ref": "ITA 1967 s.45(2)-(5), s.45A, s.46(3), s.47(4)",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967, updated text as at 1 January 2026, s.45(2)",
+      "quote": "where an individual and his wife were living together in the basis year for a year of assessment and did not in that basis year cease to live together or to be husband and wife of each other— (a) the wife may elect in writing (wife who elects) that her total income shall be aggregated with the total income of her husband and assessed in his name for that year of assessment; or (b) the husband may elect in writing (husband who elects) that his total income shall be aggregated with the total income of his wife and assessed in her name for that year of assessment",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967, updated text as at 1 January 2026, s.45(3)-(4)",
+      "quote": "(b) the election shall only be made with one wife. (4) Where under subsection (2) the total income of the wife who elects falls to be aggregated with that of her husband or the total income of the husband who elects falls to be aggregated with that of his wife, for a year of assessment, the wife who elects or the husband who elects, as the case may be, shall be treated as having no chargeable income for that year.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://ef.hasil.gov.my/eBE2026/Pdf/Nota_BE_e.pdf",
+      "title": "LHDN Explanatory Notes, Form BE Year of Assessment 2025, item A6",
+      "quote": "Conditions on eligibility to elect for joint assessment: (i) The husband and wife were living together in the basis year for a year of assessment and did not in that basis year cease to live together; (ii) Has total income to be aggregated with the total income of the spouse; (iii) The husband / wife who elects for joint assessment must be a Malaysian citizen, if not resident in Malaysia; (iv) The aggregation of total income can be made with one wife only.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967, updated text as at 1 January 2026, s.46(3)",
+      "quote": "For the purposes of paragraphs (1)(d), (g), (h), (ha), (k), (p), (r), (s), (sa), (t) and (u) any amount expended by the wife or the husband in the year of assessment— (a) where subsection 45(2) applies, shall be deemed to have been expended by the husband of the wife who elects or by the wife of the husband who elects",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+      "title": "LHDN Public Ruling No. 5/2026, Examples 29-30 (breastfeeding)",
+      "quote": "Alicia is eligible to claim a tax deduction of RM750 for the purchase of breastfeeding equipment for the YA 2026 because the assessment is made in her name. ... The deduction on the purchase of breastfeeding equipment for RM750 is not allowable as the assessment is made in her husband’s name.",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Work out tax both ways (separate and joint) before filing; joint usually helps only when one spouse has low income.",
+    "If electing joint, the electing spouse files their own return with type of assessment '1' (wife into husband) or '2' (husband into wife) and skips the income aggregation and relief sections.",
+    "The spouse in whose name the assessment is raised enters the transferred total income and claims spouse relief and the combined reliefs."
+  ],
+  "need": [
+    "Both spouses' income records",
+    "Marriage certificate"
+  ],
+  "watch_out": [
+    "The electing spouse loses their own RM9,000 self relief and most personal reliefs; the other spouse gains the RM4,000 spouse relief instead.",
+    "Under joint assessment, spending by the electing spouse on reliefs such as childcare, disability equipment, medical, lifestyle and SSPN is treated as spent by the assessed spouse; the parent medical relief (s.46(1)(c)) and breastfeeding (s.46(1)(q)) are not on that list.",
+    "Breastfeeding relief is lost if the joint assessment is in the husband's name.",
+    "Under separate assessment, spouse relief is not available, and childcare, SSPN and child reliefs cannot be double-claimed by both spouses.",
+    "Couples who separated or divorced during 2026 cannot elect joint assessment."
+  ],
+  "efiling_field": "Form BE 2025 Part A item A6 (type of assessment codes 1-5); spouse's income at items B11-B12",
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": [
+    "Budget 2027 tax measures propose no change to joint assessment.",
+    "The RM400/RM800 tax rebate interaction with joint assessment belongs to the rebate file and was not verified here.",
+    "Whether the electing spouse's own spending on reliefs not listed in s.46(3) (for example parent medical) can be claimed by the assessed spouse is not addressed in the sources checked."
+  ]
+}

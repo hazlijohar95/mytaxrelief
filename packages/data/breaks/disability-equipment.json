@@ -1,0 +1,61 @@
+{
+  "slug": "disability-equipment",
+  "name_en": "Basic supporting equipment for a disabled person",
+  "name_ms": "Peralatan sokongan asas untuk kegunaan sendiri, suami / isteri, anak atau ibu bapa yang kurang upaya",
+  "summary": "Up to RM6,000 for buying necessary basic supporting equipment, such as a wheelchair or hearing aid, for yourself, your spouse, child or parent who is a registered disabled person.",
+  "topic": "family",
+  "kind": "relief",
+  "cap_rm": 6000,
+  "cap_basis": "per individual",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "dec-31",
+  "deadline_note": "The equipment must be bought (paid for) in 2026 to count for YA 2026.",
+  "who": "A resident individual who buys necessary basic supporting equipment for their own use (if disabled) or for a disabled spouse, child or parent. The disabled user must be registered with the Department of Social Welfare (JKM). Under joint assessment, or where a spouse has no total income, the spouse's spending is deemed spent by the spouse who is assessed.",
+  "law": {
+    "ref": "ITA 1967 s.46(1)(d), s.46(3)",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+      "title": "LHDN Public Ruling No. 5/2026, para 6.3.1-6.3.2",
+      "quote": "Paragraph 46(1)(d) of the ITA provides that a deduction of up to RM6,000 is allowed to the individual or spouse who has incurred the expenditure for the purchase of any necessary basic supporting equipment for the use by : (a) the individual, if he or she is a disabled person; (b) the spouse, if he or she is a disabled person; (c) his or her child, if the child is a disabled person; or (d) his or her parent, who is a disabled person. Basic supporting equipment includes a hemodialysis machine, wheelchair, artificial legs, and hearing aids but excludes spectacles and optical lenses. The purchase of basic supporting equipment for disabled persons not registered with the DSW is not allowed as deductions.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/en/individu/pelepasan-cukai/",
+      "title": "LHDN Tax Relief page, Year of Assessment 2025 table, item 3",
+      "quote": "Purchase of basic supporting equipment for disabled self, spouse, child or parent | 6,000 (Restricted)",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967, updated text as at 1 January 2026, s.46(3)",
+      "quote": "For the purposes of paragraphs (1)(d), (g), (h), (ha), (k), (p), (r), (s), (sa), (t) and (u) any amount expended by the wife or the husband in the year of assessment— (a) where subsection 45(2) applies, shall be deemed to have been expended by the husband of the wife who elects or by the wife of the husband who elects",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Make sure the person using the equipment is registered with JKM.",
+    "Buy the equipment and keep the receipt.",
+    "Claim up to RM6,000 for 2026 purchases."
+  ],
+  "need": [
+    "Receipt for the equipment",
+    "JKM certification / OKU card of the user"
+  ],
+  "watch_out": [
+    "Spectacles and optical lenses are excluded.",
+    "No relief if the user is not registered with JKM, even if clearly disabled (PR 5/2026 Example 4).",
+    "Grandparents are not listed; only self, spouse, child or parent."
+  ],
+  "efiling_field": "Form BE 2025 Part G item G3 (YA 2026 form not yet released)",
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": [
+    "Budget 2027 tax measures propose no change to this relief.",
+    "No official exhaustive list of 'basic supporting equipment' was found; PR 5/2026 gives examples only."
+  ]
+}

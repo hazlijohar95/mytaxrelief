@@ -1,0 +1,52 @@
+{
+  "slug": "child-18-pre-university",
+  "name_en": "Child relief: 18 and over in full-time pre-university study",
+  "name_ms": "Anak yang belum berkahwin dan berumur 18 tahun dan ke atas dan menerima pendidikan sepenuh masa (peringkat A-Level, sijil, matrikulasi, persediaan atau pra-ijazah)",
+  "summary": "RM2,000 for each unmarried child aged 18 or over in full-time study below diploma level, such as A-Level, certificate, matriculation or foundation.",
+  "topic": "family",
+  "kind": "relief",
+  "cap_rm": 2000,
+  "cap_basis": "per child",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "filing",
+  "deadline_note": "The child must be in full-time instruction at any time in 2026. Claim when filing for YA 2026.",
+  "who": "A resident individual who maintains (or pays the instruction of) an unmarried child aged 18 or over who at any time in 2026 is in full-time instruction at a university, college, school or similar establishment, but who does not qualify for the RM8,000 higher-education rate. Same child-income and 50% sharing rules as the under-18 relief.",
+  "law": {
+    "ref": "ITA 1967 s.48(1)(b)-(c), s.48(2)(a)",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+      "title": "LHDN Public Ruling No. 5/2026, para 6.20.2(c)",
+      "quote": "A deduction of RM2,000 for an unmarried child who at any time in the basis year is receiving full-time instruction / serving under articles / indentures– paragraphs 48(1)(b) and (c), and 48(2)(a) of the ITA.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/en/individu/pelepasan-cukai/",
+      "title": "LHDN Tax Relief page, Year of Assessment 2025 table, item 16b",
+      "quote": "Each unmarried child of 18 years and above who is receiving full-time education (\"A-Level\", certificate, matriculation or preparatory courses). | 2,000",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Confirm the child is unmarried and enrolled full-time in 2026.",
+    "Claim RM2,000 per child under the 18-and-over studying item; do not also claim the RM8,000 rate for the same child."
+  ],
+  "need": [
+    "Proof of full-time enrolment (offer letter or student status letter)",
+    "Child's MyKad"
+  ],
+  "watch_out": [
+    "Matriculation, foundation, pre-degree and A-Level only get RM2,000, not RM8,000.",
+    "If the child moves on to a diploma or degree during 2026, check whether the RM8,000 rate applies instead; you claim one rate per child, not both."
+  ],
+  "efiling_field": "Form BE 2025 Part G item G16b(i), with Working Sheet HK-17 (YA 2026 form not yet released)",
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": [
+    "Neither the PR nor the BE notes say which rate applies when a child moves from foundation to degree in the same year; the 'at any time in the basis year' wording suggests the RM8,000 rate, but this is not confirmed."
+  ]
+}

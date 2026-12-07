@@ -1,0 +1,59 @@
+{
+  "slug": "disabled-child-higher-education",
+  "name_en": "Disabled child in higher education (additional relief)",
+  "name_ms": "Pelepasan tambahan bagi anak kurang upaya berumur 18 tahun dan ke atas yang mengikuti diploma ke atas di dalam Malaysia atau ijazah ke atas di luar Malaysia",
+  "summary": "A further RM8,000 on top of the RM8,000 disabled child relief (RM16,000 in total) for an unmarried disabled child over 18 in diploma-or-higher study in Malaysia or degree-or-higher study overseas.",
+  "topic": "family",
+  "kind": "relief",
+  "cap_rm": 8000,
+  "cap_basis": "per child",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "filing",
+  "deadline_note": "The child must be in qualifying full-time study at any time in 2026. Claim when filing for YA 2026.",
+  "who": "A resident individual entitled to the disabled child relief, where the unmarried disabled child is over 18 and is in full-time higher education in Malaysia (diploma or above, excluding matriculation, pre-degree and A-Level), serving under articles or indentures in Malaysia, or in full-time study outside Malaysia for a degree or above. Course and institution must be approved by the relevant government authority.",
+  "law": {
+    "ref": "ITA 1967 s.48(3)(a)(ii) and s.48(3)(b)",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967, updated text as at 1 January 2026, s.48(3)(a)(ii)",
+      "quote": "in the case where that individual is entitled under paragraph (1)(d) to a deduction, in addition to a deduction specified under paragraph (2)(b), a further deduction of eight thousand ringgit: Provided that in the case of a child who is receiving full-time instruction outside Malaysia, it shall be in respect of an award of degree (including a degree at Master or Doctorate level) or the equivalent of a degree.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+      "title": "LHDN Public Ruling No. 5/2026, para 6.20.4 (summary table)",
+      "quote": "A child who is disabled and is receiving full-time instruction in and outside Malaysia | 16,000",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/en/individu/pelepasan-cukai/",
+      "title": "LHDN Tax Relief page, Year of Assessment 2025 table, item 16c (second row)",
+      "quote": "Additional exemption of RM8,000 disable child age 18 years old and above, not married and pursuing diplomas or above qualification in Malaysia @ bachelor degree or above outside Malaysia in program and in Higher Education Institute that is accredited by related Government authorities | 8,000",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Confirm the child is JKM-registered, unmarried and in a qualifying full-time programme in 2026.",
+    "Claim the RM8,000 disabled child relief and the additional RM8,000 together for that child."
+  ],
+  "need": [
+    "Child's JKM certification / OKU card",
+    "Offer letter or student status letter",
+    "Proof the programme and institution are recognised"
+  ],
+  "watch_out": [
+    "Overseas study must be degree level or above; overseas diplomas do not qualify.",
+    "Matriculation, foundation, pre-degree and A-Level do not qualify for the additional RM8,000."
+  ],
+  "efiling_field": "Form BE 2025 Part G item G16c(ii), with Working Sheet HK-17 (YA 2026 form not yet released)",
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": [
+    "PR 5/2026 para 6.20.2(b) describes the further RM8,000 as for study 'in or outside Malaysia (a degree including a degree at Master's or Doctorate level)', which reads as degree-only even in Malaysia. The ITA, Form BE notes and LHDN relief page allow diploma or above in Malaysia. This entry follows the ITA."
+  ]
+}

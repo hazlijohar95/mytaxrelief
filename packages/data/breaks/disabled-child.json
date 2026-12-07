@@ -1,0 +1,57 @@
+{
+  "slug": "disabled-child",
+  "name_en": "Disabled child relief",
+  "name_ms": "Anak kurang upaya",
+  "summary": "RM8,000 for each unmarried disabled child you maintain, at any age and whether or not the child is studying.",
+  "topic": "family",
+  "kind": "relief",
+  "cap_rm": 8000,
+  "cap_basis": "per child",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "filing",
+  "deadline_note": "Nothing to spend beyond maintaining the child in 2026. Claim when filing for YA 2026.",
+  "who": "A resident individual who maintains an unmarried child proved to the Director General's satisfaction to be physically or mentally disabled (in practice, JKM certification). No age limit. This replaces, not adds to, the RM2,000 child relief for that child.",
+  "law": {
+    "ref": "ITA 1967 s.48(1)(d), s.48(2)(b), as amended by Finance Act 2024 (Act 862) s.12",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+      "title": "LHDN Public Ruling No. 5/2026, para 6.20.2(b)",
+      "quote": "A deduction of RM8,000 for an unmarried child who is physically or mentally disabled regardless of age and whether the child is receiving full-time instruction – paragraphs 48(1)(d) and 48(2)(b) of the ITA.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967, updated text as at 1 January 2026, s.48(2)(b)",
+      "quote": "(b) in respect of children falling under paragraph (1)(d), eight thousand ringgit for each child.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/en/individu/pelepasan-cukai/",
+      "title": "LHDN Tax Relief page, Year of Assessment 2025 table, item 16c",
+      "quote": "Disabled child | 8,000",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Register the child with JKM and get the OKU card.",
+    "Claim RM8,000 for the child under the disabled child item (not the RM2,000 item)."
+  ],
+  "need": [
+    "Child's JKM certification / OKU card",
+    "Child's birth certificate or MyKid"
+  ],
+  "watch_out": [
+    "Claim RM8,000 under the disabled child item instead of RM2,000; do not claim both for the same child.",
+    "The child must be unmarried.",
+    "Separate assessment: husband and wife cannot both claim the same child."
+  ],
+  "efiling_field": "Form BE 2025 Part G item G16c(i), with Working Sheet HK-17 (YA 2026 form not yet released)",
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": []
+}

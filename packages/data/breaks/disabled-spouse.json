@@ -1,0 +1,58 @@
+{
+  "slug": "disabled-spouse",
+  "name_en": "Disabled spouse relief",
+  "name_ms": "Suami / Isteri kurang upaya",
+  "summary": "A further RM6,000 on top of the RM4,000 spouse relief if your husband or wife is a registered disabled person.",
+  "topic": "family",
+  "kind": "relief",
+  "cap_rm": 6000,
+  "cap_basis": "per individual",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "filing",
+  "deadline_note": "Nothing to spend. Your spouse must be JKM-certified as disabled and you must qualify for spouse relief for YA 2026.",
+  "who": "A resident individual who is entitled to spouse relief (husband under s.47(1), wife under s.45A) where the spouse is a disabled person certified by the Department of Social Welfare (JKM). The foreign-income bar on spouse relief does not apply to a disabled spouse.",
+  "law": {
+    "ref": "ITA 1967 s.47(1)(b) and s.45A(1), as amended by Finance Act 2024 (Act 862) s.8 and s.11",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+      "title": "LHDN Public Ruling No. 5/2026, para 6.18.1 and 6.19.2",
+      "quote": "Further deduction of RM6,000 is given if the wife is a disabled person. ... A further deduction of RM6,000 is given if the husband is a disabled person.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967, online updated text as at 1 January 2026, s.45A(1) and s.47(1)(b)",
+      "quote": "a deduction of four thousand ringgit for the husband and a further six thousand ringgit if he is a disabled person ... (b) a further six thousand ringgit for the wife if she is a disabled person.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/en/individu/pelepasan-cukai/",
+      "title": "LHDN Tax Relief page, Year of Assessment 2025 table, item 15",
+      "quote": "Disabled husband / wife | 6,000",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Make sure your spouse is registered with JKM and has an OKU card.",
+    "Claim spouse relief (RM4,000) and the disabled spouse relief (RM6,000) together when filing."
+  ],
+  "need": [
+    "Spouse's JKM certification / OKU card",
+    "Marriage certificate"
+  ],
+  "watch_out": [
+    "You only get this if you also qualify for spouse relief, so it is lost if your spouse files separately with their own income.",
+    "Older copies of the ITA (for example the text as at 21 May 2024) still show RM5,000; Finance Act 2024 raised it to RM6,000 from YA 2025."
+  ],
+  "efiling_field": "Form BE 2025 Part G item G15 (YA 2026 form not yet released)",
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": [
+    "Budget 2027 tax measures (Appendices 1-9) propose no change to this relief for YA 2027."
+  ]
+}

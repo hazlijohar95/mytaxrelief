@@ -1,0 +1,70 @@
+{
+  "slug": "childcare-fees",
+  "name_en": "Childcare, kindergarten and after-school care centre fees",
+  "name_ms": "Yuran penghantaran anak ke taman asuhan kanak-kanak / tadika / pusat jagaan yang berdaftar",
+  "summary": "Up to RM3,000 a year for fees paid to a registered childcare centre or kindergarten (child aged 6 and below) or, from YA 2026, a registered day care or after-school transit centre (child aged 12 and below).",
+  "topic": "family",
+  "kind": "relief",
+  "cap_rm": 3000,
+  "cap_basis": "per individual",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "dec-31",
+  "deadline_note": "Only fees paid in 2026 count for YA 2026.",
+  "who": "A parent who pays fees for their own child to: (i) a TASKA registered under the Child Care Centre Act 1984 or a TADIKA registered under the Education Act 1996, for a child aged 6 and below; or (ii) a care centre (day care or transit centre) registered with JKM under the Care Centres Act 1993, for a child aged 12 and below. The RM3,000 cap is per taxpayer regardless of number of children. A husband and wife assessed separately: only one of them can claim. Divorced parents who each pay can each claim up to RM3,000.",
+  "law": {
+    "ref": "ITA 1967 s.46(1)(r), as substituted by Finance Act 2025 (Act 874) s.6(a)(iv), effective YA 2026",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967, updated text as at 1 January 2026, s.46(1)(r)",
+      "quote": "(r) an amount limited to a maximum of three thousand ringgit expended or deemed to have been expended under subsection (3) in that basis year by the individual on the amount expended for the payment of child care fees to— (i) a child care centre registered under the Child Care Centre Act 1984 [Act 308] or a kindergarten registered under the Education Act 1996 [Act 550] for a child of the individual aged six years and below; or (ii) a care centre registered under the Care Centres Act 1993 [Act 506] for a child of the individual aged twelve years and below: Provided that— (a) where a wife living together with her husband is assessed separately for that year, the deduction under this paragraph shall only be allowed either to the husband or to the wife; (b) the claim is evidenced by a receipt issued by the child care centre, kindergarten or care centre; and (c) the maximum amount of deduction under this paragraph shall apply notwithstanding that the individual may have more than one child;",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://lom.agc.gov.my/act-detail.php?a=YWN0PTg3NCZsYW5nPUJJfDAxZTFlZWYwYjk1YTcwNjZiMmJjY2Q1NzlkM2E5NjI0OGI3NzUwNWYzMjYwZGQ2OTYwMDBjMjJhYTliMjEyY2I=",
+      "title": "Finance Act 2025 (Act 874), s.3(1)",
+      "quote": "Sections 4, 7, 8, 9, 17 and 18, and subparagraphs 6(a)(i), (ii), (iii) and (iv) have effect for the year of assessment 2026 and subsequent years of assessment.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://belanjawan.mof.gov.my/pdf/belanjawan2026/ucapan/tax-measures.pdf",
+      "title": "Budget 2026 tax measures, Appendix 2",
+      "quote": "i. The further time bound tax relief of RM1,000 be made permanent and combined with the existing permanent relief of RM2,000, resulting in a total claimable tax relief at RM3,000; and ii. the eligible childcare premises be expanded to include daily care centres or after-school transit centres registered with Department of Social Welfare for children aged up to 12 years old. Effective Date From the year of assessment 2026.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+      "title": "LHDN Public Ruling No. 5/2026, para 6.13.4, 6.13.6-6.13.9",
+      "quote": "This deduction can only be claimed by a husband or a wife and must be evidenced by – (a) birth document of the child such as MyKid or birth certificate; and (b) receipts of the monthly fees issued by such childcare centre or kindergartens. ... Effective from YA 2026, the tax relief for expenses on child care fees has been extended to expenses for day care centre or transit centre fees ... The age limit for the child has also been increased from 6 years to 12 years and below. Where a husband and a wife are divorced, the tax deduction can be claimed by the former husband and the former wife provided that they both made payment for the child care fees.",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Check the centre's registration: TASKA with JKM, TADIKA with the State Education Department, or day care/transit centre with JKM.",
+    "Keep monthly receipts issued by the centre.",
+    "If you and your spouse file separately, agree which one of you claims.",
+    "Claim up to RM3,000 for fees paid in 2026."
+  ],
+  "need": [
+    "Official monthly fee receipts from the centre",
+    "Child's MyKid or birth certificate",
+    "Centre's registration details"
+  ],
+  "watch_out": [
+    "Kindergarten and TASKA fees still have the age-6 limit; only care centres registered under the Care Centres Act 1993 take children up to 12.",
+    "Unregistered babysitters, tuition centres and private nannies do not qualify.",
+    "RM3,000 is the cap for all your children together, not per child.",
+    "Spouses filing separately cannot both claim, even for different children."
+  ],
+  "efiling_field": "Form BE 2025 Part G item G12 (YA 2026 form not yet released; the item label will likely change to cover care centres)",
+  "ya2027": "Budget 2027 tax measures (Appendices 1-9) propose no change to this relief for YA 2027.",
+  "confidence": "high",
+  "open_questions": [
+    "PR 5/2026 para 6.13.8 says the age limit rose from 6 to 12 without limiting it to care centres; the ITA text keeps age 6 for TASKA/TADIKA and applies 12 only to Care Centres Act 1993 centres. This entry follows the ITA.",
+    "Form BE 2025 notes say divorced parents can each claim only if 'that child is not the same child', but PR 5/2026 Example 31 note says divorced parents sharing fees for one child can each claim. The PR is newer and is followed here."
+  ]
+}

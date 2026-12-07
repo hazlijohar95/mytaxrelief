@@ -736,5 +736,218 @@
       "Budget 2027 tax measures propose no change to this relief.",
       "No official exhaustive list of 'basic supporting equipment' was found; PR 5/2026 gives examples only."
     ]
+  },
+  {
+    "slug": "childcare-fees",
+    "name_en": "Childcare, kindergarten and after-school care centre fees",
+    "name_ms": "Yuran penghantaran anak ke taman asuhan kanak-kanak / tadika / pusat jagaan yang berdaftar",
+    "summary": "Up to RM3,000 a year for fees paid to a registered childcare centre or kindergarten (child aged 6 and below) or, from YA 2026, a registered day care or after-school transit centre (child aged 12 and below).",
+    "topic": "family",
+    "kind": "relief",
+    "cap_rm": 3000,
+    "cap_basis": "per individual",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "dec-31",
+    "deadline_note": "Only fees paid in 2026 count for YA 2026.",
+    "who": "A parent who pays fees for their own child to: (i) a TASKA registered under the Child Care Centre Act 1984 or a TADIKA registered under the Education Act 1996, for a child aged 6 and below; or (ii) a care centre (day care or transit centre) registered with JKM under the Care Centres Act 1993, for a child aged 12 and below. The RM3,000 cap is per taxpayer regardless of number of children. A husband and wife assessed separately: only one of them can claim. Divorced parents who each pay can each claim up to RM3,000.",
+    "law": {
+      "ref": "ITA 1967 s.46(1)(r), as substituted by Finance Act 2025 (Act 874) s.6(a)(iv), effective YA 2026",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967, updated text as at 1 January 2026, s.46(1)(r)",
+        "quote": "(r) an amount limited to a maximum of three thousand ringgit expended or deemed to have been expended under subsection (3) in that basis year by the individual on the amount expended for the payment of child care fees to— (i) a child care centre registered under the Child Care Centre Act 1984 [Act 308] or a kindergarten registered under the Education Act 1996 [Act 550] for a child of the individual aged six years and below; or (ii) a care centre registered under the Care Centres Act 1993 [Act 506] for a child of the individual aged twelve years and below: Provided that— (a) where a wife living together with her husband is assessed separately for that year, the deduction under this paragraph shall only be allowed either to the husband or to the wife; (b) the claim is evidenced by a receipt issued by the child care centre, kindergarten or care centre; and (c) the maximum amount of deduction under this paragraph shall apply notwithstanding that the individual may have more than one child;",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://lom.agc.gov.my/act-detail.php?a=YWN0PTg3NCZsYW5nPUJJfDAxZTFlZWYwYjk1YTcwNjZiMmJjY2Q1NzlkM2E5NjI0OGI3NzUwNWYzMjYwZGQ2OTYwMDBjMjJhYTliMjEyY2I=",
+        "title": "Finance Act 2025 (Act 874), s.3(1)",
+        "quote": "Sections 4, 7, 8, 9, 17 and 18, and subparagraphs 6(a)(i), (ii), (iii) and (iv) have effect for the year of assessment 2026 and subsequent years of assessment.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://belanjawan.mof.gov.my/pdf/belanjawan2026/ucapan/tax-measures.pdf",
+        "title": "Budget 2026 tax measures, Appendix 2",
+        "quote": "i. The further time bound tax relief of RM1,000 be made permanent and combined with the existing permanent relief of RM2,000, resulting in a total claimable tax relief at RM3,000; and ii. the eligible childcare premises be expanded to include daily care centres or after-school transit centres registered with Department of Social Welfare for children aged up to 12 years old. Effective Date From the year of assessment 2026.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+        "title": "LHDN Public Ruling No. 5/2026, para 6.13.4, 6.13.6-6.13.9",
+        "quote": "This deduction can only be claimed by a husband or a wife and must be evidenced by – (a) birth document of the child such as MyKid or birth certificate; and (b) receipts of the monthly fees issued by such childcare centre or kindergartens. ... Effective from YA 2026, the tax relief for expenses on child care fees has been extended to expenses for day care centre or transit centre fees ... The age limit for the child has also been increased from 6 years to 12 years and below. Where a husband and a wife are divorced, the tax deduction can be claimed by the former husband and the former wife provided that they both made payment for the child care fees.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Check the centre's registration: TASKA with JKM, TADIKA with the State Education Department, or day care/transit centre with JKM.",
+      "Keep monthly receipts issued by the centre.",
+      "If you and your spouse file separately, agree which one of you claims.",
+      "Claim up to RM3,000 for fees paid in 2026."
+    ],
+    "need": [
+      "Official monthly fee receipts from the centre",
+      "Child's MyKid or birth certificate",
+      "Centre's registration details"
+    ],
+    "watch_out": [
+      "Kindergarten and TASKA fees still have the age-6 limit; only care centres registered under the Care Centres Act 1993 take children up to 12.",
+      "Unregistered babysitters, tuition centres and private nannies do not qualify.",
+      "RM3,000 is the cap for all your children together, not per child.",
+      "Spouses filing separately cannot both claim, even for different children."
+    ],
+    "efiling_field": "Form BE 2025 Part G item G12 (YA 2026 form not yet released; the item label will likely change to cover care centres)",
+    "ya2027": "Budget 2027 tax measures (Appendices 1-9) propose no change to this relief for YA 2027.",
+    "confidence": "high",
+    "open_questions": [
+      "PR 5/2026 para 6.13.8 says the age limit rose from 6 to 12 without limiting it to care centres; the ITA text keeps age 6 for TASKA/TADIKA and applies 12 only to Care Centres Act 1993 centres. This entry follows the ITA.",
+      "Form BE 2025 notes say divorced parents can each claim only if 'that child is not the same child', but PR 5/2026 Example 31 note says divorced parents sharing fees for one child can each claim. The PR is newer and is followed here."
+    ]
+  },
+  {
+    "slug": "breastfeeding-equipment",
+    "name_en": "Breastfeeding equipment",
+    "name_ms": "Pembelian peralatan penyusuan ibu untuk kegunaan diri sendiri bagi anak berumur 2 tahun dan ke bawah",
+    "summary": "Up to RM1,000, once every two years, for a breastfeeding mother who buys breastfeeding equipment for her own use for a child aged 2 or below.",
+    "topic": "family",
+    "kind": "relief",
+    "cap_rm": 1000,
+    "cap_basis": "per individual",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "dec-31",
+    "deadline_note": "The equipment must be bought in 2026 to count for YA 2026. If you claimed this for YA 2025, you cannot claim it for YA 2026.",
+    "who": "A breastfeeding mother who buys qualifying equipment for her own use for her child aged 2 or below. Cap is RM1,000 regardless of number of children. Not allowed in the year of assessment immediately after a year in which it was claimed. Under joint assessment it is allowed only if the assessment is in the wife's name.",
+    "law": {
+      "ref": "ITA 1967 s.46(1)(q)",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967, updated text as at 1 January 2026, s.46(1)(q)",
+        "quote": "(q) an amount limited to a maximum of one thousand ringgit expended in that basis year for that year of assessment by that individual for the purchase of breastfeeding equipment for that individual’s own use for a child of that individual aged two years old and below, as evidenced by receipts issued in respect of the purchase: Provided that— (a) for the purpose of this paragraph, breastfeeding equipment refers to a breast pump kit and an ice pack, a breast milk collection and storage equipment, and a cooler set or bag; (b) the deduction under this paragraph shall not be allowed for a year of assessment immediately following that year of assessment;",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+        "title": "LHDN Public Ruling No. 5/2026, para 6.12.1-6.12.2 and 6.12.5",
+        "quote": "Effective from the YA 2017, paragraph 46(1)(q) of the ITA provides for a tax deduction on the purchase of breastfeeding equipment, exclusively for working women who are still breastfeeding their children. The amount of deduction allowed for the purchase of breastfeeding equipment is limited to a maximum of RM1,000 expended in that basis year for that YA, regardless of the number of children, and the deduction is allowed once in every two YAs. ... For the case of a combined assessment, this deduction is allowed where the assessment is made in the name of the wife.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/en/individu/pelepasan-cukai/",
+        "title": "LHDN Tax Relief page, Year of Assessment 2025 table, item 11",
+        "quote": "Purchase of breastfeeding equipment for own use for a child aged 2 years and below (Deduction allowed once in every TWO (2) years of assessment | 1,000 (Restricted)",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://belanjawan.mof.gov.my/pdf/belanjawan2027/ucapan/tax-measures.pdf",
+        "title": "Budget 2027 tax measures, Appendix 4",
+        "quote": "ii. Breastfeeding equipment for children aged 2 years and below paid by self or spouse limited to RM1,000. The individual income tax relief for the purchase of breastfeeding equipment be merged into the individual income tax relief for Health and Well-being expenses. Effective Date From the year of assessment 2027.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Check whether you claimed this relief for YA 2025; if so, skip YA 2026.",
+      "Buy qualifying items (breast pump kit and ice pack, milk collection and storage equipment, cooler set or bag) and keep receipts.",
+      "Claim up to RM1,000 in your own return, or in a joint return only if it is in your name."
+    ],
+    "need": [
+      "Receipts for the equipment",
+      "Child's birth certificate or MyKid (to show age 2 or below)"
+    ],
+    "watch_out": [
+      "Fathers cannot claim it for YA 2026, and it is lost if a joint assessment is raised in the husband's name.",
+      "Bottles, sterilisers and formula are not on the qualifying list.",
+      "Claimed in YA 2025? Then YA 2026 is barred, even for a new baby (PR 5/2026 Example 28)."
+    ],
+    "efiling_field": "Form BE 2025 Part G item G11 (YA 2026 form not yet released)",
+    "ya2027": "Budget 2027 proposes that from YA 2027 this separate relief is merged into the renamed 'Health and Well-being' relief (overall cap RM10,000), with breastfeeding equipment for a child aged 2 or below paid by self or spouse limited to RM1,000 (Budget 2027 tax measures, Appendix 4). The appendix does not say whether the once-every-two-years rule continues. Proposal until the Finance Bill is passed.",
+    "confidence": "high",
+    "open_questions": [
+      "PR 5/2026 says 'exclusively for working women'; the ITA text does not mention employment, and Form BE notes say 'exclusively for women taxpayers'. Any woman with total income assessed in her name appears eligible.",
+      "Budget 2027 Appendix 4 does not state whether the once-in-two-years limit survives the merger."
+    ]
+  },
+  {
+    "slug": "joint-assessment",
+    "name_en": "Joint or separate assessment for married couples",
+    "name_ms": "Taksiran bersama atau taksiran berasingan",
+    "summary": "A married couple living together can file separately (the default) or elect to combine one spouse's total income into the other's return; the choice changes which reliefs each can claim.",
+    "topic": "family",
+    "kind": "rule",
+    "cap_rm": null,
+    "cap_basis": "none",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "filing",
+    "deadline_note": "The election is made in the return for YA 2026 (Form BE by 30 April 2027, Form B by 30 June 2027).",
+    "who": "A husband and wife who lived together throughout 2026 and did not cease to live together or be married in 2026. The spouse who elects must have total income to aggregate; if that spouse is not resident, they must be a Malaysian citizen. A husband can elect into only one wife's name, and only if no wife has elected into his.",
+    "law": {
+      "ref": "ITA 1967 s.45(2)-(5), s.45A, s.46(3), s.47(4)",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967, updated text as at 1 January 2026, s.45(2)",
+        "quote": "where an individual and his wife were living together in the basis year for a year of assessment and did not in that basis year cease to live together or to be husband and wife of each other— (a) the wife may elect in writing (wife who elects) that her total income shall be aggregated with the total income of her husband and assessed in his name for that year of assessment; or (b) the husband may elect in writing (husband who elects) that his total income shall be aggregated with the total income of his wife and assessed in her name for that year of assessment",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967, updated text as at 1 January 2026, s.45(3)-(4)",
+        "quote": "(b) the election shall only be made with one wife. (4) Where under subsection (2) the total income of the wife who elects falls to be aggregated with that of her husband or the total income of the husband who elects falls to be aggregated with that of his wife, for a year of assessment, the wife who elects or the husband who elects, as the case may be, shall be treated as having no chargeable income for that year.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://ef.hasil.gov.my/eBE2026/Pdf/Nota_BE_e.pdf",
+        "title": "LHDN Explanatory Notes, Form BE Year of Assessment 2025, item A6",
+        "quote": "Conditions on eligibility to elect for joint assessment: (i) The husband and wife were living together in the basis year for a year of assessment and did not in that basis year cease to live together; (ii) Has total income to be aggregated with the total income of the spouse; (iii) The husband / wife who elects for joint assessment must be a Malaysian citizen, if not resident in Malaysia; (iv) The aggregation of total income can be made with one wife only.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967, updated text as at 1 January 2026, s.46(3)",
+        "quote": "For the purposes of paragraphs (1)(d), (g), (h), (ha), (k), (p), (r), (s), (sa), (t) and (u) any amount expended by the wife or the husband in the year of assessment— (a) where subsection 45(2) applies, shall be deemed to have been expended by the husband of the wife who elects or by the wife of the husband who elects",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+        "title": "LHDN Public Ruling No. 5/2026, Examples 29-30 (breastfeeding)",
+        "quote": "Alicia is eligible to claim a tax deduction of RM750 for the purchase of breastfeeding equipment for the YA 2026 because the assessment is made in her name. ... The deduction on the purchase of breastfeeding equipment for RM750 is not allowable as the assessment is made in her husband’s name.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Work out tax both ways (separate and joint) before filing; joint usually helps only when one spouse has low income.",
+      "If electing joint, the electing spouse files their own return with type of assessment '1' (wife into husband) or '2' (husband into wife) and skips the income aggregation and relief sections.",
+      "The spouse in whose name the assessment is raised enters the transferred total income and claims spouse relief and the combined reliefs."
+    ],
+    "need": [
+      "Both spouses' income records",
+      "Marriage certificate"
+    ],
+    "watch_out": [
+      "The electing spouse loses their own RM9,000 self relief and most personal reliefs; the other spouse gains the RM4,000 spouse relief instead.",
+      "Under joint assessment, spending by the electing spouse on reliefs such as childcare, disability equipment, medical, lifestyle and SSPN is treated as spent by the assessed spouse; the parent medical relief (s.46(1)(c)) and breastfeeding (s.46(1)(q)) are not on that list.",
+      "Breastfeeding relief is lost if the joint assessment is in the husband's name.",
+      "Under separate assessment, spouse relief is not available, and childcare, SSPN and child reliefs cannot be double-claimed by both spouses.",
+      "Couples who separated or divorced during 2026 cannot elect joint assessment."
+    ],
+    "efiling_field": "Form BE 2025 Part A item A6 (type of assessment codes 1-5); spouse's income at items B11-B12",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": [
+      "Budget 2027 tax measures propose no change to joint assessment.",
+      "The RM400/RM800 tax rebate interaction with joint assessment belongs to the rebate file and was not verified here.",
+      "Whether the electing spouse's own spending on reliefs not listed in s.46(3) (for example parent medical) can be claimed by the assessed spouse is not addressed in the sources checked."
+    ]
   }
 ]

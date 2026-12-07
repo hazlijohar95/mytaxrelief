@@ -1,0 +1,59 @@
+{
+  "slug": "child-18-higher-education",
+  "name_en": "Child relief: 18 and over in higher education",
+  "name_ms": "Anak yang belum berkahwin dan berumur 18 tahun dan ke atas yang mengikuti pengajian tinggi sepenuh masa",
+  "summary": "RM8,000 (instead of RM2,000) for each unmarried child over 18 studying full-time for a diploma or higher in Malaysia, a degree or higher overseas, or serving articles/indentures in Malaysia.",
+  "topic": "family",
+  "kind": "relief",
+  "cap_rm": 8000,
+  "cap_basis": "per child",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "filing",
+  "deadline_note": "The child must be in qualifying full-time study at any time in 2026. Claim when filing for YA 2026.",
+  "who": "A resident individual who maintains an unmarried child over 18 who is (a) in full-time study at a university, college or similar higher-education establishment in Malaysia, excluding matriculation, pre-degree and A-Level; (b) serving under articles or indentures to qualify in a trade or profession in Malaysia; or (c) in full-time study outside Malaysia for a degree (including Master's or Doctorate) or equivalent. The course and institution must be approved by the relevant government authority. The child's own total income must not exceed RM8,000.",
+  "law": {
+    "ref": "ITA 1967 s.48(3)(a)(i) and s.48(3)(b)",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+      "title": "LHDN Public Ruling No. 5/2026, para 6.20.2(c)",
+      "quote": "A deduction of four times the amount of deduction for a child under paragraphs 48(1)(b) or (c) of the ITA which is RM8,000 (RM2,000 x 4) for an unmarried child who is over the age of 18 years – Paragraph 48(3) ITA : (i) receiving full-time instruction (not including matriculation course or pre-degree or A-Level) at a university, college, or other similar educational establishment in Malaysia; or (ii) serving under articles or indentures with a view to qualify in a trade or profession in Malaysia; or (iii) receiving full-time instruction outside Malaysia in respect of a degree (including a degree at Master’s or Doctorate level) or the equivalent of a degree.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/en/individu/pelepasan-cukai/",
+      "title": "LHDN Tax Relief page, Year of Assessment 2025 table, item 16b (second row)",
+      "quote": "Each unmarried child of 18 years and above that: 1. receiving further education in Malaysia in respect of an award of diploma or higher (excluding matriculation/ preparatory courses). 2. receiving further education outside Malaysia in respect of an award of degree or its equivalent (including Master or Doctorate). 3. the instruction and educational establishment shall be approved by the relevant government authority. | 8,000",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+      "title": "LHDN Public Ruling No. 5/2026, Example 53",
+      "quote": "Fariz and his wife are not entitled to claim a deduction for their child as Julia's total income for the YA 2026 exceeds the allowable deduction for that YA which is RM8,000.",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Check the course and institution are recognised (MOHE / MQA for Malaysian programmes).",
+    "Check the child's own 2026 income does not exceed RM8,000 (scholarships do not count).",
+    "Claim RM8,000 for the child in the child relief section; this replaces the RM2,000 rate."
+  ],
+  "need": [
+    "Offer letter or student status letter for 2026",
+    "Proof the programme is a diploma or above (Malaysia) or degree or above (overseas)",
+    "Child's MyKad"
+  ],
+  "watch_out": [
+    "Overseas diplomas and foundation courses do not qualify for RM8,000; overseas study must be degree level or above.",
+    "If the child earns more than RM8,000 (part-time work, online selling), you lose the relief for that child entirely.",
+    "Divorced parents who both maintain the child each get 50%."
+  ],
+  "efiling_field": "Form BE 2025 Part G item G16b(ii), with Working Sheet HK-17 (YA 2026 form not yet released)",
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": []
+}

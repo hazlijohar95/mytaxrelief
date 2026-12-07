@@ -1,0 +1,69 @@
+{
+  "slug": "spouse-relief",
+  "name_en": "Spouse relief / alimony to former wife",
+  "name_ms": "Suami / Isteri / Bayaran alimoni kepada bekas isteri",
+  "summary": "RM4,000 relief for a spouse with no income (or who elects joint assessment), or for court-ordered alimony paid to a former wife, capped at RM4,000 in total.",
+  "topic": "family",
+  "kind": "relief",
+  "cap_rm": 4000,
+  "cap_basis": "per individual",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "dec-31",
+  "deadline_note": "For spouse relief: the marriage and living-together test applies to the 2026 basis year. For alimony: only amounts actually paid in 2026 count, and the relief is limited to what you paid.",
+  "who": "Husband claiming for wife (s.47(1)): wife lives with him in the basis year and has no total income, or elects joint assessment. Wife claiming for husband (s.45A): husband has no source of income, no total income to aggregate, or elects joint assessment in the wife's name; only one wife can claim. Alimony: payments to a former wife that you are required by law to make (court order or formal agreement). Not available if the spouse's foreign-source gross income exceeds RM4,000 (unless the spouse is disabled).",
+  "law": {
+    "ref": "ITA 1967 s.47(1)-(3), s.47(5), s.45A",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+      "title": "LHDN Public Ruling No. 5/2026, para 6.18.1",
+      "quote": "Under subsection 47(1) of the ITA, an individual resident in Malaysia who has a wife living together with him in the basis year is entitled to claim a deduction for the wife of RM4,000 for that YA.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+      "title": "LHDN Public Ruling No. 5/2026, para 6.18.3-6.18.5",
+      "quote": "An individual is also entitled to claim a deduction for the wife if his wife has no total income - subsection 47(5) of the ITA. However, an individual is not allowed for this deduction if the wife is assessed separately. ... the amount of deduction allowed shall not exceed RM4,000 and this deduction is part of the wife’s deduction under subsection 47(1) of the ITA. ... Voluntary payments of alimony to a former wife under a mutual agreement without any formal agreement would not qualify for a deduction.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+      "title": "LHDN Public Ruling No. 5/2026, para 6.19.1 and 6.19.3",
+      "quote": "Section 45A of the ITA allows a wife a deduction of RM4,000 for her husband where he – (a) has no source of income; (b) has no total income that can be aggregated with that of his wife; or (c) elects for a combined assessment with his wife and tax is assessed in the name of the wife. The deduction can be allowed to one wife only even though the husband has more than one wife. ... Where a husband (other than a husband who is a disabled person) has an income that is derived from sources outside Malaysia and his gross income from those sources is more than the amount of deduction allowed for a husband, the wife is not eligible to claim the husband’s deduction.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/en/individu/pelepasan-cukai/",
+      "title": "LHDN Tax Relief page, Year of Assessment 2025 table, item 14",
+      "quote": "Husband / wife / payment of alimony to former wife | 4,000 (Restricted)",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Check your spouse had no total income in 2026, or agree to file jointly in your name.",
+    "If you pay alimony, total the amounts actually paid in 2026 under the court order or formal agreement.",
+    "Claim the spouse/alimony relief when filing; the combined claim is capped at RM4,000."
+  ],
+  "need": [
+    "Marriage certificate",
+    "Spouse's IC number",
+    "Court order or formal divorce agreement and proof of alimony payments (if claiming alimony)"
+  ],
+  "watch_out": [
+    "Spouse relief and alimony share one RM4,000 cap; you cannot claim RM4,000 for each.",
+    "Alimony relief is limited to the amount actually paid if it is below RM4,000.",
+    "Informal or voluntary alimony does not qualify.",
+    "If your spouse works and files separately, you cannot claim this relief.",
+    "If the spouse divorced or died during 2026, the full RM4,000 is still allowed for YA 2026."
+  ],
+  "efiling_field": "Form BE 2025 Part G item G14 (YA 2026 form not yet released)",
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": [
+    "Budget 2027 tax measures (Appendices 1-9) propose no change to this relief for YA 2027."
+  ]
+}

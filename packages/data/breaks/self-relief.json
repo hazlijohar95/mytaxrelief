@@ -1,0 +1,58 @@
+{
+  "slug": "self-relief",
+  "name_en": "Individual and dependent relatives relief",
+  "name_ms": "Individu dan saudara tanggungan",
+  "summary": "Every resident individual assessed in their own name gets an automatic RM9,000 relief.",
+  "topic": "family",
+  "kind": "relief",
+  "cap_rm": 9000,
+  "cap_basis": "per individual",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "filing",
+  "deadline_note": "Nothing to spend. Claim it when you file Form BE (by 30 April 2027) or Form B (by 30 June 2027) for YA 2026.",
+  "who": "Any individual resident in Malaysia for YA 2026 who has total income and is assessed in their own name.",
+  "law": {
+    "ref": "ITA 1967 s.46(1)(a)",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+      "title": "LHDN Public Ruling No. 5/2026, Taxation of a Resident Individual Part I (4 Nov 2026), para 6.1",
+      "quote": "Paragraph 46(1)(a) of the ITA provides that a deduction of RM9,000 is allowed to every individual who has total income and is assessed in his own name.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/en/individu/pelepasan-cukai/",
+      "title": "LHDN Tax Relief page, Year of Assessment 2025 table, item 1",
+      "quote": "Individual and dependent relatives | 9,000",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://ef.hasil.gov.my/eBE2026/Pdf/Nota_BE_e.pdf",
+      "title": "LHDN Explanatory Notes, Form BE Year of Assessment 2025, item G1",
+      "quote": "Relief of RM9,000 for an individual in respect of himself and his dependent relatives is granted automatically.",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Confirm you are tax resident for 2026 (generally 182 days or more in Malaysia).",
+    "File Form BE or Form B; the RM9,000 is pre-filled in e-Filing."
+  ],
+  "need": [
+    "Nothing specific beyond proof of residence status if asked"
+  ],
+  "watch_out": [
+    "Non-residents get no personal reliefs.",
+    "If you elect joint assessment in your spouse's name, you have no income assessed in your own name, so only your spouse claims this relief."
+  ],
+  "efiling_field": "Form BE 2025 Part G item G1 (granted automatically; YA 2026 form not yet released)",
+  "ya2027": "Budget 2027 proposes raising this relief from RM9,000 to RM12,000 from YA 2027 (Budget 2027 tax measures, Appendix 2: 'it is proposed that the individual income tax relief for individual and dependent relatives be increased from RM9,000 to RM12,000. Effective Date: From the year of assessment 2027.' https://belanjawan.mof.gov.my/pdf/belanjawan2027/ucapan/tax-measures.pdf). This is a proposal until the Finance Bill is passed and gazetted.",
+  "confidence": "high",
+  "open_questions": [
+    "Form BE 2026 item number not confirmed (the YA 2026 form is not yet published); Form BE 2025 uses item G1.",
+    "Whether the Finance Bill carrying the Budget 2027 RM12,000 increase has been passed was not checked."
+  ]
+}

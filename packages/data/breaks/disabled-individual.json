@@ -1,0 +1,63 @@
+{
+  "slug": "disabled-individual",
+  "name_en": "Disabled individual relief",
+  "name_ms": "Individu kurang upaya",
+  "summary": "A further RM7,000 relief on top of self relief if you are registered as a person with disability (OKU) with the Social Welfare Department.",
+  "topic": "family",
+  "kind": "relief",
+  "cap_rm": 7000,
+  "cap_basis": "per individual",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "filing",
+  "deadline_note": "Nothing to spend. You must hold Social Welfare Department (JKM/DSW) certification when you claim for YA 2026.",
+  "who": "A resident individual certified in writing by the Department of Social Welfare (JKM) as a disabled person.",
+  "law": {
+    "ref": "ITA 1967 s.46(1)(e)",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+      "title": "LHDN Public Ruling No. 5/2026, para 6.4",
+      "quote": "Paragraph 46(1)(e) of the ITA allows a further deduction of RM7,000 if the individual is a disabled person. ... An individual is eligible to claim this deduction if he is certified in writing by the DSW as a disabled person.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+      "title": "LHDN Public Ruling No. 5/2026, para 3.6 (definition)",
+      "quote": "“Disabled person” means any individual who has been officially certified in writing by the Department of Social Welfare (DSW) as a person with a disability.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/en/individu/pelepasan-cukai/",
+      "title": "LHDN Tax Relief page, Year of Assessment 2025 table, item 4",
+      "quote": "Disabled individual | 7,000",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967, updated text as at 1 January 2026, s.46(1)(e)",
+      "quote": "(e) a further seven thousand ringgit for that individual if he is a disabled person;",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Register with the Social Welfare Department (JKM) and get your OKU card if you have not.",
+    "Tick the disabled individual relief when filing; it is a fixed RM7,000."
+  ],
+  "need": [
+    "JKM certification / OKU card"
+  ],
+  "watch_out": [
+    "A medical letter alone is not enough; LHDN requires JKM certification.",
+    "This is in addition to the RM9,000 self relief, not a replacement."
+  ],
+  "efiling_field": "Form BE 2025 Part G item G4 (YA 2026 form not yet released)",
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": [
+    "Budget 2027 tax measures (Appendices 1-9) propose no change to this relief for YA 2027."
+  ]
+}
