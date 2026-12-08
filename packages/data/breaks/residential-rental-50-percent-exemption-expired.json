@@ -5,6 +5,9 @@
   "summary": "The 50% exemption on residential rent of up to RM2,000 a month, which many websites still mention, is not available for YA 2026 based on the sources found.",
   "topic": "investing",
   "kind": "rule",
+  "audience": [
+    "landlord"
+  ],
   "cap_rm": null,
   "cap_basis": "none",
   "rebate_rm": null,

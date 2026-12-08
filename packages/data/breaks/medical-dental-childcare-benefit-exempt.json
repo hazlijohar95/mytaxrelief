@@ -1,0 +1,53 @@
+{
+  "slug": "medical-dental-childcare-benefit-exempt",
+  "name_en": "Medical, dental and childcare benefits in kind",
+  "name_ms": "Manfaat rawatan perubatan, pergigian dan penjagaan anak",
+  "summary": "Medical treatment (including maternity and registered traditional medicine), dental treatment and childcare benefits your employer provides are not taxed, with no ringgit limit.",
+  "topic": "employee",
+  "kind": "exemption",
+  "audience": [
+    "employee"
+  ],
+  "cap_rm": null,
+  "cap_basis": "none",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "other",
+  "deadline_note": "No action by 31 December. The employer applies the exemption in payroll.",
+  "who": "Employees who receive medical, dental or childcare benefits provided by the employer, such as panel clinic treatment or an employer-run childcare centre. Does not apply to an employee who has control over the employer (controlling shareholder, partner or sole proprietor).",
+  "law": {
+    "ref": "ITA 1967 s.13(1)(b)(i); Public Ruling 11/2019 paras 8.2.1, 8.2.2, 8.2.11",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967 (online version as at 1 January 2026), s.13(1)(b)(i)",
+      "quote": "an amount equal to the value of the use or enjoyment by the employee of any benefit or amenity (not being a benefit or amenity convertible into money) provided for the employee by or on behalf of his employer, excluding— (i) a benefit or amenity consisting of medical or dental treatment or a benefit for child care;",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/PR_11_2019.pdf",
+      "title": "LHDN Public Ruling 11/2019 Benefits in Kind, para 8.2.11(a) and (d)",
+      "quote": "The medical treatment benefit exempted from tax is in respect of modern medicine, traditional medicine and maternity. ... Complementary medicine is not included in this exemption. Some examples of complementary medicine are aromatherapy, reflexology, spa and Thai traditional massage.",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Nothing to declare for qualifying medical, dental or childcare benefits.",
+    "If your employer instead pays a cash medical allowance, check how it is reported on Form EA."
+  ],
+  "need": [
+    "Form EA"
+  ],
+  "watch_out": [
+    "Spa, reflexology, aromatherapy and Thai massage are not covered.",
+    "Traditional medicine must be from a practitioner registered with a body recognised under Ministry of Health rules.",
+    "Employer-paid medical costs can't also be claimed under your own medical relief."
+  ],
+  "efiling_field": "Not declared on Form BE: an exempt benefit in kind is left out of the benefits-in-kind figure (Working Sheet HK-2.4). Form item numbers for YA 2026 are based on the YA 2025 Form BE and may change.",
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": []
+}

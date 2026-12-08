@@ -1,0 +1,54 @@
+{
+  "slug": "pcb-final-tax-no-return",
+  "name_en": "PCB as final tax (no return needed)",
+  "name_ms": "PCB sebagai cukai muktamad",
+  "summary": "If your only income is salary from one employer for the whole year, PCB was deducted and not borne by your employer, and your spouse did not elect joint assessment, you may choose not to file and your PCB becomes your final tax.",
+  "topic": "filing",
+  "kind": "rule",
+  "audience": [
+    "employee"
+  ],
+  "cap_rm": null,
+  "cap_basis": "none",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "other",
+  "deadline_note": "The election is made by not filing for YA 2026.",
+  "who": "Employees whose only income is employment income from the same employer for the whole of 2026, with PCB deducted (not employer-borne), and no joint assessment election.",
+  "law": {
+    "ref": "ITA 1967 s.77C",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967 (online version as at 1 January 2026), s.77C(1)",
+      "quote": "(a) has income only in respect of gains or profits from an employment; (b) deductions have been made by his employer in accordance with subsection 107(2) in respect of such gains or profits; (c) the individual is employed by the same employer in that year of assessment; (d) such deductions are not borne by his employer for that year of assessment; and (e) that individual whose husband or wife has not made an election pursuant to section 45, the individual may elect not to furnish a return",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967 (online version as at 1 January 2026), s.77C(3)",
+      "quote": "the Director General shall have the power to make an assessment under subsection 90(3) or section 91 for any year of assessment",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Check whether PCB already reflected all your reliefs (submit TP1 during the year).",
+    "If you have reliefs that PCB did not account for, file anyway: you may get a refund.",
+    "If you change jobs during the year, have other income, or your spouse elects joint assessment, you must file."
+  ],
+  "need": [
+    "Form EA",
+    "Payslips"
+  ],
+  "watch_out": [
+    "Not filing gives up any refund for reliefs that PCB did not include.",
+    "LHDN can still raise an assessment later."
+  ],
+  "efiling_field": null,
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": []
+}

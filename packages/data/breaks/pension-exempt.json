@@ -1,0 +1,52 @@
+{
+  "slug": "pension-exempt",
+  "name_en": "Pension from Malaysia",
+  "name_ms": "Pencen",
+  "summary": "A pension from the Government or an approved scheme, paid on retiring at 55, at the compulsory retirement age, or due to ill-health, is tax-free; if you get more than one pension only the highest is exempt.",
+  "topic": "exemption",
+  "kind": "exemption",
+  "audience": [
+    "senior"
+  ],
+  "cap_rm": null,
+  "cap_basis": "none",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "other",
+  "deadline_note": "No action by 31 December.",
+  "who": "Individuals receiving a pension derived from Malaysia for former employment in Malaysia, paid under written law or from an approved pension or provident fund scheme, on reaching 55, the compulsory retirement age, or ill-health retirement.",
+  "law": {
+    "ref": "ITA 1967 Schedule 6 para 30",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967 (online version as at 1 January 2026), Schedule 6 para 30",
+      "quote": "Pensions derived from Malaysia and paid to a person on reaching the age of 55, or on reaching the compulsory age of retirement from employment specified under any written law or if the Director General is satisfied that the retirement was due to ill-health— ... Provided that where a person is paid more than one pension, this paragraph shall apply to the higher or the highest pension paid, as the case may be.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://ef.hasil.gov.my/eBE2026/Pdf/Nota_BE_e.pdf",
+      "title": "LHDN Explanatory Notes Form BE YA 2025, Pensions from sources in Malaysia",
+      "quote": "Where a person is paid more than one pension, only the higher or highest pension is exempt from tax. Other pensions have to be reported.",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "If you get only one qualifying pension, do not declare it.",
+    "If you get more than one, declare all but the highest as pension income."
+  ],
+  "need": [
+    "Pension statements"
+  ],
+  "watch_out": [
+    "A pension from an unapproved private scheme is taxable.",
+    "An early pension before 55 (not ill-health or compulsory age) is taxable."
+  ],
+  "efiling_field": "Only taxable pensions are declared, under pensions in the Form BE item for interest, royalties, pensions and annuities (item B4 in the YA 2025 notes). Form item numbers for YA 2026 are based on the YA 2025 Form BE and may change.",
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": []
+}

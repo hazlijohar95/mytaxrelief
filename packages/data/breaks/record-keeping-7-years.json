@@ -1,0 +1,60 @@
+{
+  "slug": "record-keeping-7-years",
+  "name_en": "Keep tax records for 7 years",
+  "name_ms": "Simpan rekod selama 7 tahun",
+  "summary": "Keep receipts, invoices and income statements supporting your return for seven years from the end of the year of assessment; if you never filed, seven years from the end of the year you file.",
+  "topic": "filing",
+  "kind": "rule",
+  "audience": [
+    "everyone"
+  ],
+  "cap_rm": null,
+  "cap_basis": "none",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "other",
+  "deadline_note": "For YA 2026, keep records until at least 31 Dec 2033.",
+  "who": "Everyone required to file a return.",
+  "law": {
+    "ref": "ITA 1967 s.82A; s.119A",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967 (online version as at 1 January 2026), s.82A(1)",
+      "quote": "every person who is required to furnish a return of his income for a year of assessment under this Act shall keep and retain in safe custody sufficient documents for a period of seven years from the end of that year of assessment for the purposes of ascertaining his chargeable income and tax payable.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967 (online version as at 1 January 2026), s.82A(6)",
+      "quote": "For the purposes of this section, “documents” means— (a) statement of income and expenditure; and (b) invoices, vouchers, receipts and such other documents as are necessary to verify the particulars in a return.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/en/perundangan/kesalahan-denda-dan-penalti/",
+      "title": "LHDN Offences, Fines and Penalties page",
+      "quote": "Fails (without reasonable excuse) to comply with an order to keep proper records and documentation 119A 300.00 to 10,000.00 / Imprisonment for a term not exceeding 1 year / Both",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Keep a folder (paper or scanned) per year of assessment with Form EA, receipts and statements.",
+    "If you scan paper receipts, keep the originals too."
+  ],
+  "need": [
+    "Form EA",
+    "Receipts and invoices",
+    "Bank and investment statements"
+  ],
+  "watch_out": [
+    "Electronic records must stay readable and convertible to print.",
+    "Records for Malaysian income must be kept in Malaysia."
+  ],
+  "efiling_field": null,
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": []
+}

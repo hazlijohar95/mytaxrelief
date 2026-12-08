@@ -1,0 +1,51 @@
+{
+  "slug": "food-waste-grinder-machine",
+  "name_en": "Household food waste grinder",
+  "name_ms": "Pemasangan atau pembelian mesin pengisar sisa makanan",
+  "summary": "New for YA 2026: buying or installing a household food waste grinder counts toward the RM2,500 cap; claim it once in YA 2026 or 2027.",
+  "topic": "lifestyle",
+  "kind": "relief",
+  "audience": [
+    "everyone"
+  ],
+  "cap_rm": 2500,
+  "cap_basis": "per individual",
+  "rebate_rm": null,
+  "shares_limit_with": "green-home-2500",
+  "sub_limit_of": "ev-charging-composting-cctv-relief",
+  "deadline": "dec-31",
+  "deadline_note": "Purchase or installation paid in 2026 to claim for YA 2026.",
+  "who": "Resident individual, for household or own-vehicle use, not for business. The receipt must be in the claimant's name.",
+  "law": {
+    "ref": "ITA 1967 s.46(1)(v)(iii) and s.46(1A)(c)",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967 (Act 53), s.46(1)(v)(iii)",
+      "quote": "(iii) for the payment of installation or for the purchase of food waste grinder machine used for the household purpose of the individual for the years of assessment 2026 and 2027;",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967 (Act 53), s.46(1A)",
+      "quote": "(b) the deduction under subparagraph (1)(v)(ii) shall be claimed once either in the year of assessment 2025, 2026 or 2027; (c) the deduction under subparagraphs (1)(v)(iii) and (iv) shall be claimed once either in the year of assessment 2026 or 2027; and (d) the total amount of deduction under this paragraph is subject to a maximum amount of two thousand five hundred ringgit.",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Keep the receipt for the grinder and its installation.",
+    "Include it in the total."
+  ],
+  "need": [
+    "Receipt in your own name"
+  ],
+  "watch_out": [
+    "Once only across YA 2026 and 2027."
+  ],
+  "efiling_field": "Form BE 2025 has no field (new for YA 2026; expected under the G21 group on the YA 2026 form, not yet released)",
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": []
+}

@@ -5,6 +5,9 @@
   "summary": "Sole proprietors, partners and freelancers deduct every expense incurred wholly and exclusively in earning their business income in the year; there is no RM cap.",
   "topic": "self-employed",
   "kind": "deduction",
+  "audience": [
+    "self-employed"
+  ],
   "cap_rm": null,
   "cap_basis": "none",
   "rebate_rm": null,
@@ -44,9 +47,7 @@
     "Expenses for the period before the business started are generally not deductible (see pre-commencement entry)."
   ],
   "efiling_field": "Form B, Part B item B1 (statutory income from business), computed through Working Sheet HK-1",
-  "ya2027": "Budget 2027 proposes that, from YA 2028, salary paid to employees is deductible only if paid through a financial institution or cashless instrument, except for MSMEs (Budget 2027 tax measures, Appendix 14). No change for YA 2027.",
+  "ya2027": "Budget 2027 proposes that, from YA 2028, salary paid to employees is deductible only if paid through a financial institution or cashless instrument, except for MSMEs (Budget 2027 tax measures, Appendix 14); the appendix does not define MSME for a sole proprietor. No change for YA 2027. Status at 7 Dec 2026: the Finance Bill 2026 (D.R.28/2026) was passed by the Dewan Rakyat on 30 Nov 2026 but has not yet been passed by the Dewan Negara or gazetted (parlimen.gov.my); the bill text was not available, so whether it carries this change is not confirmed.",
   "confidence": "high",
-  "open_questions": [
-    "Budget 2027 Appendix 14 does not say how 'Micro, Small and Medium Enterprises' is defined for a sole proprietor."
-  ]
+  "open_questions": []
 }

@@ -5,6 +5,9 @@
   "summary": "Rental paid on a leased non-commercial car is deductible only up to RM50,000 in total, or RM100,000 if the car was new and cost RM150,000 or less.",
   "topic": "self-employed",
   "kind": "rule",
+  "audience": [
+    "self-employed"
+  ],
   "cap_rm": 100000,
   "cap_basis": "none",
   "rebate_rm": null,

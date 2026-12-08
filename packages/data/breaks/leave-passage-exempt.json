@@ -1,0 +1,53 @@
+{
+  "slug": "leave-passage-exempt",
+  "name_en": "Leave passage (holiday travel) from employer",
+  "name_ms": "Laluan cuti",
+  "summary": "Employer-paid holiday travel is tax-free for up to three trips within Malaysia a year, plus one overseas trip capped at RM3,000, for you and your immediate family.",
+  "topic": "employee",
+  "kind": "exemption",
+  "audience": [
+    "employee"
+  ],
+  "cap_rm": 3000,
+  "cap_basis": "per individual",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "other",
+  "deadline_note": "No action by 31 December. The employer applies the exemption in payroll.",
+  "who": "Employees and their immediate family. Does not apply to an employee who has control over the employer (controlling shareholder, partner or sole proprietor).",
+  "law": {
+    "ref": "ITA 1967 s.13(1)(b)(ii)",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967 (online version as at 1 January 2026), s.13(1)(b)(ii)",
+      "quote": "a benefit or amenity consisting of— (A) leave passages including meals and accommodation for travel within Malaysia not exceeding three times in any calendar year; or (B) one leave passage for travel between Malaysia and any place outside Malaysia in any calendar year, limited to a maximum of three thousand ringgit: Provided that the benefit or amenity enjoyed under this subparagraph is confined only to the employee and members of his immediate family;",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/PR_11_2019.pdf",
+      "title": "LHDN Public Ruling 11/2019 Benefits in Kind, para 8.2.7",
+      "quote": "Overseas leave passage of not more than once in any calendar year limited to a maximum amount of RM3,000.",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Count the employer-paid holiday trips taken in 2026.",
+    "Declare a fourth or later local trip, a second overseas trip, and any overseas trip cost above RM3,000 as a benefit in kind."
+  ],
+  "need": [
+    "Form EA",
+    "Travel invoices paid by employer"
+  ],
+  "watch_out": [
+    "The RM3,000 cap applies only to the overseas trip; the local trips have no ringgit cap but are limited to three.",
+    "A cash holiday allowance is not a leave passage and is taxable."
+  ],
+  "efiling_field": "Not declared on Form BE: an exempt benefit in kind is left out of the benefits-in-kind figure (Working Sheet HK-2.4). Form item numbers for YA 2026 are based on the YA 2025 Form BE and may change.",
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": []
+}

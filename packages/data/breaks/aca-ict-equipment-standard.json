@@ -5,6 +5,9 @@
   "summary": "A resident buying ICT equipment or software for business can claim 40% initial plus 20% annual allowance, writing it off over three years.",
   "topic": "self-employed",
   "kind": "incentive",
+  "audience": [
+    "self-employed"
+  ],
   "cap_rm": null,
   "cap_basis": "none",
   "rebate_rm": null,

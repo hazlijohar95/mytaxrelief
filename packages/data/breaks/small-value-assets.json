@@ -5,6 +5,9 @@
   "summary": "Assets costing RM2,000 or less each can be written off 100% in the year bought; for individuals (sole proprietors and partners) the total claimed is capped at RM20,000 a year.",
   "topic": "self-employed",
   "kind": "deduction",
+  "audience": [
+    "self-employed"
+  ],
   "cap_rm": 20000,
   "cap_basis": "per individual",
   "rebate_rm": null,
@@ -52,9 +55,7 @@
     "If you sell the asset later, a balancing charge can arise."
   ],
   "efiling_field": "Working Sheet HK-1.2",
-  "ya2027": "Budget 2027 proposes raising the per-asset limit from RM2,000 to RM3,000 and the annual cap for 'companies other than MSMEs' from RM20,000 to RM30,000, from YA 2027 (Budget 2027 tax measures, Appendix 12). Not yet law.",
+  "ya2027": "Budget 2027 proposes raising the per-asset limit from RM2,000 to RM3,000 and the annual cap for 'companies other than MSMEs' from RM20,000 to RM30,000, from YA 2027 (Budget 2027 tax measures, Appendix 12). The appendix speaks only of companies, so whether the RM30,000 cap will also apply to sole proprietors and partners depends on the final law. Status at 7 Dec 2026: the Finance Bill 2026 (D.R.28/2026) was passed by the Dewan Rakyat on 30 Nov 2026 but has not yet been passed by the Dewan Negara or gazetted (parlimen.gov.my); the bill text was not available, so whether it carries this change is not confirmed.",
   "confidence": "high",
-  "open_questions": [
-    "Budget 2027 Appendix 12 words the RM30,000 cap for 'companies other than MSMEs'; whether the higher cap will also apply to individuals depends on the Finance Bill wording."
-  ]
+  "open_questions": []
 }

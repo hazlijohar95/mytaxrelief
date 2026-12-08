@@ -1,0 +1,63 @@
+{
+  "slug": "travel-petrol-toll-allowance-exempt",
+  "name_en": "Travel, petrol and toll allowance for official duties",
+  "name_ms": "Elaun perjalanan, elaun petrol atau kadar tol (pengecualian)",
+  "summary": "Travel allowance, petrol allowance, petrol card or toll paid by your employer for official duties is tax-free up to RM6,000 a year.",
+  "topic": "employee",
+  "kind": "exemption",
+  "audience": [
+    "employee"
+  ],
+  "cap_rm": 6000,
+  "cap_basis": "per individual",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "other",
+  "deadline_note": "No action by 31 December. The employer applies the exemption in payroll and reports it on Form EA.",
+  "who": "Employees who receive travelling allowance, petrol allowance, petrol card or toll payments for travel in exercising their employment. Not available to an employee who has control over the employer (e.g. a controlling shareholder-director or sole proprietor).",
+  "law": {
+    "ref": "Income Tax (Exemption) Order 2009 [P.U.(A) 152/2009]; Public Ruling 5/2019 para 7.2.1; Public Ruling 11/2019 para 8.2.12",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/PR_05_2019_2.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/spesifikasi-kaedah-pengiraan-berkomputer-pcb-2026.pdf",
+      "title": "LHDN Specification for MTD Calculations Using Computerized Calculation for 2026, list of tax exempt allowances",
+      "quote": "Petrol card, petrol allowance, travelling allowance or toll payment or any of its combination for official duties. If the amount received exceeds RM6,000 a year, the employee can make a further deduction in respect of the amount spent for official duties. Records pertaining to the claim for official duties and the exempted amount must be kept for a period of 7 years for audit purpose.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/PR_05_2019_2.pdf",
+      "title": "LHDN Public Ruling 5/2019 Perquisites from Employment, para 7.2.1",
+      "quote": "Travelling allowance, petrol allowance or toll rate received by an employee for travelling in exercising an employment is exempted up to an amount of RM6,000 per year.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/PR_11_2019.pdf",
+      "title": "LHDN Public Ruling 11/2019 Benefits in Kind, para 8.2.12(c)",
+      "quote": "Enjoy the exemption on free petrol benefit but limited to RM6,000 per year for travelling in exercising an employment and the excess exceeding RM6,000 to be chargeable to tax.",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Check your EA form Part F to see how much travel, petrol and toll allowance your employer treated as exempt.",
+    "If you received more than RM6,000 and spent more than that on official travel, keep a mileage log and receipts.",
+    "Claim the official-duty spending above RM6,000 as a deduction against your employment income when filing."
+  ],
+  "need": [
+    "Form EA",
+    "Mileage or travel log for official trips",
+    "Petrol, toll and travel receipts (keep 7 years)"
+  ],
+  "watch_out": [
+    "Travel between home and office is not official duty.",
+    "The RM6,000 is one combined limit for travel, petrol and toll, not RM6,000 each.",
+    "If you have a company car with free petrol, you choose between the prescribed petrol value with no exemption, or actual petrol cost with this RM6,000 exemption.",
+    "A fixed car allowance that is not for official travel is fully taxable."
+  ],
+  "efiling_field": "Not declared on Form BE: exempt amounts are left out of employment income (Form EA Part F). Any official-duty deduction above RM6,000 reduces the employment income figure in Working Sheet HK-2. Form item numbers for YA 2026 are based on the YA 2025 Form BE and may change.",
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": []
+}

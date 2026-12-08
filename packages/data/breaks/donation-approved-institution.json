@@ -1,0 +1,54 @@
+{
+  "slug": "donation-approved-institution",
+  "name_en": "Gift of money to an approved institution, organisation or fund",
+  "name_ms": "Hadiah wang kepada institusi / organisasi / tabung yang diluluskan",
+  "summary": "Cash gifts to charities, organisations or funds approved by the Director General of Inland Revenue are deductible up to 10% of your aggregate income.",
+  "topic": "giving-religion",
+  "kind": "deduction",
+  "audience": [
+    "donor"
+  ],
+  "cap_rm": null,
+  "cap_basis": "percent-of-aggregate-income",
+  "rebate_rm": null,
+  "shares_limit_with": "gifts-10pct-aggregate",
+  "sub_limit_of": null,
+  "deadline": "dec-31",
+  "deadline_note": "Gifts made between 1 Jan and 31 Dec 2026 count for YA 2026.",
+  "who": "Any individual giving money (not goods) to an institution, organisation or fund approved under s.44(6). Check the approved list on hasil.gov.my.",
+  "law": {
+    "ref": "ITA 1967 s.44(6) and proviso",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967 (Act 53), s.44(6) proviso",
+      "quote": "Provided that the amount to be deducted from the aggregate income for the relevant year in respect of any gift of money made to any institution, organization or fund approved for the purposes of this section by the Director General shall not exceed ten per cent of the aggregate income of that person in the relevant year.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+      "title": "LHDN Public Ruling No. 5/2026, para 5.2.1",
+      "quote": "Gift of money made to any approved institution, organization, or fund approved by the DGIR is also allowed as a deduction but restricted to 10% of the aggregate income of an individual.",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Check the recipient is on LHDN's approved list.",
+    "Get an official receipt carrying the approval reference number.",
+    "Enter the amount in Part F; the 10% limit is applied to the total."
+  ],
+  "need": [
+    "Official receipt showing the LHDN approval reference"
+  ],
+  "watch_out": [
+    "Gifts to approved institutions (s.44(6)), approved sports activities (s.44(11B)), national interest projects (s.44(11C)) and wakaf/endowment (s.44(11D)) share a single 10%-of-aggregate-income ceiling.",
+    "Gifts in kind do not qualify under s.44(6).",
+    "A receipt without an approval reference may be rejected."
+  ],
+  "efiling_field": "Form BE 2025 Part F (Donations / gifts / contributions), total carried to item B9 (YA 2026 form not yet released)",
+  "ya2027": "Budget 2027 proposes widening what school TSUWAS funds (approved under s.44(6)) can spend on from YA 2027; donor treatment stays at up to 10% of aggregate income (Budget 2027 tax measures, Appendix 10: 'Individual donors or companies making contributions in cash to TSUWAS are eligible for a tax deduction limited to 10% of aggregate income.' https://belanjawan.mof.gov.my/pdf/belanjawan2027/ucapan/tax-measures.pdf). This is a proposal until the Finance Bill is passed and gazetted.",
+  "confidence": "high",
+  "open_questions": []
+}

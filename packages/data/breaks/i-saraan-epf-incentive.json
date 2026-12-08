@@ -5,13 +5,16 @@
   "summary": "Self-employed EPF members under 60 who contribute voluntarily get a government incentive of 20% of contributions, up to RM500 a year (RM5,000 lifetime); this is a cash top-up, not a tax relief.",
   "topic": "self-employed",
   "kind": "incentive",
+  "audience": [
+    "self-employed"
+  ],
   "cap_rm": 500,
   "cap_basis": "per individual",
   "rebate_rm": null,
   "shares_limit_with": null,
   "sub_limit_of": null,
   "deadline": "dec-31",
-  "deadline_note": "The incentive is based on contributions made in the current year.",
+  "deadline_note": "Only voluntary contributions made during 2026 (by 31 December 2026) count toward the 2026 incentive.",
   "who": "Malaysian citizens, registered EPF members, below 60, self-employed or without fixed income.",
   "law": {
     "ref": "EPF i-Saraan programme (not a tax provision)",

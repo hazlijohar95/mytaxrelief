@@ -1,0 +1,54 @@
+{
+  "slug": "education-fees-upskilling-dsd",
+  "name_en": "Education fees: DSD-recognised upskilling course",
+  "name_ms": "Yuran pengajian: kursus peningkatan kemahiran atau kemajuan diri (Terhad RM2,000)",
+  "summary": "Up to RM2,000 of the RM7,000 education fees relief can be fees for an upskilling or self-enhancement course run by a body recognised by the Director General of Skills Development; YA 2026 is the last year.",
+  "topic": "education",
+  "kind": "relief",
+  "audience": [
+    "student"
+  ],
+  "cap_rm": 2000,
+  "cap_basis": "per individual",
+  "rebate_rm": null,
+  "shares_limit_with": "education-fees-7000",
+  "sub_limit_of": "education-fees-self",
+  "deadline": "dec-31",
+  "deadline_note": "Fees paid in 2026. This sub-limit ends after YA 2026.",
+  "who": "Resident individual paying for their own course conducted by a body recognised by the Director General of Skills Development under the National Skills Development Act 2006.",
+  "law": {
+    "ref": "ITA 1967 s.46(1)(f)(iii)",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967 (Act 53), s.46(1)(f)(iii)",
+      "quote": "(iii) any course of study undertaken for the purpose of upskilling or self-enhancement and that course is conducted by a body recognized by the Director General of Skills Development under the National Skills Development Act 2006 [Act 652], for years of assessment 2023, 2024, 2025 and 2026, limited to a maximum amount of two thousand ringgit for each year of assessment,",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+      "title": "LHDN Public Ruling No. 5/2026, para 6.5.1(c)",
+      "quote": "The amount allowed as a deduction is limited to a maximum amount of RM2,000 for YA 2023 up to YA 2026 respectively.",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Check the course provider is recognised by the Department of Skills Development (www.dsd.gov.my).",
+    "Keep the 2026 receipt.",
+    "Claim up to RM2,000 within the education fees field."
+  ],
+  "need": [
+    "Receipt",
+    "Evidence the provider is DSD-recognised"
+  ],
+  "watch_out": [
+    "Counts inside the RM7,000 education cap, not on top of it.",
+    "A course not recognised by DSD goes under lifestyle relief instead, if it is unrelated to your job."
+  ],
+  "efiling_field": "Form BE 2025 Part G item G5(iii) (YA 2026 form not yet released)",
+  "ya2027": "Budget 2027 states this sub-limit is effective until YA 2026 and proposes replacing it from YA 2027 with a RM3,000 limit for TVET upskilling courses for self or spouse recognised by the Director General of Skills Development (Budget 2027 tax measures, Appendix 5: 'Fees incurred for self or spouse limited to RM3,000 to undertake upskilling or self-enhancement courses or studies in the field of Technical and Vocational Education and Training (TVET)' https://belanjawan.mof.gov.my/pdf/belanjawan2027/ucapan/tax-measures.pdf). This is a proposal until the Finance Bill is passed and gazetted.",
+  "confidence": "high",
+  "open_questions": []
+}

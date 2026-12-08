@@ -5,6 +5,9 @@
   "summary": "Employers get a further deduction for hiring senior citizens aged 60+ earning up to RM4,000 a month, and ex-convicts, parolees, former drug dependants and similar groups; Budget 2026 extended both to YA 2026 to 2030.",
   "topic": "self-employed",
   "kind": "deduction",
+  "audience": [
+    "self-employed"
+  ],
   "cap_rm": null,
   "cap_basis": "none",
   "rebate_rm": null,

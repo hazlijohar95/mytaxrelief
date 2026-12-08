@@ -5,6 +5,9 @@
   "summary": "Malaysia's capital gains tax on unlisted shares and foreign capital assets is charged only on companies, LLPs, trust bodies and co-operatives, so an individual selling shares directly is not charged CGT.",
   "topic": "investing",
   "kind": "rule",
+  "audience": [
+    "investor"
+  ],
   "cap_rm": null,
   "cap_basis": "none",
   "rebate_rm": null,

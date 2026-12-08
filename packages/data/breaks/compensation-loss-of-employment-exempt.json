@@ -1,0 +1,56 @@
+{
+  "slug": "compensation-loss-of-employment-exempt",
+  "name_en": "Compensation for loss of employment",
+  "name_ms": "Pampasan kerana kehilangan pekerjaan",
+  "summary": "Retrenchment or termination compensation is tax-free up to RM10,000 for each completed year of service with the same employer or group, and fully tax-free if the job loss was due to ill-health.",
+  "topic": "exemption",
+  "kind": "exemption",
+  "audience": [
+    "employee"
+  ],
+  "cap_rm": 10000,
+  "cap_basis": "none",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "other",
+  "deadline_note": "No action by 31 December.",
+  "who": "Employees paid compensation by their employer for loss of employment, including under a voluntary separation scheme that does not re-employ them, who ceased employment on or after 1 July 2008. Not available for a payment by a controlled company to a director who is not a whole-time service director.",
+  "law": {
+    "ref": "ITA 1967 Schedule 6 para 15",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967 (online version as at 1 January 2026), Schedule 6 para 15(1)",
+      "quote": "(a) if the Director General is satisfied that the payment is made on account of loss of employment due to ill-health; or (b) in the case of a payment made in connection with a period of employment with the same employer or with companies in the same group, in respect of so much of the payments as does not exceed an amount ascertained by multiplying the sum of ten thousand ringgit by the number of completed years of service with that employer or those companies",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://ef.hasil.gov.my/eBE2026/Pdf/Nota_BE_e.pdf",
+      "title": "LHDN Explanatory Notes Form BE YA 2025, item B1, Compensation for Loss of Employment",
+      "quote": "Partial exemption – For termination of employment on or after 1 July 2008, compensation other than paragraph (i) above is eligible for exemption of RM10,000 for each completed year of service with the same employer or companies within the same group.",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Get the compensation letter showing the amount and your service dates.",
+    "Count completed years of service only (a part year does not count).",
+    "Exempt amount = RM10,000 x completed years; declare the excess using Working Sheet HK-2.7."
+  ],
+  "need": [
+    "Termination or VSS letter",
+    "Form EA or Form CP22A/clearance documents from employer",
+    "Service record showing start and end dates"
+  ],
+  "watch_out": [
+    "Only the compensation itself is exempt. Salary, leave pay and bonus paid when you leave are taxed as normal employment income.",
+    "The extra RM10,000 per year applied only to people who left employment from 1 Jan 2020 to 31 Dec 2021.",
+    "The RM10,000 is per completed year, so the total exempt amount depends on your service."
+  ],
+  "efiling_field": "Taxable excess goes into employment income via Working Sheet HK-2.7 (Form BE item B1). Form item numbers for YA 2026 are based on the YA 2025 Form BE and may change.",
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": []
+}

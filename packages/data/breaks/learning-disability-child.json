@@ -1,0 +1,64 @@
+{
+  "slug": "learning-disability-child",
+  "name_en": "Learning disability assessment, early intervention and rehabilitation for a child",
+  "name_ms": "Penilaian diagnosis, program intervensi awal atau rawatan pemulihan kurang upaya pembelajaran anak",
+  "summary": "Up to RM10,000 a year (raised from RM6,000) for diagnosis, early intervention and rehabilitation for a child aged 18 or below with autism, ADHD, GDD, intellectual disability, Down syndrome or a specific learning disability, inside the RM10,000 medical expenses limit.",
+  "topic": "health",
+  "kind": "relief",
+  "audience": [
+    "parent"
+  ],
+  "cap_rm": 10000,
+  "cap_basis": "per individual",
+  "rebate_rm": null,
+  "shares_limit_with": "medical-10000",
+  "sub_limit_of": "medical-expenses-serious-disease",
+  "deadline": "dec-31",
+  "deadline_note": "Only sessions and assessments paid for in 2026 count for YA 2026.",
+  "who": "A parent of a child aged 18 or below at any time in 2026 who pays for: assessment to diagnose a learning disability, certified by an MMC-registered doctor; or an early intervention programme or rehabilitation treatment by an allied health practitioner registered under the Allied Health Professions Act 2016. Qualifying conditions are autism spectrum disorder, ADHD, global developmental delay, intellectual disability, Down syndrome and specific learning disability. Services must be provided in Malaysia. RM10,000 is the cap however many children you have.",
+  "law": {
+    "ref": "ITA 1967 s.46(1)(ha)",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+      "title": "LHDN Public Ruling No. 5/2026, para 6.8.4",
+      "quote": "The amount eligible to be claimed which forms part of the total deduction of RM10,000 under paragraph 46(1)(g) of the ITA, is as follows: YA Deduction Amount (RM) Starting 2025 6,000 2026 10,000",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967, updated text as at 1 January 2026, s.46(1)(ha)",
+      "quote": "an amount limited to a maximum of ten thousand ringgit expended or deemed expended under subsection (3) in that basis year by that individual on his child who at any time in that basis year is of the age of eighteen years and below ... (d) the assessment for the purpose of diagnosis, early intervention programme and rehabilitation treatment are provided in Malaysia; (e) the maximum amount of deduction under this paragraph shall apply notwithstanding that that individual may have more than one child; and (f) the deduction under this paragraph shall be part of the amount limited to a maximum of ten thousand ringgit in paragraph (g);",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://belanjawan.mof.gov.my/pdf/belanjawan2026/ucapan/tax-measures.pdf",
+      "title": "Budget 2026 tax measures, Appendix 3",
+      "quote": "it is proposed individual income tax relief for expenses related to assessment and diagnosis, early intervention programmes and rehabilitation treatment for children aged 18 years and below with learning disabilities such as autism, attention deficit hyperactivity disorder (ADHD), global developmental delay (GDD), intellectual disability, down syndrome and specific learning disabilities be increased from RM6,000 to RM10,000.",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Get the diagnosis from an MMC-registered doctor, with a receipt and certification that the child has a learning disability.",
+    "Use therapists (speech, occupational, etc.) registered with the Malaysian Allied Health Professions Council and ask for receipts and certification of the sessions.",
+    "If both parents pay, ask for separate receipts so each can claim when assessed separately.",
+    "Claim up to RM10,000; remember it shares the RM10,000 medical expenses limit."
+  ],
+  "need": [
+    "Doctor's receipt and certification of diagnosis",
+    "Therapist's receipts and certification, with MAHPC registration",
+    "Child's birth certificate"
+  ],
+  "watch_out": [
+    "This uses the same RM10,000 as your own serious disease, fertility, vaccination, dental and screening claims (PR 5/2026 Example 19).",
+    "Form BE 2025 notes show RM6,000; that was YA 2025. YA 2026 is RM10,000.",
+    "Therapy outside Malaysia does not count.",
+    "Separately assessed or divorced parents can each claim their own receipted amounts (PR 5/2026 paras 6.8.5-6.8.6)."
+  ],
+  "efiling_field": "Form BE 2025 Part G item G8(i)-(ii) (YA 2026 form not yet released)",
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": []
+}

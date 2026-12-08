@@ -1,0 +1,62 @@
+{
+  "slug": "epf-contributions",
+  "name_en": "EPF and approved scheme contributions",
+  "name_ms": "Caruman kepada KWSP atau skim yang diluluskan",
+  "summary": "Up to RM4,000 of your own mandatory or voluntary EPF (or other approved scheme) contributions, inside the RM7,000 life insurance and EPF limit.",
+  "topic": "savings-retirement",
+  "kind": "relief",
+  "audience": [
+    "employee",
+    "self-employed"
+  ],
+  "cap_rm": 4000,
+  "cap_basis": "per individual",
+  "rebate_rm": null,
+  "shares_limit_with": "life-epf-7000",
+  "sub_limit_of": "life-insurance-epf",
+  "deadline": "dec-31",
+  "deadline_note": "Only contributions made in 2026 count for YA 2026.",
+  "who": "A resident individual who is an employee, a self-employed person within the EPF Act 1991, or a pensionable officer under the Pensions Act 1980, and who makes mandatory or voluntary contributions to EPF or another approved scheme (other than PRS). Contributions to a widow, widower and orphan's pension scheme under written law (s.49(1)(c)) fall under the same RM4,000.",
+  "law": {
+    "ref": "ITA 1967 s.49(1)(b), (1)(c), (1A)(aa), (2)",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967, updated text as at 1 January 2026, s.49(1)(b)",
+      "quote": "not exceeding four thousand ringgit, in respect of any voluntary or obligatory contribution to approved scheme (other than a private retirement scheme) made or suffered by that individual who is an employee or a self-employed person within the meaning of the Employees Provident Fund Act 1991 [Act 452], or a pensionable officer within the meaning of section 2 of the Pensions Act 1980;",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+      "title": "LHDN Public Ruling No. 5/2026, para 6.21.3, Example 54",
+      "quote": "In 2026, Ateya paid RM3,000 in respect of premium for life insurance and contributed RM7,000 to EPF. The amount allowed as a deduction for Ateya for the payment of premium for life insurance is RM3,000 and is limited to RM4,000 for the contribution made to the EPF.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://ef.hasil.gov.my/eBE2026/Pdf/Nota_BE_e.pdf",
+      "title": "LHDN Explanatory Notes, Form BE Year of Assessment 2025, item G17, Example 3",
+      "quote": "Madam Charlene is an independent consultant who makes voluntary EPF contributions. For 2025, her total contribution is RM12,000. She did not make any life insurance premium payments. For year of assessment 2025, Madam Charlene is eligible to claim RM7,000 for voluntary contributions to the EPF",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Find your 2026 employee EPF contributions on your EA form or EPF statement.",
+    "Add any voluntary contributions (self-contribution, i-Saraan, higher contribution rate).",
+    "Claim up to RM4,000; if you have voluntary EPF above that, claim the excess under the RM3,000 life insurance part."
+  ],
+  "need": [
+    "EA form or EPF annual statement",
+    "Receipts for voluntary contributions"
+  ],
+  "watch_out": [
+    "At the mandatory 11% employee rate (PR 5/2026 Example 57), mandatory EPF alone reaches RM4,000 at roughly RM3,030 monthly pay; above that, a voluntary top-up only helps through the RM3,000 part, and only if insurance premiums have not filled it.",
+    "Only voluntary EPF can use the spare RM3,000 life insurance room; mandatory EPF above RM4,000 cannot.",
+    "Under joint assessment, the spouse's EPF is deemed made by the spouse assessed, still within one RM4,000."
+  ],
+  "efiling_field": "Form BE 2025 Part G item G17 (YA 2026 form not yet released)",
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": []
+}

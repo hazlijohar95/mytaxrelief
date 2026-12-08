@@ -1,0 +1,51 @@
+{
+  "slug": "lifestyle-internet-subscription",
+  "name_en": "Lifestyle relief: monthly internet bills",
+  "name_ms": "Gaya hidup: bayaran bil bulanan untuk langganan internet",
+  "summary": "Monthly internet subscription bills registered in your own name count toward the RM2,500 lifestyle cap.",
+  "topic": "lifestyle",
+  "kind": "relief",
+  "audience": [
+    "everyone"
+  ],
+  "cap_rm": 2500,
+  "cap_basis": "per individual",
+  "rebate_rm": null,
+  "shares_limit_with": "lifestyle-2500",
+  "sub_limit_of": "lifestyle-relief",
+  "deadline": "dec-31",
+  "deadline_note": "Bills paid in 2026.",
+  "who": "Resident individual, for items used by self, spouse or child. The deduction is claimed by whoever paid, with receipts. If you elect joint assessment, your spouse's spending is deemed spent by the assessed spouse (s.46(3)). The subscription must be registered in the claimant's own name.",
+  "law": {
+    "ref": "ITA 1967 s.46(1)(p)(iv)",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+      "title": "LHDN Public Ruling No. 5/2026, para 6.11.1(c)",
+      "quote": "the payment of monthly bills for internet subscription registered under the individual’s name or the use of his or her spouse or his or her child.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967 (Act 53), s.46(1)(p), closing words",
+      "quote": "as evidenced by receipts issued in respect of the purchase or payment, as the case may be, and the total deduction under this paragraph is subject to a maximum amount of two thousand five hundred ringgit;",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Download your 2026 internet bills (home fibre or mobile data) in your name.",
+    "Add the amounts to the lifestyle total."
+  ],
+  "need": [
+    "Monthly bills in your own name"
+  ],
+  "watch_out": [
+    "Bills in someone else's name (a parent or landlord) cannot be claimed by you."
+  ],
+  "efiling_field": "Form BE 2025 Part G item G9(iii) (YA 2026 form not yet released)",
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": []
+}

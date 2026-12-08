@@ -5,6 +5,9 @@
   "summary": "Up to RM3,000 a year for fees paid to a registered childcare centre or kindergarten (child aged 6 and below) or, from YA 2026, a registered day care or after-school transit centre (child aged 12 and below).",
   "topic": "family",
   "kind": "relief",
+  "audience": [
+    "parent"
+  ],
   "cap_rm": 3000,
   "cap_basis": "per individual",
   "rebate_rm": null,
@@ -58,13 +61,12 @@
     "Kindergarten and TASKA fees still have the age-6 limit; only care centres registered under the Care Centres Act 1993 take children up to 12.",
     "Unregistered babysitters, tuition centres and private nannies do not qualify.",
     "RM3,000 is the cap for all your children together, not per child.",
-    "Spouses filing separately cannot both claim, even for different children."
+    "Spouses filing separately cannot both claim, even for different children.",
+    "PR 5/2026 para 6.13.8 says the age limit rose to 12 without limiting it to care centres; ITA s.46(1)(r) as amended keeps age 6 for TASKA and kindergarten, and the statute governs.",
+    "The Form BE 2025 notes bar divorced parents from both claiming for the same child; PR 5/2026 Example 31 (Nov 2026) allows each to claim what they paid for one child, and the ITA proviso only restricts spouses living together."
   ],
   "efiling_field": "Form BE 2025 Part G item G12 (YA 2026 form not yet released; the item label will likely change to cover care centres)",
-  "ya2027": "Budget 2027 tax measures (Appendices 1-9) propose no change to this relief for YA 2027.",
+  "ya2027": "Budget 2027 proposes no change to this relief; its individual relief measures (Appendices 2-9) do not cover it (https://belanjawan.mof.gov.my/pdf/belanjawan2027/ucapan/tax-measures.pdf).",
   "confidence": "high",
-  "open_questions": [
-    "PR 5/2026 para 6.13.8 says the age limit rose from 6 to 12 without limiting it to care centres; the ITA text keeps age 6 for TASKA/TADIKA and applies 12 only to Care Centres Act 1993 centres. This entry follows the ITA.",
-    "Form BE 2025 notes say divorced parents can each claim only if 'that child is not the same child', but PR 5/2026 Example 31 note says divorced parents sharing fees for one child can each claim. The PR is newer and is followed here."
-  ]
+  "open_questions": []
 }

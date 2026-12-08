@@ -1,0 +1,68 @@
+{
+  "slug": "first-home-stamp-duty-exemption",
+  "name_en": "Stamp duty exemption for your first home (up to RM500,000)",
+  "name_ms": "Pengecualian duti setem pembelian rumah kediaman pertama",
+  "summary": "Malaysian citizens buying their first home with a market value up to RM500,000 pay no stamp duty on the transfer (MOT) or the loan agreement, for SPAs signed from 1 Jan 2021 to 31 Dec 2027.",
+  "topic": "home",
+  "kind": "exemption",
+  "audience": [
+    "homeowner"
+  ],
+  "cap_rm": null,
+  "cap_basis": "none",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "other",
+  "deadline_note": "The sale and purchase agreement must be executed by 31 December 2027. Apply when the instruments are stamped.",
+  "who": "Malaysian citizen (or citizen co-purchaser) who has never owned any residential property, including one inherited or received as a gift, alone or jointly. One unit only, market value not more than RM500,000.",
+  "law": {
+    "ref": "Stamp Duty (Exemption) Order 2021 [P.U.(A) 53/2021] and (No. 2) Order 2021 [P.U.(A) 54/2021], as amended by P.U.(A) 448/2025 and P.U.(A) 449/2025",
+    "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputp/pua_20210210_PUA53.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputp/pua_20210210_PUA53.pdf",
+      "title": "Stamp Duty (Exemption) Order 2021 [P.U.(A) 53/2021], para 2(1)",
+      "quote": "The Minister exempts all instrument of transfer for the purchase of only one unit of residential property the value of which is not more than five hundred thousand ringgit (RM500,000.00) executed by an individual from stamp duty if— (a) the sale and purchase agreement for the purchase of the residential property is executed on or after 1 January 2021 but not later than 31 December 2025; and (b) the individual has never owned any residential property including a residential property which is obtained by way of inheritance or gift, which is held either individually or jointly.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputp/3267964/PUA448_2025.pdf",
+      "title": "Stamp Duty (Exemption) 2021 (Amendment) Order 2025 [P.U.(A) 448/2025], para 2",
+      "quote": "The Stamp Duty (Exemption) Order 2021 [P.U. (A) 53/2021] is amended in subsubparagraph 2(1)(a) by substituting for the words “31 December 2025” the words “31 December 2027”.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputp/3268816/P.U.%20%28A%29%20449_2025.pdf",
+      "title": "Stamp Duty (Exemption) (No. 2) 2021 (Amendment) Order 2025 [P.U.(A) 449/2025], para 2",
+      "quote": "The Stamp Duty (Exemption) (No. 2) Order 2021 [P.U. (A) 54/2021] is amended in subsubparagraph 2(2)(a) by substituting for the words “31 December 2025” the words “31 December 2027”.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://belanjawan.mof.gov.my/pdf/belanjawan2026/ucapan/tax-measures.pdf",
+      "title": "Budget 2026 tax measures, Appendix 15",
+      "quote": "it is proposed 100% stamp duty exemption on instruments of transfer and loan agreements for the purchase of first residential home priced up to RM500,000 be extended for 2 years. Effective Date For sale and purchase agreements executed from 1 January 2026 to 31 December 2027.",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Confirm you have never owned a residential property, alone or jointly, including by inheritance or gift.",
+    "Sign a statutory declaration confirming this.",
+    "Ask your lawyer to apply for the exemption on both the transfer and the loan agreement when stamping through LHDN's STAMPS system."
+  ],
+  "need": [
+    "Statutory declaration of first-home status",
+    "Sale and purchase agreement",
+    "Valuation showing market value up to RM500,000"
+  ],
+  "watch_out": [
+    "The RM500,000 test uses market value, not just the SPA price.",
+    "Any earlier residential ownership, even an inherited share, disqualifies you.",
+    "This is a stamp duty exemption, not an income tax relief; it is separate from the first-home loan interest relief."
+  ],
+  "efiling_field": null,
+  "ya2027": "Budget 2027 proposes, for SPAs executed from 1 January 2027 to 31 December 2030, keeping 100% exemption up to RM500,000 and adding homes up to RM750,000 with 100% exemption on the first RM500,000 and 50% on the balance (Budget 2027 tax measures, Appendix 16, https://belanjawan.mof.gov.my/pdf/belanjawan2027/ucapan/tax-measures.pdf). This is a proposal until the Finance Bill is passed and gazetted.",
+  "confidence": "high",
+  "open_questions": []
+}

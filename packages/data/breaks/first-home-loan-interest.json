@@ -1,0 +1,64 @@
+{
+  "slug": "first-home-loan-interest",
+  "name_en": "Housing loan interest relief for your first home",
+  "name_ms": "Pembayaran faedah pinjaman perumahan bagi pemilikan rumah pertama",
+  "summary": "Citizens buying their first home under an SPA signed from 1 Jan 2025 to 31 Dec 2027 can deduct housing loan interest for 3 consecutive years: up to RM7,000 a year for a home up to RM500,000, or RM5,000 a year for RM500,001 to RM750,000.",
+  "topic": "home",
+  "kind": "relief",
+  "audience": [
+    "homeowner"
+  ],
+  "cap_rm": 7000,
+  "cap_basis": "per individual",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "dec-31",
+  "deadline_note": "Only interest actually paid in 2026 counts for YA 2026. The 3-year window starts in the year interest is first paid and cannot be deferred.",
+  "who": "Malaysian citizen resident in 2026. The home is the first residential property bought, occupied as the buyer's residence, one unit only, earns no income, and the sale and purchase agreement was executed from 1 January 2025 to 31 December 2027. Purchase price up to RM750,000.",
+  "law": {
+    "ref": "ITA 1967 s.46B",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967 (Act 53), s.46B(1)-(2)",
+      "quote": "in the case of an individual who is a citizen and resident for the basis year for the relevant year, there shall be allowed for that relevant year personal deduction in respect of interest expended in that basis year by the individual to finance the purchase of a residential property: Provided that— (a) the residential property is the first residential property purchased by the individual to be occupied as his place of residence and limited to only one unit; (b) the Sale and Purchase Agreement for the purchase is executed on or after 1 January 2025 but not later than 31 December 2027; and (c) the individual shall not derive any income in respect of that residential property. (2) Subject to subsection (3)— (a) there shall be allowed to that individual a deduction of a maximum amount of— (i) seven thousand ringgit, in relation to a residential property where the purchase price is not more than five hundred thousand ringgit; or (ii) five thousand ringgit, in relation to a residential property where the purchase price is more than ... five hundred thousand ringgit but not more than seven hundred and fifty thousand ringgit; and (b) the deduction under paragraph (a) shall be for each basis year for a year of assessment for a period of three consecutive basis years beginning from the basis year in which the interest referred to in subsection (1) is first expended by that individual.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+      "title": "LHDN Public Ruling No. 5/2026, para 6.17.1",
+      "quote": "Up to RM500,000 7,000 Above RM500,000 and up to RM750,000 5,000",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/en/individu/pelepasan-cukai/",
+      "title": "LHDN Tax Relief page, Year of Assessment 2025 table, item 22",
+      "quote": "Payment of housing loan interest for first home ownership (Sale and purchase agreement from 1 January 2025 to 31 December 2027)",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Check the SPA date (1 Jan 2025 to 31 Dec 2027), price and that this is your first home and you live in it.",
+    "Get the bank's annual loan statement showing interest paid in 2026.",
+    "Claim the interest, capped at RM7,000 or RM5,000 by price band.",
+    "If co-borrowers both claim, split the cap in proportion to interest each paid."
+  ],
+  "need": [
+    "Sale and purchase agreement",
+    "Bank statement of interest paid in 2026",
+    "Proof the home is your residence and not rented out"
+  ],
+  "watch_out": [
+    "The 3 years run from the first year interest is paid; you cannot skip a year and claim later (PR 5/2026 Example 42).",
+    "Homes above RM750,000 get nothing.",
+    "Renting the home out, even partly, disqualifies it.",
+    "Co-owners share one cap for the property, apportioned by interest paid (s.46B(3))."
+  ],
+  "efiling_field": "Form BE 2025 Part G item G22 (YA 2026 form not yet released)",
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": []
+}

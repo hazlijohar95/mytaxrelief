@@ -5,6 +5,9 @@
   "summary": "An approved angel investor who buys ordinary shares in a pre-seed or seed tech start-up gets aggregate income exempted equal to the amount invested.",
   "topic": "investing",
   "kind": "exemption",
+  "audience": [
+    "investor"
+  ],
   "cap_rm": 500000,
   "cap_basis": "per individual",
   "rebate_rm": null,
@@ -46,7 +49,7 @@
     "Conditions are in the MOF approval letter."
   ],
   "efiling_field": "Form B/BE item B13",
-  "ya2027": "Budget 2027 Appendix 27 proposes extending to investments made 1 Jan 2027 to 31 Dec 2030.",
+  "ya2027": "Budget 2027 Appendix 27 proposes extending to investments made 1 Jan 2027 to 31 Dec 2030. Status at 7 Dec 2026: a Budget proposal only; no gazetted rules extending it were found.",
   "confidence": "medium",
   "open_questions": [
     "Conflict: Form B YA 2025 notes say investments 'not later than 31 December 2023'; Budget 2027 says the incentive covers investments to 31 Dec 2026. The extension order for 2024-2026 was not located."

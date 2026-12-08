@@ -5,6 +5,9 @@
   "summary": "ICT equipment bought to implement e-invoicing gets 20% initial plus 40% annual allowance for YA 2024 to YA 2027, if you meet the e-invoice timeline and run a registered business.",
   "topic": "self-employed",
   "kind": "incentive",
+  "audience": [
+    "self-employed"
+  ],
   "cap_rm": null,
   "cap_basis": "none",
   "rebate_rm": null,

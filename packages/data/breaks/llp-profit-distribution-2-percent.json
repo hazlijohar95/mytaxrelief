@@ -5,6 +5,9 @@
   "summary": "From YA 2026, profit an individual partner receives from a Malaysian LLP is exempt up to RM100,000; the excess is taxed at 2% on the related chargeable income.",
   "topic": "investing",
   "kind": "rule",
+  "audience": [
+    "investor"
+  ],
   "cap_rm": 100000,
   "cap_basis": "per individual",
   "rebate_rm": null,
@@ -19,14 +22,14 @@
   },
   "sources": [
     {
-      "url": "https://494075.fs1.hubspotusercontent-na1.net/hubfs/494075/compliance-portal/act-874-finance-act-2025.pdf",
-      "title": "Finance Act 2025 (Act 874), s.17 inserting Part XXIII Schedule 1 ITA",
+      "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/3276537_BI/Act%20874%20-%20FINANCE%20ACT%202025.pdf",
+      "title": "Finance Act 2025 (Act 874), AGC Laws of Malaysia copy, s.17 inserting Part XXIII Schedule 1 ITA",
       "quote": "income tax shall be charged upon the income of an individual, who is a partner of a limited liability partnership, which consists of profits derived from Malaysia paid, credited or distributed, whether in cash or in kind, to the individual by the limited liability partnership, in excess of one hundred thousand ringgit at the rate of two per cent on every ringgit of the chargeable income in respect of such profits.",
       "accessed": "2026-12-07"
     },
     {
-      "url": "https://494075.fs1.hubspotusercontent-na1.net/hubfs/494075/compliance-portal/act-874-finance-act-2025.pdf",
-      "title": "Finance Act 2025 (Act 874), s.18 inserting Schedule 6 para 12D",
+      "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/3276537_BI/Act%20874%20-%20FINANCE%20ACT%202025.pdf",
+      "title": "Finance Act 2025 (Act 874), AGC Laws of Malaysia copy, s.18 inserting Schedule 6 para 12D",
       "quote": "12d. Any profit paid, credited or distributed, whether in cash or in kind, to a partner who is an individual, by a limited liability partnership, amounting to one hundred thousand ringgit or less.",
       "accessed": "2026-12-07"
     },
@@ -49,11 +52,8 @@
   "watch_out": [
     "Remuneration from the LLP (e.g. salary) is taxed normally at progressive rates, separately from profit distributions."
   ],
-  "efiling_field": null,
+  "efiling_field": "Not yet known: LLP profit distributions are first taxed for YA 2026 and the YA 2026 Form B/BE has not been published",
   "ya2027": null,
   "confidence": "high",
-  "open_questions": [
-    "Finance Act text was read from a third-party hosted copy of the gazetted Act; lom.agc.gov.my copy not retrieved.",
-    "Form B field for LLP distributions for YA 2026 not yet published."
-  ]
+  "open_questions": []
 }

@@ -1,0 +1,54 @@
+{
+  "slug": "wakaf-endowment-gift",
+  "name_en": "Wakaf or endowment gift",
+  "name_ms": "Hadiah wang dalam bentuk wakaf atau endowmen",
+  "summary": "Cash wakaf to an approved religious authority, its body or a permitted public university, or an endowment to a public university, is deductible within the shared 10%-of-aggregate-income ceiling.",
+  "topic": "giving-religion",
+  "kind": "deduction",
+  "audience": [
+    "donor",
+    "muslim"
+  ],
+  "cap_rm": null,
+  "cap_basis": "percent-of-aggregate-income",
+  "rebate_rm": null,
+  "shares_limit_with": "gifts-10pct-aggregate",
+  "sub_limit_of": null,
+  "deadline": "dec-31",
+  "deadline_note": "Gifts made between 1 Jan and 31 Dec 2026 count for YA 2026.",
+  "who": "Any individual giving money as wakaf or endowment to a recipient approved by the Director General under s.44(11D), for the recipient's founding objectives. 'Public university' means a university under Act 30 or UiTM.",
+  "law": {
+    "ref": "ITA 1967 s.44(11D) and (11E)",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+      "title": "LHDN Public Ruling No. 5/2026, para 5.2.9",
+      "quote": "(iii) the amount to be deducted shall not exceed the difference between the amount of 10% of the aggregate income and the total amount that has been deducted pursuant to the proviso to subsections 44(6), 44(11B), and 44(11C) of the ITA.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967 (Act 53), s.44(11D)",
+      "quote": "an amount equal to any gift of money in the form of— (a) wakaf made by him in the basis period for that year to any appropriate religious authority established under any written law, body established by that appropriate religious authority or public university allowed by that appropriate religious authority to receive wakaf; or ... (b) endowment made by him in the basis period for that year to a public university",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Confirm the recipient holds s.44(11D) approval.",
+    "Get an official receipt carrying the approval reference number.",
+    "Enter it in Part F."
+  ],
+  "need": [
+    "Official wakaf or endowment receipt"
+  ],
+  "watch_out": [
+    "Gifts to approved institutions (s.44(6)), approved sports activities (s.44(11B)), national interest projects (s.44(11C)) and wakaf/endowment (s.44(11D)) share a single 10%-of-aggregate-income ceiling.",
+    "Wakaf is a deduction from income, unlike zakat, which is a rebate off tax."
+  ],
+  "efiling_field": "Form BE 2025 Part F (Donations / gifts / contributions), total carried to item B9 (YA 2026 form not yet released)",
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": []
+}

@@ -5,6 +5,9 @@
   "summary": "RM8,000 (instead of RM2,000) for each unmarried child over 18 studying full-time for a diploma or higher in Malaysia, a degree or higher overseas, or serving articles/indentures in Malaysia.",
   "topic": "family",
   "kind": "relief",
+  "audience": [
+    "parent"
+  ],
   "cap_rm": 8000,
   "cap_basis": "per child",
   "rebate_rm": null,

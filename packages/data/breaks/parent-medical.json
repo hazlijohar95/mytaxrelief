@@ -5,6 +5,9 @@
   "summary": "Up to RM8,000 a year for medical treatment, dental treatment, complete medical examination, special needs and carer costs you pay for your parents or grandparents.",
   "topic": "family",
   "kind": "relief",
+  "audience": [
+    "carer"
+  ],
   "cap_rm": 8000,
   "cap_basis": "per individual",
   "rebate_rm": null,
@@ -71,12 +74,11 @@
     "Treatment or care outside Malaysia does not count.",
     "Paying yourself, your spouse or your own child as carer does not qualify.",
     "Carer salaries for healthy parents do not qualify.",
-    "The RM8,000 cap is per taxpayer, not per parent."
+    "The RM8,000 cap is per taxpayer, not per parent.",
+    "Siblings sharing a parent's bills each claim only what they personally paid, up to their own RM8,000: s.46(1)(c) allows expenses 'expended ... by that individual', and unlike child relief (s.48(4)) there is no 50% sharing rule. Keep receipts in your own name."
   ],
   "efiling_field": "Form BE 2025 Part G item G2 (YA 2026 form not yet released)",
-  "ya2027": "Budget 2027 proposes that, from YA 2027, care expenses for parents and grandparents at home, day care centres and residential care centres cover all types of care, not only medical care, and that carer claims need only the carer's written declaration or work permit plus receipts, without certification from a registered medical practitioner (Budget 2027 tax measures, Appendix 3). No change to the RM8,000 cap was proposed. This is a proposal until the Finance Bill is passed.",
+  "ya2027": "Budget 2027 proposes that, from YA 2027, care expenses for parents and grandparents at home, day care centres and residential care centres cover all types of care, not only medical care, and that carer claims need only the carer's written declaration or work permit plus receipts, without certification from a registered medical practitioner (Budget 2027 tax measures, Appendix 3). No change to the RM8,000 cap was proposed. Status at 7 Dec 2026: the Finance Bill 2026 (D.R.28/2026) was passed by the Dewan Rakyat on 30 Nov 2026 but has not yet been passed by the Dewan Negara or gazetted (parlimen.gov.my); the bill text was not available, so whether it carries this change is not confirmed.",
   "confidence": "high",
-  "open_questions": [
-    "Neither the ITA nor PR 5/2026 says how siblings split this relief when they share the cost of the same parent; each sibling appears to claim what they paid, up to their own RM8,000, but this is not stated."
-  ]
+  "open_questions": []
 }

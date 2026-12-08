@@ -1,0 +1,60 @@
+{
+  "slug": "lifestyle-relief",
+  "name_en": "Lifestyle relief (books, devices, internet, self-enrichment courses)",
+  "name_ms": "Gaya hidup",
+  "summary": "Up to RM2,500 a year in total for reading materials, a computer/smartphone/tablet, home internet bills and self-enrichment course fees for you, your spouse or child.",
+  "topic": "lifestyle",
+  "kind": "relief",
+  "audience": [
+    "everyone"
+  ],
+  "cap_rm": 2500,
+  "cap_basis": "per individual",
+  "rebate_rm": null,
+  "shares_limit_with": "lifestyle-2500",
+  "sub_limit_of": null,
+  "deadline": "dec-31",
+  "deadline_note": "Only purchases and payments made between 1 Jan and 31 Dec 2026 count for YA 2026.",
+  "who": "Resident individual, for items used by self, spouse or child. The deduction is claimed by whoever paid, with receipts. If you elect joint assessment, your spouse's spending is deemed spent by the assessed spouse (s.46(3)).",
+  "law": {
+    "ref": "ITA 1967 s.46(1)(p)",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967 (Act 53), s.46(1)(p), closing words",
+      "quote": "as evidenced by receipts issued in respect of the purchase or payment, as the case may be, and the total deduction under this paragraph is subject to a maximum amount of two thousand five hundred ringgit;",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+      "title": "LHDN Public Ruling No. 5/2026, para 6.11.3",
+      "quote": "The total deduction for the amount expended under this paragraph is subject to a maximum amount of RM2,500 and must be evidenced by receipts issued in respect of the purchase or payment.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/en/individu/pelepasan-cukai/",
+      "title": "LHDN Tax Relief page, Year of Assessment 2025 table, item 9",
+      "quote": "4. Skill improvement / personal development course fee | 2,500 (Restricted)",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Add up 2026 receipts for books/publications, a computer/smartphone/tablet, internet bills in your name and self-enrichment course fees.",
+    "Claim the total, capped at RM2,500, in the lifestyle field when you file."
+  ],
+  "need": [
+    "Itemised receipts for every purchase or payment",
+    "Internet bills in your own name"
+  ],
+  "watch_out": [
+    "All four parts share one RM2,500 cap; they are not separate RM2,500 limits.",
+    "Sports equipment and gym fees go under the separate sports lifestyle relief, not here.",
+    "Devices used for your own business do not qualify, and extra warranty charges are excluded."
+  ],
+  "efiling_field": "Form BE 2025 Part G item G9 (YA 2026 form not yet released)",
+  "ya2027": "Budget 2027 proposes, from YA 2027, adding AI software and app subscriptions and pet care (adoption from registered shelters; vaccination and spaying/neutering by registered vets) to lifestyle relief, with the cap kept at RM2,500, and moving the upskilling/self-enhancement course fees out of lifestyle relief into a new 'Education and Skills Training Fees' relief (Budget 2027 tax measures, Appendices 5 and 6: 'The limit for the individual lifestyle tax relief remains at RM2,500 including the proposed expanded scope.' https://belanjawan.mof.gov.my/pdf/belanjawan2027/ucapan/tax-measures.pdf). This is a proposal until the Finance Bill is passed and gazetted.",
+  "confidence": "high",
+  "open_questions": []
+}

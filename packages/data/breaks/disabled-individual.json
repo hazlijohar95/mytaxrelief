@@ -5,6 +5,9 @@
   "summary": "A further RM7,000 relief on top of self relief if you are registered as a person with disability (OKU) with the Social Welfare Department.",
   "topic": "family",
   "kind": "relief",
+  "audience": [
+    "disabled"
+  ],
   "cap_rm": 7000,
   "cap_basis": "per individual",
   "rebate_rm": null,
@@ -55,9 +58,7 @@
     "This is in addition to the RM9,000 self relief, not a replacement."
   ],
   "efiling_field": "Form BE 2025 Part G item G4 (YA 2026 form not yet released)",
-  "ya2027": null,
+  "ya2027": "Budget 2027 proposes no change to this relief; its individual relief measures (Appendices 2-9) do not cover it (https://belanjawan.mof.gov.my/pdf/belanjawan2027/ucapan/tax-measures.pdf).",
   "confidence": "high",
-  "open_questions": [
-    "Budget 2027 tax measures (Appendices 1-9) propose no change to this relief for YA 2027."
-  ]
+  "open_questions": []
 }

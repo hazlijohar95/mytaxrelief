@@ -5,6 +5,9 @@
   "summary": "Up to RM1,000 of the RM8,000 parent relief can be complete medical examinations, including vaccinations with NPRA-registered vaccines.",
   "topic": "family",
   "kind": "relief",
+  "audience": [
+    "carer"
+  ],
   "cap_rm": 1000,
   "cap_basis": "per individual",
   "rebate_rm": null,
@@ -35,6 +38,12 @@
       "title": "LHDN Public Ruling No. 5/2026, Example 3",
       "quote": "Vaccination of parents and grandparents 2,800 1,000 (Restricted to)",
       "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967, updated text as at 1 January 2026, s.46(1)(c)",
+      "quote": "an amount limited to a maximum of eight thousand ringgit in respect of medical treatment, dental treatment, complete medical examination, special needs or carer expenses expended in that basis year by that individual for his parents or grandparents and the claim is evidenced by certification of a medical practitioner or dental practitioner that the conditions of the parents or grandparents require medical treatment, dental treatment, complete medical examination, special needs or carer",
+      "accessed": "2026-12-07"
     }
   ],
   "steps": [
@@ -49,12 +58,11 @@
   ],
   "watch_out": [
     "This is inside the RM8,000 cap, not on top of it.",
-    "It is separate from the RM1,000 medical examination limit for yourself, spouse and children under the medical expenses relief."
+    "It is separate from the RM1,000 medical examination limit for yourself, spouse and children under the medical expenses relief.",
+    "A doctor's certification is needed even for a routine check-up or vaccination: s.46(1)(c) requires the claim to be evidenced by a medical practitioner certifying that the parent's condition requires the complete medical examination."
   ],
   "efiling_field": "Form BE 2025 Part G item G2 (YA 2026 form not yet released)",
   "ya2027": "Budget 2027 Appendix 3 lists 'Full medical examination and vaccinations limited to RM1,000' as the current position and proposes no change to this sub-limit; the wider parent-care change is described under parent-medical.",
   "confidence": "high",
-  "open_questions": [
-    "The Form BE 2025 notes say medical examination must be 'evidenced by a medical practitioner ... certifying that the medical condition of parents or grandparents requires ... complete medical examination'. It is unclear in practice whether LHDN asks for a doctor's letter for a routine check-up or vaccination."
-  ]
+  "open_questions": []
 }

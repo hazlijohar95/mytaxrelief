@@ -5,6 +5,9 @@
   "summary": "Unused business losses carry forward and can only be set against future business income, for up to 10 consecutive years of assessment; any balance after that is lost. The same 10-year limit applies to individuals and companies.",
   "topic": "self-employed",
   "kind": "deduction",
+  "audience": [
+    "self-employed"
+  ],
   "cap_rm": null,
   "cap_basis": "none",
   "rebate_rm": null,
@@ -29,6 +32,12 @@
       "title": "Explanatory Notes Form B YA 2025, item B5",
       "quote": "Business / partnership losses suffered in earlier year / years of assessment brought forward to the current year to be set off against business / partnership income.",
       "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/PR_01_2022.pdf",
+      "title": "LHDN Public Ruling No. 1/2022, Time Limit for Unabsorbed Adjusted Business Losses Carried Forward",
+      "quote": "In other words, accumulated unabsorbed adjusted business losses brought forward from the year of assessment 2017 and preceding years of assessment, and from the year of assessment 2018 are allowed to be carried forward and utilised against the statutory income of the business from the years of assessment 2019 to 2028. Any unutilised amount of the said accumulated unabsorbed adjusted business losses are to be disregarded from the year of assessment 2029.",
+      "accessed": "2026-12-07"
     }
   ],
   "steps": [
@@ -42,12 +51,11 @@
   ],
   "watch_out": [
     "Brought-forward losses cannot reduce employment or rental (s.4(d)) income.",
-    "Item B5 is capped at the amount in B4 (business income)."
+    "Item B5 is capped at the amount in B4 (business income).",
+    "Losses from YA 2018 and earlier can only be used up to YA 2028; any balance left after YA 2028 is lost (PR 1/2022)."
   ],
   "efiling_field": "Form B, item B5 (Business losses brought forward)",
   "ya2027": null,
   "confidence": "high",
-  "open_questions": [
-    "Transitional start year for the 10-year count (losses from YA 2018 and earlier) not re-checked."
-  ]
+  "open_questions": []
 }

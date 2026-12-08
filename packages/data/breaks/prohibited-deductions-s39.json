@@ -5,6 +5,9 @@
   "summary": "Domestic or private expenses, capital withdrawn, payments to unapproved funds and capital expenditure are not deductible against business income.",
   "topic": "self-employed",
   "kind": "rule",
+  "audience": [
+    "self-employed"
+  ],
   "cap_rm": null,
   "cap_basis": "none",
   "rebate_rm": null,

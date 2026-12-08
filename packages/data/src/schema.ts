@@ -34,6 +34,25 @@ export type Deadline = z.infer<typeof Deadline>
 
 export const Confidence = z.enum(["high", "medium", "low"])
 
+/** Who an entry is for, used for the "who you are" filter. "everyone" means any resident individual. */
+export const Audience = z.enum([
+  "everyone",
+  "employee",
+  "self-employed",
+  "married",
+  "parent",
+  "carer",
+  "disabled",
+  "student",
+  "senior",
+  "homeowner",
+  "landlord",
+  "investor",
+  "muslim",
+  "donor",
+])
+export type Audience = z.infer<typeof Audience>
+
 const Url = z.url({ protocol: /^https?$/ })
 
 export const Source = z.object({
@@ -50,6 +69,7 @@ export const Break = z.object({
   summary: z.string().min(1),
   topic: Topic,
   kind: Kind,
+  audience: z.array(Audience).min(1),
   cap_rm: z.number().nonnegative().nullable(),
   cap_basis: CapBasis,
   rebate_rm: z.number().nonnegative().nullable(),

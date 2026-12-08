@@ -1,0 +1,57 @@
+{
+  "slug": "late-payment-penalty",
+  "name_en": "Penalty for paying tax late",
+  "name_ms": "Penalti lewat bayar cukai",
+  "summary": "Tax not paid by the due date (30 April or 30 June 2027) is automatically increased by 10% of the unpaid amount.",
+  "topic": "filing",
+  "kind": "rule",
+  "audience": [
+    "everyone"
+  ],
+  "cap_rm": null,
+  "cap_basis": "none",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "filing",
+  "deadline_note": "Balance of tax for YA 2026 is due 30 April 2027 (no business income) or 30 June 2027 (business income).",
+  "who": "Anyone with a balance of tax to pay after PCB or instalments.",
+  "law": {
+    "ref": "ITA 1967 s.103(3), (9)",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967 (online version as at 1 January 2026), s.103(3)",
+      "quote": "where any tax due and payable under subsection (1) has not been paid by the due date, so much of the tax as is unpaid upon the expiration of that date shall without any further notice being served be increased by a sum equal to ten per cent of the tax so unpaid",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/en/perundangan/kesalahan-denda-dan-penalti/",
+      "title": "LHDN Offences, Fines and Penalties page",
+      "quote": "Paying taxes after April 30 Besides Business Section 103(3) Starting January 1, 2020, 10% increase in tax payable Paying taxes after June 30 Business",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967 (online version as at 1 January 2026), s.103(9)",
+      "quote": "the Director General may in his discretion for any good cause shown remit the whole or any part of that sum",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Work out your balance of tax when you file.",
+    "Pay through MyTax or your bank by the due date.",
+    "If you can't pay in full, ask LHDN for an instalment plan before the due date."
+  ],
+  "need": [],
+  "watch_out": [
+    "Missing an agreed instalment makes the whole balance due at once, with a further 10% increase.",
+    "Raising PCB through TP1 or additional PCB during 2026 reduces the balance due."
+  ],
+  "efiling_field": null,
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": []
+}

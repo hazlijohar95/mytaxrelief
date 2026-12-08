@@ -5,6 +5,10 @@
   "summary": "For Malaysian citizens and partnerships, RPGT is 30% if sold within 3 years, 20% in the fourth year, 15% in the fifth year and 0% in the sixth year onward.",
   "topic": "investing",
   "kind": "rule",
+  "audience": [
+    "homeowner",
+    "investor"
+  ],
   "cap_rm": null,
   "cap_basis": "none",
   "rebate_rm": null,
@@ -20,7 +24,7 @@
   "sources": [
     {
       "url": "https://www.hasil.gov.my/wp-content/uploads/navigasi-hasil-2026.pdf",
-      "title": "LHDN Navigasi HASiL 2026, Real Property Gains Tax, Part I Schedule 5",
+      "title": "LHDN Navigasi HASiL 2026, Real Property Gains Tax, Part I Schedule 5 (quote re-assembled from table cells)",
       "quote": "The disposers in Part I are other than the disposers of the Part II and III categories. For example Malaysian individuals and partnerships. ... W.e.f. 1.1.2022: Within two years 30; In the third year 30; In the fourth year 20; In the fifth year 15; In the sixth year and thereafter 0",
       "accessed": "2026-12-07"
     },
@@ -47,7 +51,5 @@
   "efiling_field": "Form CKHT 1A (e-CKHT)",
   "ya2027": null,
   "confidence": "high",
-  "open_questions": [
-    "Rates table was extracted from a PDF with columns; the quoted text is re-assembled from table cells."
-  ]
+  "open_questions": []
 }

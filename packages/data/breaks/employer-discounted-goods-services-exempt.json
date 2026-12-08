@@ -1,0 +1,60 @@
+{
+  "slug": "employer-discounted-goods-services-exempt",
+  "name_en": "Staff discounts on employer's goods and services",
+  "name_ms": "Harga diskaun barangan dan perkhidmatan majikan",
+  "summary": "Discounts on your employer's own consumable goods are tax-free up to RM1,000 a year, and discounts on your employer's own services are fully tax-free.",
+  "topic": "employee",
+  "kind": "exemption",
+  "audience": [
+    "employee"
+  ],
+  "cap_rm": 1000,
+  "cap_basis": "per individual",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "other",
+  "deadline_note": "No action by 31 December. The employer applies the exemption in payroll.",
+  "who": "Employees buying goods the employer makes or trades in, or services the employer provides, where the discount is offered to all employees, is for personal use, and can't be sold or transferred. Does not apply to an employee who has control over the employer (controlling shareholder, partner or sole proprietor).",
+  "law": {
+    "ref": "Public Ruling 11/2019 para 8.2.9",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/PR_11_2019.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/PR_11_2019.pdf",
+      "title": "LHDN Public Ruling 11/2019 Benefits in Kind, para 8.2.9(b)",
+      "quote": "The value of the discount on goods will be exempted up to a maximum of RM1,000. If the value of the discount exceeds RM1,000, only the amount exceeding RM1,000 will be taxable.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/PR_11_2019.pdf",
+      "title": "LHDN Public Ruling 11/2019 Benefits in Kind, para 8.2.9(b)(b)",
+      "quote": "Discounted price for services provided by the employer for the employee’s benefit is fully exempted from tax.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/PR_11_2019.pdf",
+      "title": "LHDN Public Ruling 11/2019 Benefits in Kind, para 8.2.9(c)",
+      "quote": "Benefits received by an employee from a company within the same group of companies as its employer are not exempted from tax.",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Keep track of staff discounts on goods over the year.",
+    "Declare any discount value on goods above RM1,000 as a benefit in kind."
+  ],
+  "need": [
+    "Form EA",
+    "Staff purchase records"
+  ],
+  "watch_out": [
+    "Discounts from a sister company in the same group are taxable.",
+    "Discounts offered only to a selected group of staff do not qualify.",
+    "Investment products are not consumable goods; a discount on them is taxable."
+  ],
+  "efiling_field": "Not declared on Form BE: an exempt benefit in kind is left out of the benefits-in-kind figure (Working Sheet HK-2.4). Form item numbers for YA 2026 are based on the YA 2025 Form BE and may change.",
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": []
+}

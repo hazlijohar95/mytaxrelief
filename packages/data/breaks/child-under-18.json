@@ -5,6 +5,9 @@
   "summary": "RM2,000 for each unmarried child who was under 18 at any time in 2026 and whom you maintain.",
   "topic": "family",
   "kind": "relief",
+  "audience": [
+    "parent"
+  ],
   "cap_rm": 2000,
   "cap_basis": "per child",
   "rebate_rm": null,
@@ -52,9 +55,7 @@
     "Scholarships are not counted as the child's income, but a part-time or online-selling income above the relief amount kills the claim."
   ],
   "efiling_field": "Form BE 2025 Part G item G16a, with Working Sheet HK-17 (YA 2026 form not yet released)",
-  "ya2027": null,
+  "ya2027": "Budget 2027 proposes no change to this relief; its individual relief measures (Appendices 2-9) do not cover it (https://belanjawan.mof.gov.my/pdf/belanjawan2027/ucapan/tax-measures.pdf).",
   "confidence": "high",
-  "open_questions": [
-    "Budget 2027 tax measures (Appendices 1-9) propose no change to this relief for YA 2027."
-  ]
+  "open_questions": []
 }

@@ -1,0 +1,59 @@
+{
+  "slug": "phone-broadband-benefit-exempt",
+  "name_en": "Employer-provided phone and phone or broadband bills",
+  "name_ms": "Hadiah telefon dan bil bulanan telefon atau jalur lebar (pengecualian)",
+  "summary": "One phone, one fixed line, one PDA and their monthly bills, plus one broadband subscription, paid or provided by your employer are fully tax-free; a fixed phone allowance is taxable.",
+  "topic": "employee",
+  "kind": "exemption",
+  "audience": [
+    "employee"
+  ],
+  "cap_rm": null,
+  "cap_basis": "none",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "other",
+  "deadline_note": "No action by 31 December. The employer applies the exemption in payroll.",
+  "who": "Employees given a fixed line telephone, mobile phone, pager or PDA, or whose employer pays the monthly bills or broadband subscription, where the line is registered in the employee's or employer's name. Limited to one unit per asset category. Does not apply to an employee who has control over the employer (controlling shareholder, partner or sole proprietor).",
+  "law": {
+    "ref": "Income Tax (Exemption) Order 2009 [P.U.(A) 152/2009]; Public Ruling 5/2019 para 7.4; Public Ruling 11/2019 para 8.2.10",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/PR_05_2019_2.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/spesifikasi-kaedah-pengiraan-berkomputer-pcb-2026.pdf",
+      "title": "LHDN Specification for MTD Calculations Using Computerized Calculation for 2026, list of tax exempt allowances",
+      "quote": "Gift of fixed line telephone, mobile phone, pager or Personal Digital Assistant (PDA) registered in the name of the employee or employer including cost of registration and installation.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/spesifikasi-kaedah-pengiraan-berkomputer-pcb-2026.pdf",
+      "title": "LHDN Specification for MTD Calculations Using Computerized Calculation for 2026, list of tax exempt allowances",
+      "quote": "Monthly bills for subscription of broadband, fixed line telephone, mobile phone, pager and PDA registered in the name of the employee or employer including cost of registration and installation.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/PR_05_2019_2.pdf",
+      "title": "LHDN Public Ruling 5/2019 Perquisites from Employment, para 7.4.4",
+      "quote": "In the situation where an employee receives a fixed allowance for telephone, the full amount of that telephone allowance is taxable as part of his gross income from employment under paragraph 13(1)(a) of the ITA.",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "If your employer gives a fixed phone allowance, ask whether it can pay the bill directly instead.",
+    "Check Form EA Part F."
+  ],
+  "need": [
+    "Form EA",
+    "Phone or broadband bills in your or your employer's name"
+  ],
+  "watch_out": [
+    "Only one unit per category is exempt: a second mobile phone and its bills are taxable.",
+    "A fixed monthly phone allowance is fully taxable."
+  ],
+  "efiling_field": "Not declared on Form BE: the exempt amount is left out of employment income (Form EA Part F). Form item numbers for YA 2026 are based on the YA 2025 Form BE and may change.",
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": []
+}

@@ -1,0 +1,63 @@
+{
+  "slug": "medical-expenses-serious-disease",
+  "name_en": "Medical expenses: serious diseases, fertility, vaccination and dental (self, spouse, child)",
+  "name_ms": "Perbelanjaan perubatan bagi penyakit serius, rawatan kesuburan, pemvaksinan dan rawatan pergigian",
+  "summary": "Up to RM10,000 a year for treatment of serious diseases for you, your spouse or child; fertility, vaccination, dental, health screening and learning disability costs sit inside the same RM10,000.",
+  "topic": "health",
+  "kind": "relief",
+  "audience": [
+    "everyone"
+  ],
+  "cap_rm": 10000,
+  "cap_basis": "per individual",
+  "rebate_rm": null,
+  "shares_limit_with": "medical-10000",
+  "sub_limit_of": null,
+  "deadline": "dec-31",
+  "deadline_note": "Only amounts you pay in 2026 count for YA 2026.",
+  "who": "A resident individual who pays for treatment of a serious disease for themselves, their spouse or child. Serious diseases include AIDS, Parkinson's disease, cancer, renal failure, leukaemia and similar diseases such as heart attack, pulmonary hypertension, chronic liver disease, fulminant viral hepatitis, head trauma with neurological deficit, brain tumour or vascular malformation, major burns, major organ transplant and major limb amputation. The claim needs a receipt and certification from a doctor registered with the Malaysian Medical Council.",
+  "law": {
+    "ref": "ITA 1967 s.46(1)(g), (h), (ha)",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+      "title": "LHDN Public Ruling No. 5/2026, para 6.6.1",
+      "quote": "Paragraph 46(1)(g) of the ITA provides for deduction of up to RM10,000 on the amount expended by an individual for – (a) the treatment of a serious illness on himself, or his wife or child, or for a wife, on herself or her husband or child.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967, updated text as at 1 January 2026, s.46(1)(g) proviso (a)-(b)",
+      "quote": "serious disease treatment provided to that individual, spouse or child, or the fertility treatment provided to that individual or the spouse, is evidenced by a receipt and certification issued by a medical practitioner registered with the Malaysian Medical Council; ... the total amount of deduction under this paragraph is subject to a maximum amount of *ten thousand ringgit;",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://ef.hasil.gov.my/eBE2026/Pdf/Nota_BE_e.pdf",
+      "title": "LHDN Explanatory Notes, Form BE Year of Assessment 2025, item G6(i)",
+      "quote": "Medical expenses on serious diseases include the treatment of Acquired Immune Deficiency Syndrome (AIDS), Parkinson’s disease, cancer, renal failure, leukemia and other similar diseases. “Other Similar Diseases” in relation to serious diseases include heart attack, pulmonary hypertension, chronic liver disease, fulminant viral hepatitis, head trauma with neurological deficit, tumor in brain or vascular malformation, major burns, major organ transplant and major amputation of limbs.",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Keep every hospital and clinic receipt for the treatment, in the name of the person who pays.",
+    "Get a letter or certificate from the treating MMC-registered doctor confirming the serious disease treatment.",
+    "Add serious disease, fertility, vaccination, dental, screening and learning disability amounts; the total claim cannot pass RM10,000."
+  ],
+  "need": [
+    "Official receipts in your name",
+    "Certification from an MMC-registered doctor"
+  ],
+  "watch_out": [
+    "Amounts reimbursed by your employer or insurer were not borne by you; PR 5/2026 Example 10 allows a claim where the employer payment was taxed as a benefit in kind.",
+    "Each spouse can claim what they paid, with receipts in their own name, up to RM10,000 each when assessed separately (PR 5/2026 Example 8).",
+    "Parents' and grandparents' medical bills go under the separate RM8,000 parent relief (parent-medical), not here."
+  ],
+  "efiling_field": "Form BE 2025 Part G item G6(i); G6, G7 and G8 together are capped at RM10,000 (YA 2026 form not yet released)",
+  "ya2027": "Budget 2027 Appendix 4 proposes renaming this relief 'Health and Well-being' from YA 2027, keeping the RM10,000 limit and adding postnatal care by a confinement centre or qualified individual (up to RM3,000) and breastfeeding equipment for children aged 2 and below (up to RM1,000, merged in from the separate breastfeeding relief) (https://belanjawan.mof.gov.my/pdf/belanjawan2027/ucapan/tax-measures.pdf). This is a proposal until the Finance Bill is passed.",
+  "confidence": "medium",
+  "open_questions": [
+    "PR 5/2026 Example 10 implies a reimbursed amount taxed as a benefit in kind can still be claimed, but no source states plainly whether amounts reimbursed tax-free by an employer or paid by insurance can be claimed; this entry assumes they cannot."
+  ]
+}

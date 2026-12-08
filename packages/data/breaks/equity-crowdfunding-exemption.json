@@ -5,6 +5,9 @@
   "summary": "Individuals who invest through an SC-approved ECF platform get income exempted equal to 50% of the amount invested, up to RM50,000 a year and 10% of aggregate income.",
   "topic": "investing",
   "kind": "exemption",
+  "audience": [
+    "investor"
+  ],
   "cap_rm": 50000,
   "cap_basis": "per individual",
   "rebate_rm": null,
@@ -47,7 +50,7 @@
     "Selling within 2 years breaks the condition."
   ],
   "efiling_field": "Form B/BE item B13 (approved investment under angel investor / equity crowdfunding)",
-  "ya2027": "Budget 2027 Appendix 26 proposes extending the incentive to investments made 1 Jan 2027 to 31 Dec 2030.",
+  "ya2027": "Budget 2027 Appendix 26 proposes extending the incentive to investments made 1 Jan 2027 to 31 Dec 2030. Status at 7 Dec 2026: a Budget proposal only; no gazetted rules extending it were found.",
   "confidence": "high",
   "open_questions": []
 }

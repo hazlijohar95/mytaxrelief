@@ -1,0 +1,46 @@
+{
+  "slug": "gift-disabled-public-facilities",
+  "name_en": "Gift for public facilities for disabled persons",
+  "name_ms": "Hadiah wang atau sumbangan barangan bagi kemudahan awam untuk faedah orang kurang upaya",
+  "summary": "Cash or in-kind contributions for facilities in public places for disabled persons are deductible in full; in-kind value is set by the local authority.",
+  "topic": "giving-religion",
+  "kind": "deduction",
+  "audience": [
+    "donor"
+  ],
+  "cap_rm": null,
+  "cap_basis": "none",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "dec-31",
+  "deadline_note": "Gifts made between 1 Jan and 31 Dec 2026 count for YA 2026.",
+  "who": "Any individual contributing to facilities in public places for disabled persons.",
+  "law": {
+    "ref": "ITA 1967 s.44(9)",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+      "title": "LHDN Public Ruling No. 5/2026, para 5.2.4",
+      "quote": "The amount allowed as a deduction is equivalent to the amount of gift of money or contribution in kind (the value of which is determined by the relevant local authority).",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Get a receipt, and for in-kind gifts the local authority's valuation.",
+    "Enter it in Part F."
+  ],
+  "need": [
+    "Receipt",
+    "Local authority valuation for in-kind contributions"
+  ],
+  "watch_out": [
+    "The facility must be in a public place."
+  ],
+  "efiling_field": "Form BE 2025 Part F (Donations / gifts / contributions), total carried to item B9 (YA 2026 form not yet released)",
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": []
+}

@@ -1,0 +1,53 @@
+{
+  "slug": "tp1-update-reliefs-pcb",
+  "name_en": "Use Form TP1 to lower PCB during the year",
+  "name_ms": "Borang TP1 (tuntutan potongan dan rebat untuk PCB)",
+  "summary": "Submit Form TP1 to your employer to have your reliefs and rebates counted in monthly PCB, so less tax is withheld now instead of waiting for a refund.",
+  "topic": "filing",
+  "kind": "rule",
+  "audience": [
+    "employee"
+  ],
+  "cap_rm": null,
+  "cap_basis": "none",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "dec-31",
+  "deadline_note": "Submit TP1 before your December 2026 payroll cut-off so the claim counts in 2026 PCB.",
+  "who": "Employees on PCB who have relief or rebate spending in 2026.",
+  "law": {
+    "ref": "Income Tax (Deductions from Remuneration) Rules 1994 [P.U.(A) 507/1994]",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/bi-explanatory-notes-for-from-tp1-2026-1.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/bi-explanatory-notes-for-from-tp1-2026-1.pdf",
+      "title": "LHDN Explanatory Notes for Form TP1 (2026)",
+      "quote": "The TP1 form is a claim form for individual tax deductions and rebates for the purpose of Monthly Tax Deduction (PCB) submitted to the employer if the employee wishes to claim deductions and rebates for the relevant month",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/bi-explanatory-notes-for-from-tp1-2026-1.pdf",
+      "title": "LHDN Explanatory Notes for Form TP1 (2026)",
+      "quote": "Submission of the TP1 form is allowed more than once in the current year. A copy of the TP1 form (without receipts and supporting documents) must be submitted to the employer. The employer is required to retain the TP1 form for a period of 7 years from the date of the claim. Employees must keep all receipts and documents related to the deductions for a period of 7 years from the year the claim is made.",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Download Form TP1 (2026) from hasil.gov.my or use your employer's HR portal.",
+    "Fill in the reliefs you have spent on this month.",
+    "Give the form (without receipts) to HR; resubmit in later months as you spend more."
+  ],
+  "need": [
+    "Receipts for each claim (keep 7 years)"
+  ],
+  "watch_out": [
+    "TP1 only changes how much is withheld; you still need to claim the reliefs on your return.",
+    "Don't give HR your receipts; keep them yourself."
+  ],
+  "efiling_field": null,
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": []
+}

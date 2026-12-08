@@ -1,0 +1,1573 @@
+[
+  {
+    "slug": "lifestyle-relief",
+    "name_en": "Lifestyle relief (books, devices, internet, self-enrichment courses)",
+    "name_ms": "Gaya hidup",
+    "summary": "Up to RM2,500 a year in total for reading materials, a computer/smartphone/tablet, home internet bills and self-enrichment course fees for you, your spouse or child.",
+    "topic": "lifestyle",
+    "kind": "relief",
+    "audience": [
+      "everyone"
+    ],
+    "cap_rm": 2500,
+    "cap_basis": "per individual",
+    "rebate_rm": null,
+    "shares_limit_with": "lifestyle-2500",
+    "sub_limit_of": null,
+    "deadline": "dec-31",
+    "deadline_note": "Only purchases and payments made between 1 Jan and 31 Dec 2026 count for YA 2026.",
+    "who": "Resident individual, for items used by self, spouse or child. The deduction is claimed by whoever paid, with receipts. If you elect joint assessment, your spouse's spending is deemed spent by the assessed spouse (s.46(3)).",
+    "law": {
+      "ref": "ITA 1967 s.46(1)(p)",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967 (Act 53), s.46(1)(p), closing words",
+        "quote": "as evidenced by receipts issued in respect of the purchase or payment, as the case may be, and the total deduction under this paragraph is subject to a maximum amount of two thousand five hundred ringgit;",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+        "title": "LHDN Public Ruling No. 5/2026, para 6.11.3",
+        "quote": "The total deduction for the amount expended under this paragraph is subject to a maximum amount of RM2,500 and must be evidenced by receipts issued in respect of the purchase or payment.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/en/individu/pelepasan-cukai/",
+        "title": "LHDN Tax Relief page, Year of Assessment 2025 table, item 9",
+        "quote": "4. Skill improvement / personal development course fee | 2,500 (Restricted)",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Add up 2026 receipts for books/publications, a computer/smartphone/tablet, internet bills in your name and self-enrichment course fees.",
+      "Claim the total, capped at RM2,500, in the lifestyle field when you file."
+    ],
+    "need": [
+      "Itemised receipts for every purchase or payment",
+      "Internet bills in your own name"
+    ],
+    "watch_out": [
+      "All four parts share one RM2,500 cap; they are not separate RM2,500 limits.",
+      "Sports equipment and gym fees go under the separate sports lifestyle relief, not here.",
+      "Devices used for your own business do not qualify, and extra warranty charges are excluded."
+    ],
+    "efiling_field": "Form BE 2025 Part G item G9 (YA 2026 form not yet released)",
+    "ya2027": "Budget 2027 proposes, from YA 2027, adding AI software and app subscriptions and pet care (adoption from registered shelters; vaccination and spaying/neutering by registered vets) to lifestyle relief, with the cap kept at RM2,500, and moving the upskilling/self-enhancement course fees out of lifestyle relief into a new 'Education and Skills Training Fees' relief (Budget 2027 tax measures, Appendices 5 and 6: 'The limit for the individual lifestyle tax relief remains at RM2,500 including the proposed expanded scope.' https://belanjawan.mof.gov.my/pdf/belanjawan2027/ucapan/tax-measures.pdf). This is a proposal until the Finance Bill is passed and gazetted.",
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "lifestyle-reading-materials",
+    "name_en": "Lifestyle relief: books, journals, magazines and newspapers",
+    "name_ms": "Gaya hidup: pembelian atau langganan buku / jurnal / majalah / surat khabar",
+    "summary": "Books, e-books, journals, magazines and newspapers (not banned material) for you, your spouse or child count toward the RM2,500 lifestyle cap.",
+    "topic": "lifestyle",
+    "kind": "relief",
+    "audience": [
+      "everyone"
+    ],
+    "cap_rm": 2500,
+    "cap_basis": "per individual",
+    "rebate_rm": null,
+    "shares_limit_with": "lifestyle-2500",
+    "sub_limit_of": "lifestyle-relief",
+    "deadline": "dec-31",
+    "deadline_note": "Purchases or subscriptions paid in 2026.",
+    "who": "Resident individual, for items used by self, spouse or child. The deduction is claimed by whoever paid, with receipts. If you elect joint assessment, your spouse's spending is deemed spent by the assessed spouse (s.46(3)).",
+    "law": {
+      "ref": "ITA 1967 s.46(1)(p)(i)",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+        "title": "LHDN Public Ruling No. 5/2026, para 6.11.1(a)",
+        "quote": "the purchase of books, journals, magazines, newspapers, and other similar publications for the purpose of enhancing knowledge. Books would include school textbooks, e-books, periodicals, and comics whether purchased locally or overseas but exclude any banned reading materials such as morally offensive magazines. Buying e-books online is also allowed as a deduction.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967 (Act 53), s.46(1)(p), closing words",
+        "quote": "as evidenced by receipts issued in respect of the purchase or payment, as the case may be, and the total deduction under this paragraph is subject to a maximum amount of two thousand five hundred ringgit;",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Keep receipts for books and subscriptions bought in 2026.",
+      "Include them in the lifestyle total when you file."
+    ],
+    "need": [
+      "Receipts showing the publication and amount"
+    ],
+    "watch_out": [
+      "Shares the RM2,500 lifestyle cap with devices, internet and courses."
+    ],
+    "efiling_field": "Form BE 2025 Part G item G9(i) (YA 2026 form not yet released)",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "lifestyle-computer-smartphone-tablet",
+    "name_en": "Lifestyle relief: personal computer, smartphone or tablet",
+    "name_ms": "Gaya hidup: pembelian komputer peribadi, telefon pintar atau tablet",
+    "summary": "A computer, smartphone or tablet bought for you, your spouse or child (not for business) counts toward the RM2,500 lifestyle cap.",
+    "topic": "lifestyle",
+    "kind": "relief",
+    "audience": [
+      "everyone"
+    ],
+    "cap_rm": 2500,
+    "cap_basis": "per individual",
+    "rebate_rm": null,
+    "shares_limit_with": "lifestyle-2500",
+    "sub_limit_of": "lifestyle-relief",
+    "deadline": "dec-31",
+    "deadline_note": "The device must be bought (paid for) in 2026.",
+    "who": "Resident individual, for items used by self, spouse or child. The deduction is claimed by whoever paid, with receipts. If you elect joint assessment, your spouse's spending is deemed spent by the assessed spouse (s.46(3)).",
+    "law": {
+      "ref": "ITA 1967 s.46(1)(p)(ii)",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+        "title": "LHDN Public Ruling No. 5/2026, para 6.11.1(b)",
+        "quote": "the purchase of a personal computer, smartphone, or tablet (not being used for the purpose of his own business) for his own use, the use of his or her spouse, or his or her child. Additional charge for the warranty is not allowed for deduction under this paragraph;",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967 (Act 53), s.46(1)(p), closing words",
+        "quote": "as evidenced by receipts issued in respect of the purchase or payment, as the case may be, and the total deduction under this paragraph is subject to a maximum amount of two thousand five hundred ringgit;",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Keep the receipt for the device bought in 2026.",
+      "Include the price (minus any extended warranty) in the lifestyle total."
+    ],
+    "need": [
+      "Receipt showing the device and price"
+    ],
+    "watch_out": [
+      "Extended warranty charges are excluded.",
+      "A device used in your own business does not qualify here; claim capital allowance in the business instead."
+    ],
+    "efiling_field": "Form BE 2025 Part G item G9(ii) (YA 2026 form not yet released)",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "lifestyle-internet-subscription",
+    "name_en": "Lifestyle relief: monthly internet bills",
+    "name_ms": "Gaya hidup: bayaran bil bulanan untuk langganan internet",
+    "summary": "Monthly internet subscription bills registered in your own name count toward the RM2,500 lifestyle cap.",
+    "topic": "lifestyle",
+    "kind": "relief",
+    "audience": [
+      "everyone"
+    ],
+    "cap_rm": 2500,
+    "cap_basis": "per individual",
+    "rebate_rm": null,
+    "shares_limit_with": "lifestyle-2500",
+    "sub_limit_of": "lifestyle-relief",
+    "deadline": "dec-31",
+    "deadline_note": "Bills paid in 2026.",
+    "who": "Resident individual, for items used by self, spouse or child. The deduction is claimed by whoever paid, with receipts. If you elect joint assessment, your spouse's spending is deemed spent by the assessed spouse (s.46(3)). The subscription must be registered in the claimant's own name.",
+    "law": {
+      "ref": "ITA 1967 s.46(1)(p)(iv)",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+        "title": "LHDN Public Ruling No. 5/2026, para 6.11.1(c)",
+        "quote": "the payment of monthly bills for internet subscription registered under the individual’s name or the use of his or her spouse or his or her child.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967 (Act 53), s.46(1)(p), closing words",
+        "quote": "as evidenced by receipts issued in respect of the purchase or payment, as the case may be, and the total deduction under this paragraph is subject to a maximum amount of two thousand five hundred ringgit;",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Download your 2026 internet bills (home fibre or mobile data) in your name.",
+      "Add the amounts to the lifestyle total."
+    ],
+    "need": [
+      "Monthly bills in your own name"
+    ],
+    "watch_out": [
+      "Bills in someone else's name (a parent or landlord) cannot be claimed by you."
+    ],
+    "efiling_field": "Form BE 2025 Part G item G9(iii) (YA 2026 form not yet released)",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "lifestyle-self-enrichment-course",
+    "name_en": "Lifestyle relief: self-enrichment course fees",
+    "name_ms": "Gaya hidup: yuran kursus peningkatan kemahiran / kemajuan diri",
+    "summary": "Fees for hobby, language, religious or other self-enrichment courses you attend count toward the RM2,500 lifestyle cap; the course need not be government-recognised.",
+    "topic": "lifestyle",
+    "kind": "relief",
+    "audience": [
+      "everyone"
+    ],
+    "cap_rm": 2500,
+    "cap_basis": "per individual",
+    "rebate_rm": null,
+    "shares_limit_with": "lifestyle-2500",
+    "sub_limit_of": "lifestyle-relief",
+    "deadline": "dec-31",
+    "deadline_note": "Course fees paid in 2026.",
+    "who": "Resident individual, for courses attended by the claimant only (not spouse or child). The course must teach skills unrelated to the claimant's job and must not be a DSD-recognised upskilling course (those go under education fees).",
+    "law": {
+      "ref": "ITA 1967 s.46(1)(p)(v)",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+        "title": "LHDN Public Ruling No. 5/2026, para 6.11.2",
+        "quote": "These expenses are allowed as tax deduction under paragraph 46(1)(p) of the ITA and limited to courses attended by that individual only. The course does not need to be registered or recognized by any government body. The receipts issued by the course provider as proof of expenditure is sufficient. The course attended must be one that encourages individuals to learn skills unrelated to their job such as courses related to hobbies, religion, languages, and so on.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967 (Act 53), s.46(1)(p), closing words",
+        "quote": "as evidenced by receipts issued in respect of the purchase or payment, as the case may be, and the total deduction under this paragraph is subject to a maximum amount of two thousand five hundred ringgit;",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Keep the course provider's receipt.",
+      "Add the fee to the lifestyle total."
+    ],
+    "need": [
+      "Receipt from the course provider"
+    ],
+    "watch_out": [
+      "Courses for your spouse or children do not qualify.",
+      "A DSD-recognised upskilling course belongs under education fees (RM2,000 sub-limit), not here; you cannot claim the same fee twice."
+    ],
+    "efiling_field": "Form BE 2025 Part G item G9(iv) (YA 2026 form not yet released)",
+    "ya2027": "Budget 2027 proposes moving this into a new 'Education and Skills Training Fees' relief from YA 2027, with a RM2,000 limit for non-job-related courses for self or spouse, or STEM, arts, language and religion classes or tuition for children (Budget 2027 tax measures, Appendix 5: 'The individual income tax relief on fees for upskilling or self-enhancement courses under lifestyle be merged into the individual income tax relief for Education and Skills Training Fees.' https://belanjawan.mof.gov.my/pdf/belanjawan2027/ucapan/tax-measures.pdf). This is a proposal until the Finance Bill is passed and gazetted.",
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "sports-lifestyle-relief",
+    "name_en": "Sports lifestyle relief (equipment, facilities, competitions, gym)",
+    "name_ms": "Gaya hidup: pelepasan tambahan untuk aktiviti sukan",
+    "summary": "Up to RM1,000 for sports equipment, sports facility rental or entry, approved competition fees, and gym or sports training fees for you, your spouse, child or parents.",
+    "topic": "lifestyle",
+    "kind": "relief",
+    "audience": [
+      "everyone"
+    ],
+    "cap_rm": 1000,
+    "cap_basis": "per individual",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "dec-31",
+    "deadline_note": "Only purchases and payments made in 2026 count for YA 2026.",
+    "who": "Resident individual, for own use or for spouse, child or parents. Parents must be resident in Malaysia. Gym/training must be provided by a club or society registered with the Commissioner of Sports or a company incorporated under the Companies Act 2016 to run sports listed under the Sports Development Act 1997.",
+    "law": {
+      "ref": "ITA 1967 s.46(1)(u)",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967 (Act 53), s.46(1)(u)",
+        "quote": "(u) an amount limited to a maximum of one thousand ringgit expended or deemed expended under subsection (3) in that basis year by that individual— (i) for the purchase of sports equipment for any sports activity as defined under the Sports Development Act 1997 [Act 576] (excluding motorized two-wheel bicycles); (ii) for the payment of rental or entrance fee to any sports facility; (iii) for the payment of registration fee for any sports competition where the organizer is approved and licensed by the Commissioner of Sports under the Sports Development Act 1997; and (iv) for the payment of fees for gym membership or sports training",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+        "title": "LHDN Public Ruling No. 5/2026, paras 6.15.2 and 6.15.4",
+        "quote": "Effective from YA 2024, the allowable claim limit has been increased from RM500 to RM1,000. ... Effective from the YA 2025, lifestyle expenses related to sports activities are extended to include an individual's parents. The parents of the individual claiming this deduction shall be residents of Malaysia. Each purchase or payment must be evidenced by a payment receipt.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/en/individu/pelepasan-cukai/",
+        "title": "LHDN Tax Relief page, Year of Assessment 2025 table, item 10",
+        "quote": "4. Gymnasium membership fee / sports training | 1,000 (Restricted)",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Collect 2026 receipts for sports gear, court/pool/facility fees, approved race or competition entries, and gym or coaching fees.",
+      "Check the gym or coach is a registered sports club/society or a Companies Act company running a listed sport.",
+      "Claim up to RM1,000 in the sports lifestyle field."
+    ],
+    "need": [
+      "Receipts for each purchase or payment"
+    ],
+    "watch_out": [
+      "This RM1,000 is separate from and in addition to the RM2,500 lifestyle relief.",
+      "Motorised two-wheel bicycles (e-bikes, motorcycles) are excluded.",
+      "Spending for parents living abroad does not count."
+    ],
+    "efiling_field": "Form BE 2025 Part G item G10 (YA 2026 form not yet released)",
+    "ya2027": "Budget 2027 proposes adding sports shoes, limited to RM300, from YA 2027, with the overall cap kept at RM1,000 (Budget 2027 tax measures, Appendix 7: 'it is proposed that the scope of individual income tax relief for sports-related lifestyle be expanded to include the purchase of sports shoes limited to RM300. The limit for the individual income tax relief for sports-related lifestyle remains at RM1,000.' https://belanjawan.mof.gov.my/pdf/belanjawan2027/ucapan/tax-measures.pdf). This is a proposal until the Finance Bill is passed and gazetted.",
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "tourism-attraction-entrance-fees",
+    "name_en": "Entrance fees to tourist attractions and cultural or arts programmes",
+    "name_ms": "Fi masuk ke tempat tarikan pelancongan dan program kebudayaan dan kesenian",
+    "summary": "New for YA 2026 (Visit Malaysia Year 2026): up to RM1,000 for entrance fees to tourist attractions such as museums, theme parks, national and marine parks, zoos and geoparks, and to cultural and arts programmes.",
+    "topic": "lifestyle",
+    "kind": "relief",
+    "audience": [
+      "everyone"
+    ],
+    "cap_rm": 1000,
+    "cap_basis": "per individual",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "dec-31",
+    "deadline_note": "Only entrance fees paid in 2026 count for YA 2026.",
+    "who": "Resident individual who pays the entrance fee and has a receipt. Spending by a spouse is deemed spent by the assessed spouse under joint assessment (s.46(3) lists paragraph (sa)).",
+    "law": {
+      "ref": "ITA 1967 s.46(1)(sa)",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967 (Act 53), s.46(1)(sa)",
+        "quote": "(sa) an amount limited to a maximum of one thousand ringgit expended or deemed to have been expended under subsection (3) in that basis year by the individual as evidenced by a receipt on the amount expended for the payment of entrance fee to a tourist attraction, or for a cultural and arts programme;",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+        "title": "LHDN Public Ruling No. 5/2026, para 6.14",
+        "quote": "Effective from the YA 2026, a tax deduction under paragraph 46(1)(sa) of the ITA has been introduced to support the government’s efforts in organising the Visit Malaysia Year 2026. An incentive to Malaysians travelling domestically through tax relief of up to RM1,000 on expenses for entrance fees as follows: (a) tourism centre such as museum, theme park, national park, marine park, wildlife park, zoo, and geopark; and (b) cultural and arts programme.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://belanjawan.mof.gov.my/pdf/belanjawan2026/ucapan/tax-measures.pdf",
+        "title": "Budget 2026 tax measures, Appendix 6",
+        "quote": "it is proposed individual income tax relief be given up to RM1,000 for expenses on entrance fee as follows: i. tourist attractions such as museums, theme parks, national parks, marine parks, zoos and geoparks; and ii. cultural and art programmes. Effective Date For the year of assessment 2026.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Keep receipts or e-tickets for attraction and cultural/arts programme entry in 2026.",
+      "Claim up to RM1,000 in the tourism relief field when you file."
+    ],
+    "need": [
+      "Receipt or e-ticket showing the amount paid and the venue or programme"
+    ],
+    "watch_out": [
+      "Only entrance fees count; hotels, travel packages and transport are not covered (unlike the 2020-2022 tourism relief).",
+      "The ruling frames this as domestic travel; overseas attraction tickets are unlikely to qualify."
+    ],
+    "efiling_field": "Not on Form BE 2025 (new relief for YA 2026; YA 2026 form not yet released)",
+    "ya2027": "Budget 2027 proposes extending this relief for one more year, to YA 2027 (Budget 2027 tax measures, Appendix 8: 'it is proposed that individual income tax relief for tourism expenses be extended for one year. Effective Date For the year of assessment 2027.' https://belanjawan.mof.gov.my/pdf/belanjawan2027/ucapan/tax-measures.pdf). This is a proposal until the Finance Bill is passed and gazetted.",
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "ev-charging-composting-cctv-relief",
+    "name_en": "EV charging, food waste composter or grinder, and home CCTV relief",
+    "name_ms": "Kemudahan pengecasan kenderaan elektrik, mesin kompos sisa makanan, mesin pengisar sisa makanan dan CCTV",
+    "summary": "Up to RM2,500 in total for EV charging equipment or subscriptions, a household food waste composting machine, and (new for YA 2026) a food waste grinder or home CCTV.",
+    "topic": "lifestyle",
+    "kind": "relief",
+    "audience": [
+      "everyone"
+    ],
+    "cap_rm": 2500,
+    "cap_basis": "per individual",
+    "rebate_rm": null,
+    "shares_limit_with": "green-home-2500",
+    "sub_limit_of": null,
+    "deadline": "dec-31",
+    "deadline_note": "Only payments made in 2026 count for YA 2026.",
+    "who": "Resident individual, for household or own-vehicle use, not for business. The receipt must be in the claimant's name.",
+    "law": {
+      "ref": "ITA 1967 s.46(1)(v) and s.46(1A)",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967 (Act 53), s.46(1A)",
+        "quote": "(b) the deduction under subparagraph (1)(v)(ii) shall be claimed once either in the year of assessment 2025, 2026 or 2027; (c) the deduction under subparagraphs (1)(v)(iii) and (iv) shall be claimed once either in the year of assessment 2026 or 2027; and (d) the total amount of deduction under this paragraph is subject to a maximum amount of two thousand five hundred ringgit.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+        "title": "LHDN Public Ruling No. 5/2026, para 6.16",
+        "quote": "Paragraph 46(1)(v) of the ITA provides that a deduction of up to RM2,500 can be claimed by an individual for electric vehicle charging facility fees and purchase of domestic food waste composting machine for household use.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://belanjawan.mof.gov.my/pdf/belanjawan2026/ucapan/tax-measures.pdf",
+        "title": "Budget 2026 tax measures, Appendix 5",
+        "quote": "it is proposed scope of individual income tax relief of up to RM2,500 for expenses on electric vehicle charging facilities and food composting machines be expanded to include: i. household food waste grinders; and ii. Closed-Circuit Television (CCTV) for home use. The tax relief claim for the purchase of food waste grinders and / or CCTV is allowed once within a period of 2 years of assessment. Effective Date For the year of assessment 2026 and 2027.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Keep 2026 receipts in your name for EV charger purchase/installation/rental or charging subscriptions, a composting machine, a food waste grinder or home CCTV.",
+      "Check the once-only rules before claiming a composter, grinder or CCTV.",
+      "Claim the total, up to RM2,500, in this field."
+    ],
+    "need": [
+      "Receipts in your own name",
+      "For prepaid multi-year charging subscriptions, a receipt showing the period covered"
+    ],
+    "watch_out": [
+      "All four items share one RM2,500 cap.",
+      "A composter can be claimed once in YA 2025-2027; a grinder and CCTV once in YA 2026-2027. If you claimed a composter in YA 2025 you cannot claim another in YA 2026.",
+      "A prepaid multi-year EV charging subscription is spread over the years it covers (PR 5/2026 Example 38)."
+    ],
+    "efiling_field": "Form BE 2025 Part G item G21 (YA 2026 form not yet released; grinder and CCTV are new for YA 2026)",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "ev-charging-facility",
+    "name_en": "EV charging equipment, installation, rental or subscription",
+    "name_ms": "Pemasangan, sewaan, pembelian termasuk sewa-beli peralatan atau langganan kemudahan pengecasan kenderaan elektrik",
+    "summary": "Installing, buying (including hire purchase) or renting an EV charger, or paying for a charging subscription, for your own non-business vehicle counts toward the RM2,500 cap, for YA 2023 to 2027.",
+    "topic": "lifestyle",
+    "kind": "relief",
+    "audience": [
+      "everyone"
+    ],
+    "cap_rm": 2500,
+    "cap_basis": "per individual",
+    "rebate_rm": null,
+    "shares_limit_with": "green-home-2500",
+    "sub_limit_of": "ev-charging-composting-cctv-relief",
+    "deadline": "dec-31",
+    "deadline_note": "Payments made in 2026.",
+    "who": "Resident individual, for household or own-vehicle use, not for business. The receipt must be in the claimant's name. The vehicle must be the claimant's own.",
+    "law": {
+      "ref": "ITA 1967 s.46(1)(v)(i)",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967 (Act 53), s.46(1)(v)(i)",
+        "quote": "(i) for the payment of installation, rental, purchase including hire-purchase of equipment or subscription for the use of electric vehicle charging facility for his own vehicle and not being used for the purposes of his own business for each basis year for the years of assessment 2023, 2024, 2025, 2026 and 2027;",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967 (Act 53), s.46(1A)",
+        "quote": "(b) the deduction under subparagraph (1)(v)(ii) shall be claimed once either in the year of assessment 2025, 2026 or 2027; (c) the deduction under subparagraphs (1)(v)(iii) and (iv) shall be claimed once either in the year of assessment 2026 or 2027; and (d) the total amount of deduction under this paragraph is subject to a maximum amount of two thousand five hundred ringgit.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Keep the charger invoice, installation bill or charging subscription receipts for 2026.",
+      "Add them to the EV/composter/CCTV total."
+    ],
+    "need": [
+      "Receipts in your own name"
+    ],
+    "watch_out": [
+      "Pay-per-use public charging without a subscription is not clearly covered; the law lists installation, rental, purchase and subscription."
+    ],
+    "efiling_field": "Form BE 2025 Part G item G21(i) (YA 2026 form not yet released)",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "food-waste-composting-machine",
+    "name_en": "Household food waste composting machine",
+    "name_ms": "Pembelian mesin kompos sisa makanan untuk kegunaan isi rumah",
+    "summary": "Buying a household food waste composting machine counts toward the RM2,500 cap; claim it once in YA 2025, 2026 or 2027.",
+    "topic": "lifestyle",
+    "kind": "relief",
+    "audience": [
+      "everyone"
+    ],
+    "cap_rm": 2500,
+    "cap_basis": "per individual",
+    "rebate_rm": null,
+    "shares_limit_with": "green-home-2500",
+    "sub_limit_of": "ev-charging-composting-cctv-relief",
+    "deadline": "dec-31",
+    "deadline_note": "The machine must be bought in 2026 to claim it for YA 2026.",
+    "who": "Resident individual, for household or own-vehicle use, not for business. The receipt must be in the claimant's name.",
+    "law": {
+      "ref": "ITA 1967 s.46(1)(v)(ii) and s.46(1A)(b)",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967 (Act 53), s.46(1)(v)(ii)",
+        "quote": "(ii) for the purchase of food waste compost machine used for the household purpose of the individual for the years of assessment 2025, 2026 and 2027;",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967 (Act 53), s.46(1A)",
+        "quote": "(b) the deduction under subparagraph (1)(v)(ii) shall be claimed once either in the year of assessment 2025, 2026 or 2027; (c) the deduction under subparagraphs (1)(v)(iii) and (iv) shall be claimed once either in the year of assessment 2026 or 2027; and (d) the total amount of deduction under this paragraph is subject to a maximum amount of two thousand five hundred ringgit.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Check you did not claim a composter in YA 2025.",
+      "Keep the purchase receipt and include it in the total."
+    ],
+    "need": [
+      "Purchase receipt in your own name"
+    ],
+    "watch_out": [
+      "Only one claim in YA 2025-2027."
+    ],
+    "efiling_field": "Form BE 2025 Part G item G21(ii) (YA 2026 form not yet released)",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "food-waste-grinder-machine",
+    "name_en": "Household food waste grinder",
+    "name_ms": "Pemasangan atau pembelian mesin pengisar sisa makanan",
+    "summary": "New for YA 2026: buying or installing a household food waste grinder counts toward the RM2,500 cap; claim it once in YA 2026 or 2027.",
+    "topic": "lifestyle",
+    "kind": "relief",
+    "audience": [
+      "everyone"
+    ],
+    "cap_rm": 2500,
+    "cap_basis": "per individual",
+    "rebate_rm": null,
+    "shares_limit_with": "green-home-2500",
+    "sub_limit_of": "ev-charging-composting-cctv-relief",
+    "deadline": "dec-31",
+    "deadline_note": "Purchase or installation paid in 2026 to claim for YA 2026.",
+    "who": "Resident individual, for household or own-vehicle use, not for business. The receipt must be in the claimant's name.",
+    "law": {
+      "ref": "ITA 1967 s.46(1)(v)(iii) and s.46(1A)(c)",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967 (Act 53), s.46(1)(v)(iii)",
+        "quote": "(iii) for the payment of installation or for the purchase of food waste grinder machine used for the household purpose of the individual for the years of assessment 2026 and 2027;",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967 (Act 53), s.46(1A)",
+        "quote": "(b) the deduction under subparagraph (1)(v)(ii) shall be claimed once either in the year of assessment 2025, 2026 or 2027; (c) the deduction under subparagraphs (1)(v)(iii) and (iv) shall be claimed once either in the year of assessment 2026 or 2027; and (d) the total amount of deduction under this paragraph is subject to a maximum amount of two thousand five hundred ringgit.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Keep the receipt for the grinder and its installation.",
+      "Include it in the total."
+    ],
+    "need": [
+      "Receipt in your own name"
+    ],
+    "watch_out": [
+      "Once only across YA 2026 and 2027."
+    ],
+    "efiling_field": "Form BE 2025 has no field (new for YA 2026; expected under the G21 group on the YA 2026 form, not yet released)",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "home-cctv",
+    "name_en": "Home CCTV",
+    "name_ms": "Pemasangan atau pembelian televisyen litar tertutup (CCTV) untuk kegunaan isi rumah",
+    "summary": "New for YA 2026: buying or installing CCTV for household use counts toward the RM2,500 cap; claim it once in YA 2026 or 2027.",
+    "topic": "home",
+    "kind": "relief",
+    "audience": [
+      "everyone"
+    ],
+    "cap_rm": 2500,
+    "cap_basis": "per individual",
+    "rebate_rm": null,
+    "shares_limit_with": "green-home-2500",
+    "sub_limit_of": "ev-charging-composting-cctv-relief",
+    "deadline": "dec-31",
+    "deadline_note": "Purchase or installation paid in 2026 to claim for YA 2026.",
+    "who": "Resident individual, for household or own-vehicle use, not for business. The receipt must be in the claimant's name.",
+    "law": {
+      "ref": "ITA 1967 s.46(1)(v)(iv) and s.46(1A)(c)",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967 (Act 53), s.46(1)(v)(iv)",
+        "quote": "(iv) for the payment of installation or for the purchase of closed-circuit television used for the household purpose of the individual for the years of assessment 2026 and 2027;",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967 (Act 53), s.46(1A)",
+        "quote": "(b) the deduction under subparagraph (1)(v)(ii) shall be claimed once either in the year of assessment 2025, 2026 or 2027; (c) the deduction under subparagraphs (1)(v)(iii) and (iv) shall be claimed once either in the year of assessment 2026 or 2027; and (d) the total amount of deduction under this paragraph is subject to a maximum amount of two thousand five hundred ringgit.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Keep receipts for the CCTV cameras and installation.",
+      "If part of a larger smart-security package, get the CCTV portion itemised.",
+      "Include it in the total."
+    ],
+    "need": [
+      "Itemised receipt in your own name"
+    ],
+    "watch_out": [
+      "Once only across YA 2026 and 2027; a second CCTV set in 2027 cannot be claimed (PR 5/2026 Example 39).",
+      "Only the CCTV part of a wider security system counts."
+    ],
+    "efiling_field": "Form BE 2025 has no field (new for YA 2026; expected under the G21 group on the YA 2026 form, not yet released)",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "education-fees-self",
+    "name_en": "Education fees (self)",
+    "name_ms": "Yuran pengajian (Sendiri)",
+    "summary": "Up to RM7,000 for your own fees for a recognised Malaysian course in law, accounting, Islamic finance, technical, vocational, industrial, scientific or technology fields, any Masters or PhD, or (up to RM2,000) a DSD-recognised upskilling course.",
+    "topic": "education",
+    "kind": "relief",
+    "audience": [
+      "student"
+    ],
+    "cap_rm": 7000,
+    "cap_basis": "per individual",
+    "rebate_rm": null,
+    "shares_limit_with": "education-fees-7000",
+    "sub_limit_of": null,
+    "deadline": "dec-31",
+    "deadline_note": "Only fees paid in 2026 count for YA 2026.",
+    "who": "Resident individual paying fees for their own study at an institution or professional body in Malaysia recognised by the Government or approved by the Minister. Below Masters, the field must be law, accounting, Islamic finance (approved by BNM or SC), technical, vocational, industrial, scientific or technology. Masters and Doctorate: any field.",
+    "law": {
+      "ref": "ITA 1967 s.46(1)(f)",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967 (Act 53), s.46(1)(f)",
+        "quote": "(f) fees expended in that basis year by that individual on himself for— (i) any course of study up to tertiary level, other than a Masters or Doctorate degree, undertaken for the purpose of acquiring legal, accounting, Islamic financing, technical, vocational, industrial, scientific or technological qualification or skill, in any institution or professional body in Malaysia recognized by the Government or approved by the Minister; (ii) any course of study for a Masters or Doctorate degree undertaken for the purpose of acquiring any qualification or skill, in any institution or professional body in Malaysia recognized by the Government or approved by the Minister; ... and the total deduction under this paragraph shall be subject to a maximum amount of seven thousand ringgit;",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+        "title": "LHDN Public Ruling No. 5/2026, para 6.5.1",
+        "quote": "Paragraph 46(1)(f) of the ITA provides that a deduction of up to RM7,000 is allowed to the individual on the fees expended by that individual for any field of study undertaken by him",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/en/individu/pelepasan-cukai/",
+        "title": "LHDN Tax Relief page, Year of Assessment 2025 table, item 5",
+        "quote": "3. Course of study undertaken for the purpose of upskilling or self-enhancement (Restricted to RM2,000) | 7,000 (Restricted)",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Confirm the institution or professional body is recognised (MOHE list) and the field qualifies.",
+      "Keep 2026 fee receipts in your name.",
+      "Claim up to RM7,000 in the education fees (self) field."
+    ],
+    "need": [
+      "Fee receipts",
+      "Offer letter or proof of enrolment showing the course and institution"
+    ],
+    "watch_out": [
+      "Only your own fees; children's fees are not claimable here.",
+      "Overseas institutions do not qualify; the institution must be in Malaysia.",
+      "If you abandon a Doctorate, fees paid for it in that year are disallowed (PR 5/2026 Example 6).",
+      "A bachelor's degree in a field outside the listed ones (e.g. arts, business) does not qualify; a Masters or PhD in any field does."
+    ],
+    "efiling_field": "Form BE 2025 Part G item G5 (YA 2026 form not yet released)",
+    "ya2027": "Budget 2027 proposes renaming this 'Education and Skills Training Fees' from YA 2027, keeping the RM7,000 cap but opening Certificate to PhD study in any field, adding a RM3,000 sub-limit for TVET upskilling for self or spouse, and a RM2,000 sub-limit for non-job courses (self or spouse) or STEM, arts, language and religion classes or tuition for children (Budget 2027 tax measures, Appendix 5: 'reclassified as Education and Skills Training Fees with the relief limit remains at RM7,000.' https://belanjawan.mof.gov.my/pdf/belanjawan2027/ucapan/tax-measures.pdf). This is a proposal until the Finance Bill is passed and gazetted.",
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "education-fees-upskilling-dsd",
+    "name_en": "Education fees: DSD-recognised upskilling course",
+    "name_ms": "Yuran pengajian: kursus peningkatan kemahiran atau kemajuan diri (Terhad RM2,000)",
+    "summary": "Up to RM2,000 of the RM7,000 education fees relief can be fees for an upskilling or self-enhancement course run by a body recognised by the Director General of Skills Development; YA 2026 is the last year.",
+    "topic": "education",
+    "kind": "relief",
+    "audience": [
+      "student"
+    ],
+    "cap_rm": 2000,
+    "cap_basis": "per individual",
+    "rebate_rm": null,
+    "shares_limit_with": "education-fees-7000",
+    "sub_limit_of": "education-fees-self",
+    "deadline": "dec-31",
+    "deadline_note": "Fees paid in 2026. This sub-limit ends after YA 2026.",
+    "who": "Resident individual paying for their own course conducted by a body recognised by the Director General of Skills Development under the National Skills Development Act 2006.",
+    "law": {
+      "ref": "ITA 1967 s.46(1)(f)(iii)",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967 (Act 53), s.46(1)(f)(iii)",
+        "quote": "(iii) any course of study undertaken for the purpose of upskilling or self-enhancement and that course is conducted by a body recognized by the Director General of Skills Development under the National Skills Development Act 2006 [Act 652], for years of assessment 2023, 2024, 2025 and 2026, limited to a maximum amount of two thousand ringgit for each year of assessment,",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+        "title": "LHDN Public Ruling No. 5/2026, para 6.5.1(c)",
+        "quote": "The amount allowed as a deduction is limited to a maximum amount of RM2,000 for YA 2023 up to YA 2026 respectively.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Check the course provider is recognised by the Department of Skills Development (www.dsd.gov.my).",
+      "Keep the 2026 receipt.",
+      "Claim up to RM2,000 within the education fees field."
+    ],
+    "need": [
+      "Receipt",
+      "Evidence the provider is DSD-recognised"
+    ],
+    "watch_out": [
+      "Counts inside the RM7,000 education cap, not on top of it.",
+      "A course not recognised by DSD goes under lifestyle relief instead, if it is unrelated to your job."
+    ],
+    "efiling_field": "Form BE 2025 Part G item G5(iii) (YA 2026 form not yet released)",
+    "ya2027": "Budget 2027 states this sub-limit is effective until YA 2026 and proposes replacing it from YA 2027 with a RM3,000 limit for TVET upskilling courses for self or spouse recognised by the Director General of Skills Development (Budget 2027 tax measures, Appendix 5: 'Fees incurred for self or spouse limited to RM3,000 to undertake upskilling or self-enhancement courses or studies in the field of Technical and Vocational Education and Training (TVET)' https://belanjawan.mof.gov.my/pdf/belanjawan2027/ucapan/tax-measures.pdf). This is a proposal until the Finance Bill is passed and gazetted.",
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "first-home-loan-interest",
+    "name_en": "Housing loan interest relief for your first home",
+    "name_ms": "Pembayaran faedah pinjaman perumahan bagi pemilikan rumah pertama",
+    "summary": "Citizens buying their first home under an SPA signed from 1 Jan 2025 to 31 Dec 2027 can deduct housing loan interest for 3 consecutive years: up to RM7,000 a year for a home up to RM500,000, or RM5,000 a year for RM500,001 to RM750,000.",
+    "topic": "home",
+    "kind": "relief",
+    "audience": [
+      "homeowner"
+    ],
+    "cap_rm": 7000,
+    "cap_basis": "per individual",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "dec-31",
+    "deadline_note": "Only interest actually paid in 2026 counts for YA 2026. The 3-year window starts in the year interest is first paid and cannot be deferred.",
+    "who": "Malaysian citizen resident in 2026. The home is the first residential property bought, occupied as the buyer's residence, one unit only, earns no income, and the sale and purchase agreement was executed from 1 January 2025 to 31 December 2027. Purchase price up to RM750,000.",
+    "law": {
+      "ref": "ITA 1967 s.46B",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967 (Act 53), s.46B(1)-(2)",
+        "quote": "in the case of an individual who is a citizen and resident for the basis year for the relevant year, there shall be allowed for that relevant year personal deduction in respect of interest expended in that basis year by the individual to finance the purchase of a residential property: Provided that— (a) the residential property is the first residential property purchased by the individual to be occupied as his place of residence and limited to only one unit; (b) the Sale and Purchase Agreement for the purchase is executed on or after 1 January 2025 but not later than 31 December 2027; and (c) the individual shall not derive any income in respect of that residential property. (2) Subject to subsection (3)— (a) there shall be allowed to that individual a deduction of a maximum amount of— (i) seven thousand ringgit, in relation to a residential property where the purchase price is not more than five hundred thousand ringgit; or (ii) five thousand ringgit, in relation to a residential property where the purchase price is more than ... five hundred thousand ringgit but not more than seven hundred and fifty thousand ringgit; and (b) the deduction under paragraph (a) shall be for each basis year for a year of assessment for a period of three consecutive basis years beginning from the basis year in which the interest referred to in subsection (1) is first expended by that individual.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+        "title": "LHDN Public Ruling No. 5/2026, para 6.17.1",
+        "quote": "Up to RM500,000 7,000 Above RM500,000 and up to RM750,000 5,000",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/en/individu/pelepasan-cukai/",
+        "title": "LHDN Tax Relief page, Year of Assessment 2025 table, item 22",
+        "quote": "Payment of housing loan interest for first home ownership (Sale and purchase agreement from 1 January 2025 to 31 December 2027)",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Check the SPA date (1 Jan 2025 to 31 Dec 2027), price and that this is your first home and you live in it.",
+      "Get the bank's annual loan statement showing interest paid in 2026.",
+      "Claim the interest, capped at RM7,000 or RM5,000 by price band.",
+      "If co-borrowers both claim, split the cap in proportion to interest each paid."
+    ],
+    "need": [
+      "Sale and purchase agreement",
+      "Bank statement of interest paid in 2026",
+      "Proof the home is your residence and not rented out"
+    ],
+    "watch_out": [
+      "The 3 years run from the first year interest is paid; you cannot skip a year and claim later (PR 5/2026 Example 42).",
+      "Homes above RM750,000 get nothing.",
+      "Renting the home out, even partly, disqualifies it.",
+      "Co-owners share one cap for the property, apportioned by interest paid (s.46B(3))."
+    ],
+    "efiling_field": "Form BE 2025 Part G item G22 (YA 2026 form not yet released)",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "first-home-stamp-duty-exemption",
+    "name_en": "Stamp duty exemption for your first home (up to RM500,000)",
+    "name_ms": "Pengecualian duti setem pembelian rumah kediaman pertama",
+    "summary": "Malaysian citizens buying their first home with a market value up to RM500,000 pay no stamp duty on the transfer (MOT) or the loan agreement, for SPAs signed from 1 Jan 2021 to 31 Dec 2027.",
+    "topic": "home",
+    "kind": "exemption",
+    "audience": [
+      "homeowner"
+    ],
+    "cap_rm": null,
+    "cap_basis": "none",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "other",
+    "deadline_note": "The sale and purchase agreement must be executed by 31 December 2027. Apply when the instruments are stamped.",
+    "who": "Malaysian citizen (or citizen co-purchaser) who has never owned any residential property, including one inherited or received as a gift, alone or jointly. One unit only, market value not more than RM500,000.",
+    "law": {
+      "ref": "Stamp Duty (Exemption) Order 2021 [P.U.(A) 53/2021] and (No. 2) Order 2021 [P.U.(A) 54/2021], as amended by P.U.(A) 448/2025 and P.U.(A) 449/2025",
+      "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputp/pua_20210210_PUA53.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputp/pua_20210210_PUA53.pdf",
+        "title": "Stamp Duty (Exemption) Order 2021 [P.U.(A) 53/2021], para 2(1)",
+        "quote": "The Minister exempts all instrument of transfer for the purchase of only one unit of residential property the value of which is not more than five hundred thousand ringgit (RM500,000.00) executed by an individual from stamp duty if— (a) the sale and purchase agreement for the purchase of the residential property is executed on or after 1 January 2021 but not later than 31 December 2025; and (b) the individual has never owned any residential property including a residential property which is obtained by way of inheritance or gift, which is held either individually or jointly.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputp/3267964/PUA448_2025.pdf",
+        "title": "Stamp Duty (Exemption) 2021 (Amendment) Order 2025 [P.U.(A) 448/2025], para 2",
+        "quote": "The Stamp Duty (Exemption) Order 2021 [P.U. (A) 53/2021] is amended in subsubparagraph 2(1)(a) by substituting for the words “31 December 2025” the words “31 December 2027”.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputp/3268816/P.U.%20%28A%29%20449_2025.pdf",
+        "title": "Stamp Duty (Exemption) (No. 2) 2021 (Amendment) Order 2025 [P.U.(A) 449/2025], para 2",
+        "quote": "The Stamp Duty (Exemption) (No. 2) Order 2021 [P.U. (A) 54/2021] is amended in subsubparagraph 2(2)(a) by substituting for the words “31 December 2025” the words “31 December 2027”.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://belanjawan.mof.gov.my/pdf/belanjawan2026/ucapan/tax-measures.pdf",
+        "title": "Budget 2026 tax measures, Appendix 15",
+        "quote": "it is proposed 100% stamp duty exemption on instruments of transfer and loan agreements for the purchase of first residential home priced up to RM500,000 be extended for 2 years. Effective Date For sale and purchase agreements executed from 1 January 2026 to 31 December 2027.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Confirm you have never owned a residential property, alone or jointly, including by inheritance or gift.",
+      "Sign a statutory declaration confirming this.",
+      "Ask your lawyer to apply for the exemption on both the transfer and the loan agreement when stamping through LHDN's STAMPS system."
+    ],
+    "need": [
+      "Statutory declaration of first-home status",
+      "Sale and purchase agreement",
+      "Valuation showing market value up to RM500,000"
+    ],
+    "watch_out": [
+      "The RM500,000 test uses market value, not just the SPA price.",
+      "Any earlier residential ownership, even an inherited share, disqualifies you.",
+      "This is a stamp duty exemption, not an income tax relief; it is separate from the first-home loan interest relief."
+    ],
+    "efiling_field": null,
+    "ya2027": "Budget 2027 proposes, for SPAs executed from 1 January 2027 to 31 December 2030, keeping 100% exemption up to RM500,000 and adding homes up to RM750,000 with 100% exemption on the first RM500,000 and 50% on the balance (Budget 2027 tax measures, Appendix 16, https://belanjawan.mof.gov.my/pdf/belanjawan2027/ucapan/tax-measures.pdf). This is a proposal until the Finance Bill is passed and gazetted.",
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "donation-government",
+    "name_en": "Gift of money to the Government, a State Government or a local authority",
+    "name_ms": "Hadiah wang kepada Kerajaan / Kerajaan Negeri / pihak berkuasa tempatan",
+    "summary": "Cash gifts to the Federal Government, a State Government or a local authority are deductible in full from aggregate income, with no 10% cap.",
+    "topic": "giving-religion",
+    "kind": "deduction",
+    "audience": [
+      "donor"
+    ],
+    "cap_rm": null,
+    "cap_basis": "none",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "dec-31",
+    "deadline_note": "Gifts made between 1 Jan and 31 Dec 2026 count for YA 2026.",
+    "who": "Any individual who gives money directly to the Government, a State Government or a local authority and holds an official receipt.",
+    "law": {
+      "ref": "ITA 1967 s.44(6)",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+        "title": "LHDN Public Ruling No. 5/2026, para 5.2.1",
+        "quote": "The amount allowed as a deduction is equivalent to the amount of gift of money made to the Government, a State Government, or a local authority with no restrictions.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://ef.hasil.gov.my/eBE2026/Pdf/Nota_BE_e.pdf",
+        "title": "LHDN Explanatory Notes, Form BE 2025, Part F",
+        "quote": "Gift of money to the Government / State Government / local authority Subsection 44(6) of ITA 1967.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Give by traceable means and get an official government receipt.",
+      "Enter the amount in Part F."
+    ],
+    "need": [
+      "Official receipt from the government body"
+    ],
+    "watch_out": [
+      "Gifts to a government-linked foundation or fund are not 'the Government'; those need s.44(6) approval and fall under the 10% cap."
+    ],
+    "efiling_field": "Form BE 2025 Part F (Donations / gifts / contributions), total carried to item B9 (YA 2026 form not yet released)",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "donation-approved-institution",
+    "name_en": "Gift of money to an approved institution, organisation or fund",
+    "name_ms": "Hadiah wang kepada institusi / organisasi / tabung yang diluluskan",
+    "summary": "Cash gifts to charities, organisations or funds approved by the Director General of Inland Revenue are deductible up to 10% of your aggregate income.",
+    "topic": "giving-religion",
+    "kind": "deduction",
+    "audience": [
+      "donor"
+    ],
+    "cap_rm": null,
+    "cap_basis": "percent-of-aggregate-income",
+    "rebate_rm": null,
+    "shares_limit_with": "gifts-10pct-aggregate",
+    "sub_limit_of": null,
+    "deadline": "dec-31",
+    "deadline_note": "Gifts made between 1 Jan and 31 Dec 2026 count for YA 2026.",
+    "who": "Any individual giving money (not goods) to an institution, organisation or fund approved under s.44(6). Check the approved list on hasil.gov.my.",
+    "law": {
+      "ref": "ITA 1967 s.44(6) and proviso",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967 (Act 53), s.44(6) proviso",
+        "quote": "Provided that the amount to be deducted from the aggregate income for the relevant year in respect of any gift of money made to any institution, organization or fund approved for the purposes of this section by the Director General shall not exceed ten per cent of the aggregate income of that person in the relevant year.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+        "title": "LHDN Public Ruling No. 5/2026, para 5.2.1",
+        "quote": "Gift of money made to any approved institution, organization, or fund approved by the DGIR is also allowed as a deduction but restricted to 10% of the aggregate income of an individual.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Check the recipient is on LHDN's approved list.",
+      "Get an official receipt carrying the approval reference number.",
+      "Enter the amount in Part F; the 10% limit is applied to the total."
+    ],
+    "need": [
+      "Official receipt showing the LHDN approval reference"
+    ],
+    "watch_out": [
+      "Gifts to approved institutions (s.44(6)), approved sports activities (s.44(11B)), national interest projects (s.44(11C)) and wakaf/endowment (s.44(11D)) share a single 10%-of-aggregate-income ceiling.",
+      "Gifts in kind do not qualify under s.44(6).",
+      "A receipt without an approval reference may be rejected."
+    ],
+    "efiling_field": "Form BE 2025 Part F (Donations / gifts / contributions), total carried to item B9 (YA 2026 form not yet released)",
+    "ya2027": "Budget 2027 proposes widening what school TSUWAS funds (approved under s.44(6)) can spend on from YA 2027; donor treatment stays at up to 10% of aggregate income (Budget 2027 tax measures, Appendix 10: 'Individual donors or companies making contributions in cash to TSUWAS are eligible for a tax deduction limited to 10% of aggregate income.' https://belanjawan.mof.gov.my/pdf/belanjawan2027/ucapan/tax-measures.pdf). This is a proposal until the Finance Bill is passed and gazetted.",
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "donation-sports-activity",
+    "name_en": "Gift of money for an approved sports activity",
+    "name_ms": "Hadiah wang bagi aktiviti sukan yang diluluskan oleh Menteri Kewangan",
+    "summary": "Cash gifts for a sports activity approved by the Minister of Finance are deductible, within the shared 10%-of-aggregate-income ceiling.",
+    "topic": "giving-religion",
+    "kind": "deduction",
+    "audience": [
+      "donor"
+    ],
+    "cap_rm": null,
+    "cap_basis": "percent-of-aggregate-income",
+    "rebate_rm": null,
+    "shares_limit_with": "gifts-10pct-aggregate",
+    "sub_limit_of": null,
+    "deadline": "dec-31",
+    "deadline_note": "Gifts made between 1 Jan and 31 Dec 2026 count for YA 2026.",
+    "who": "Any individual giving money for a sports activity approved by the Minister of Finance.",
+    "law": {
+      "ref": "ITA 1967 s.44(11B)",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967 (Act 53), s.44(11B) proviso",
+        "quote": "Provided that the amount to be deducted pursuant to this subsection shall not exceed the difference between the amount of ten per cent of the aggregate income of that person in the relevant year and the total amount that has been deducted pursuant to the proviso to subsections (6), (11C) and (11D) for that relevant year.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+        "title": "LHDN Public Ruling No. 5/2026, para 5.2.7",
+        "quote": "The amount allowed as a deduction is equivalent to the amount of gift of money made for any sports activity approved by the Minister of Finance.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Ask the organiser for the Ministry of Finance approval letter.",
+      "Get an official receipt carrying the approval reference number.",
+      "Enter it in Part F."
+    ],
+    "need": [
+      "Receipt",
+      "Copy of the MOF approval"
+    ],
+    "watch_out": [
+      "Gifts to approved institutions (s.44(6)), approved sports activities (s.44(11B)), national interest projects (s.44(11C)) and wakaf/endowment (s.44(11D)) share a single 10%-of-aggregate-income ceiling."
+    ],
+    "efiling_field": "Form BE 2025 Part F (Donations / gifts / contributions), total carried to item B9 (YA 2026 form not yet released)",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "donation-national-interest-project",
+    "name_en": "Gift or contribution in kind for an approved project of national interest",
+    "name_ms": "Hadiah wang atau kos sumbangan barangan bagi projek kepentingan negara yang diluluskan",
+    "summary": "Cash or the cost of in-kind contributions to a project of national interest approved by the Minister of Finance are deductible, within the shared 10%-of-aggregate-income ceiling.",
+    "topic": "giving-religion",
+    "kind": "deduction",
+    "audience": [
+      "donor"
+    ],
+    "cap_rm": null,
+    "cap_basis": "percent-of-aggregate-income",
+    "rebate_rm": null,
+    "shares_limit_with": "gifts-10pct-aggregate",
+    "sub_limit_of": null,
+    "deadline": "dec-31",
+    "deadline_note": "Gifts made between 1 Jan and 31 Dec 2026 count for YA 2026.",
+    "who": "Any individual contributing money or goods to a project of national interest approved by the Minister of Finance.",
+    "law": {
+      "ref": "ITA 1967 s.44(11C)",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+        "title": "LHDN Public Ruling No. 5/2026, para 5.2.8",
+        "quote": "The amount allowed as a deduction is equivalent to the amount of gift of money or cost of contribution in kind provided that the amount shall not exceed the difference between the amount of 10% of the aggregate income and the total amount that has been deducted pursuant to the proviso to subsections 44(6), 44(11B) and 44(11D) of the ITA.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://ef.hasil.gov.my/eBE2026/Pdf/Nota_BE_e.pdf",
+        "title": "LHDN Explanatory Notes, Form BE 2025, Part F",
+        "quote": "Gift of money or cost of contribution in kind for any project of national interest approved by the Minister of Finance",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Confirm the project has MOF approval.",
+      "Keep a receipt or acknowledgement stating the cash amount or the cost of goods given.",
+      "Enter it in Part F."
+    ],
+    "need": [
+      "Receipt or acknowledgement",
+      "Evidence of cost for in-kind contributions",
+      "Copy of MOF approval"
+    ],
+    "watch_out": [
+      "Gifts to approved institutions (s.44(6)), approved sports activities (s.44(11B)), national interest projects (s.44(11C)) and wakaf/endowment (s.44(11D)) share a single 10%-of-aggregate-income ceiling."
+    ],
+    "efiling_field": "Form BE 2025 Part F (Donations / gifts / contributions), total carried to item B9 (YA 2026 form not yet released)",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "wakaf-endowment-gift",
+    "name_en": "Wakaf or endowment gift",
+    "name_ms": "Hadiah wang dalam bentuk wakaf atau endowmen",
+    "summary": "Cash wakaf to an approved religious authority, its body or a permitted public university, or an endowment to a public university, is deductible within the shared 10%-of-aggregate-income ceiling.",
+    "topic": "giving-religion",
+    "kind": "deduction",
+    "audience": [
+      "donor",
+      "muslim"
+    ],
+    "cap_rm": null,
+    "cap_basis": "percent-of-aggregate-income",
+    "rebate_rm": null,
+    "shares_limit_with": "gifts-10pct-aggregate",
+    "sub_limit_of": null,
+    "deadline": "dec-31",
+    "deadline_note": "Gifts made between 1 Jan and 31 Dec 2026 count for YA 2026.",
+    "who": "Any individual giving money as wakaf or endowment to a recipient approved by the Director General under s.44(11D), for the recipient's founding objectives. 'Public university' means a university under Act 30 or UiTM.",
+    "law": {
+      "ref": "ITA 1967 s.44(11D) and (11E)",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+        "title": "LHDN Public Ruling No. 5/2026, para 5.2.9",
+        "quote": "(iii) the amount to be deducted shall not exceed the difference between the amount of 10% of the aggregate income and the total amount that has been deducted pursuant to the proviso to subsections 44(6), 44(11B), and 44(11C) of the ITA.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967 (Act 53), s.44(11D)",
+        "quote": "an amount equal to any gift of money in the form of— (a) wakaf made by him in the basis period for that year to any appropriate religious authority established under any written law, body established by that appropriate religious authority or public university allowed by that appropriate religious authority to receive wakaf; or ... (b) endowment made by him in the basis period for that year to a public university",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Confirm the recipient holds s.44(11D) approval.",
+      "Get an official receipt carrying the approval reference number.",
+      "Enter it in Part F."
+    ],
+    "need": [
+      "Official wakaf or endowment receipt"
+    ],
+    "watch_out": [
+      "Gifts to approved institutions (s.44(6)), approved sports activities (s.44(11B)), national interest projects (s.44(11C)) and wakaf/endowment (s.44(11D)) share a single 10%-of-aggregate-income ceiling.",
+      "Wakaf is a deduction from income, unlike zakat, which is a rebate off tax."
+    ],
+    "efiling_field": "Form BE 2025 Part F (Donations / gifts / contributions), total carried to item B9 (YA 2026 form not yet released)",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "gift-library-facilities",
+    "name_en": "Gift of money for public, school or university libraries",
+    "name_ms": "Hadiah wang bagi menyediakan kemudahan perpustakaan atau kepada perpustakaan",
+    "summary": "Cash gifts for library facilities open to the public, or to public, school or higher-education libraries, are deductible up to RM20,000.",
+    "topic": "giving-religion",
+    "kind": "deduction",
+    "audience": [
+      "donor"
+    ],
+    "cap_rm": 20000,
+    "cap_basis": "per individual",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "dec-31",
+    "deadline_note": "Gifts made between 1 Jan and 31 Dec 2026 count for YA 2026.",
+    "who": "Any individual giving money for these libraries, provided the same expense is not claimed as a business deduction under s.34(6)(g).",
+    "law": {
+      "ref": "ITA 1967 s.44(8)",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+        "title": "LHDN Public Ruling No. 5/2026, para 5.2.3",
+        "quote": "The amount allowed as a deduction is limited to a maximum amount of RM20,000 provided that a claim for the same expenses is not made under paragraph 34(6)(g) of the ITA in computing the adjusted income from a business source.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://ef.hasil.gov.my/eBE2026/Pdf/Nota_BE_e.pdf",
+        "title": "LHDN Explanatory Notes, Form BE 2025, Part F",
+        "quote": "Gift of money not exceeding RM20,000 for the provision of library facilities to public libraries and libraries of schools and institutions of higher education",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Get a receipt from the library or institution.",
+      "Enter it in Part F."
+    ],
+    "need": [
+      "Receipt"
+    ],
+    "watch_out": [
+      "Not inside the 10% ceiling, but capped at RM20,000.",
+      "Do not also claim it as a business expense."
+    ],
+    "efiling_field": "Form BE 2025 Part F (Donations / gifts / contributions), total carried to item B9 (YA 2026 form not yet released)",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "gift-medical-equipment",
+    "name_en": "Gift of money or medical equipment to an approved healthcare facility",
+    "name_ms": "Hadiah wang / kos / nilai peralatan perubatan kepada kemudahan kesihatan yang diluluskan",
+    "summary": "Cash or medical equipment (cost or value certified by the Ministry of Health) given to a healthcare facility approved by the Ministry of Health is deductible up to RM20,000.",
+    "topic": "giving-religion",
+    "kind": "deduction",
+    "audience": [
+      "donor"
+    ],
+    "cap_rm": 20000,
+    "cap_basis": "per individual",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "dec-31",
+    "deadline_note": "Gifts made between 1 Jan and 31 Dec 2026 count for YA 2026.",
+    "who": "Any individual giving to a healthcare facility approved by the Ministry of Health.",
+    "law": {
+      "ref": "ITA 1967 s.44(10)",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+        "title": "LHDN Public Ruling No. 5/2026, para 5.2.5",
+        "quote": "The amount allowed as a deduction is equivalent to the amount of gift of money or the cost or value (as certified by the Ministry of Health) of any gift of medical equipment which is limited to a maximum amount of RM20,000.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Confirm the facility is MOH-approved.",
+      "For equipment, get the MOH certification of value.",
+      "Enter it in Part F."
+    ],
+    "need": [
+      "Receipt",
+      "MOH certification of the equipment's cost or value"
+    ],
+    "watch_out": [
+      "Capped at RM20,000; not inside the 10% ceiling."
+    ],
+    "efiling_field": "Form BE 2025 Part F (Donations / gifts / contributions), total carried to item B9 (YA 2026 form not yet released)",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "gift-disabled-public-facilities",
+    "name_en": "Gift for public facilities for disabled persons",
+    "name_ms": "Hadiah wang atau sumbangan barangan bagi kemudahan awam untuk faedah orang kurang upaya",
+    "summary": "Cash or in-kind contributions for facilities in public places for disabled persons are deductible in full; in-kind value is set by the local authority.",
+    "topic": "giving-religion",
+    "kind": "deduction",
+    "audience": [
+      "donor"
+    ],
+    "cap_rm": null,
+    "cap_basis": "none",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "dec-31",
+    "deadline_note": "Gifts made between 1 Jan and 31 Dec 2026 count for YA 2026.",
+    "who": "Any individual contributing to facilities in public places for disabled persons.",
+    "law": {
+      "ref": "ITA 1967 s.44(9)",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+        "title": "LHDN Public Ruling No. 5/2026, para 5.2.4",
+        "quote": "The amount allowed as a deduction is equivalent to the amount of gift of money or contribution in kind (the value of which is determined by the relevant local authority).",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Get a receipt, and for in-kind gifts the local authority's valuation.",
+      "Enter it in Part F."
+    ],
+    "need": [
+      "Receipt",
+      "Local authority valuation for in-kind contributions"
+    ],
+    "watch_out": [
+      "The facility must be in a public place."
+    ],
+    "efiling_field": "Form BE 2025 Part F (Donations / gifts / contributions), total carried to item B9 (YA 2026 form not yet released)",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "gift-artefacts-manuscripts-paintings",
+    "name_en": "Gift of artefacts, manuscripts or paintings",
+    "name_ms": "Hadiah artifak / manuskrip / lukisan kepada Kerajaan atau Balai Seni",
+    "summary": "Artefacts, manuscripts or paintings given to the Government or a State Government, or paintings given to the National Art Gallery or a state art gallery, are deductible at the value set by the relevant museum, archive or gallery.",
+    "topic": "giving-religion",
+    "kind": "deduction",
+    "audience": [
+      "donor"
+    ],
+    "cap_rm": null,
+    "cap_basis": "none",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "dec-31",
+    "deadline_note": "Gifts made between 1 Jan and 31 Dec 2026 count for YA 2026.",
+    "who": "Any individual giving such items to the Government, a State Government, the National Art Gallery or a state art gallery.",
+    "law": {
+      "ref": "ITA 1967 s.44(6A) and s.44(11)",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+        "title": "LHDN Public Ruling No. 5/2026, paras 5.2.2 and 5.2.6",
+        "quote": "The amount allowed as a deduction is equivalent to the value of the gift as determined by the Department of Museums Malaysia or the National Archives. ... The amount allowed as a deduction is equivalent to the value of the gift of painting as determined by the National Art Gallery or the respective state art galleries.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Arrange the gift with the museum, archive or gallery.",
+      "Obtain their written valuation.",
+      "Enter the value in Part F."
+    ],
+    "need": [
+      "Acknowledgement of the gift",
+      "Written valuation from the Department of Museums, National Archives or art gallery"
+    ],
+    "watch_out": [
+      "The deduction is the official valuation, not your purchase price."
+    ],
+    "efiling_field": "Form BE 2025 Part F (Donations / gifts / contributions), total carried to item B9 (YA 2026 form not yet released)",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "zakat-fitrah-rebate",
+    "name_en": "Zakat and fitrah rebate",
+    "name_ms": "Rebat zakat dan fitrah",
+    "summary": "Obligatory zakat, fitrah and other Islamic dues paid to a state religious authority come off your tax ringgit for ringgit, up to the tax charged; any excess is lost.",
+    "topic": "giving-religion",
+    "kind": "rebate",
+    "audience": [
+      "muslim"
+    ],
+    "cap_rm": null,
+    "cap_basis": "none",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "dec-31",
+    "deadline_note": "Zakat or fitrah must be paid in 2026 to count for YA 2026.",
+    "who": "Individual resident in 2026 who pays obligatory zakat, fitrah or other Islamic religious dues to an appropriate religious authority and holds its receipt. This covers zakat on salary, savings and other wealth; sole proprietors' business zakat is covered under zakat-business-individual-rebate.",
+    "law": {
+      "ref": "ITA 1967 s.6A(3) and s.6A(4)",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967 (Act 53), s.6A(3)-(4)",
+        "quote": "(3) A rebate shall be granted for a year of assessment for any zakat, fitrah or any other Islamic religious dues payment of which is obligatory and which are paid in the basis year for that year of assessment to, and evidenced by a receipt issued by, an appropriate religious authority established under any written law. ... (4) Where the total amount of the rebate under subsections (2), (2A) and (3) exceeds the income tax charged (before any such rebate) for any year of assessment, the excess shall not be paid to the individual or available as a credit to set off his tax liability for that year of assessment or any subsequent year.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://ef.hasil.gov.my/eBE2026/Pdf/Nota_BE_e.pdf",
+        "title": "LHDN Explanatory Notes, Form BE 2025, item B21",
+        "quote": "Zakat and fitrah Payment of obligatory zakat and fitrah in the basis year. Subsection 6A(3) of ITA 1967.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Pay zakat to your state zakat body (or through salary deduction) by 31 Dec 2026.",
+      "Keep the official receipt or the year-end statement.",
+      "Enter the total in the zakat and fitrah rebate field."
+    ],
+    "need": [
+      "Official receipt or annual statement from the state zakat body"
+    ],
+    "watch_out": [
+      "Any zakat above your tax charged is not refunded or carried forward.",
+      "Zakat deducted from salary (potongan gaji) already reduces your monthly PCB; enter the full year's zakat once, do not double count.",
+      "Sadaqah or voluntary donations are not zakat; they only qualify as a deduction if the recipient is s.44(6)-approved."
+    ],
+    "efiling_field": "Form BE 2025 item B21 (Total rebate): Zakat and fitrah (YA 2026 form not yet released)",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "departure-levy-umrah-rebate",
+    "name_en": "Departure levy rebate for umrah or religious pilgrimage",
+    "name_ms": "Rebat levi pelepasan bagi perjalanan umrah / ziarah agama lain",
+    "summary": "The departure levy you paid when flying out of Malaysia for umrah or another religious pilgrimage (not hajj) comes off your tax ringgit for ringgit, for at most two trips in a lifetime.",
+    "topic": "rebate",
+    "kind": "rebate",
+    "audience": [
+      "everyone"
+    ],
+    "cap_rm": null,
+    "cap_basis": "none",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "other",
+    "deadline_note": "Claim it for the year of assessment in which you travelled and paid the levy (2026 trips for YA 2026). Limited to two trips in a lifetime.",
+    "who": "Individual who leaves Malaysia by air for umrah or another religious pilgrimage and paid the departure levy for their own travel. Hajj trips do not qualify.",
+    "law": {
+      "ref": "ITA 1967 s.6A(2A), (2B) and (4)",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967 (Act 53), s.6A(2A)-(2B)",
+        "quote": "(2A) A rebate shall be granted for a year of assessment in respect of departure levy which is charged and levied under the Departure Levy Act 2019 [Act 813] on any person who leaves Malaysia by air for the purpose of performing umrah or other religious pilgrimage and shall be evidenced by the boarding pass and— (a) in the case of umrah, a copy of the visa issued by the embassy of the Kingdom of Saudi Arabia; ... (2B) For the purpose of subsection (2A), the rebate— (a) shall be granted for not more than two times in respect of the departure levy paid for the purpose of performing umrah or other religious pilgrimage; and (b) shall not be granted in respect of the departure levy paid for the purpose of performing hajj.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://ef.hasil.gov.my/eBE2026/Pdf/Nota_BE_e.pdf",
+        "title": "LHDN Explanatory Notes, Form BE 2025, item B21",
+        "quote": "The rebate granted is equivalent to the amount of departure levy paid but the claim is limited to two (2) trips in a lifetime.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Keep your boarding pass and either the Saudi umrah visa or, for other pilgrimages, written verification from a religious body recognised by the inter-religious harmony committee.",
+      "Find the departure levy amount on your air ticket.",
+      "Enter it in the departure levy rebate field."
+    ],
+    "need": [
+      "Boarding pass",
+      "Umrah visa copy, or written verification from a recognised religious body",
+      "Ticket showing the departure levy"
+    ],
+    "watch_out": [
+      "Only the levy on your own travel that you paid yourself; not levies you paid for family members.",
+      "Hajj does not qualify.",
+      "The rebate cannot exceed your tax charged; the excess is lost (s.6A(4))."
+    ],
+    "efiling_field": "Form BE 2025 item B21 (Total rebate): Departure levy for umrah / religious travel (YA 2026 form not yet released)",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "individual-rebate-400",
+    "name_en": "RM400 tax rebate for chargeable income up to RM35,000",
+    "name_ms": "Rebat individu RM400",
+    "summary": "If your chargeable income is RM35,000 or less, RM400 comes off your tax.",
+    "topic": "rebate",
+    "kind": "rebate",
+    "audience": [
+      "everyone"
+    ],
+    "cap_rm": null,
+    "cap_basis": "per individual",
+    "rebate_rm": 400,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "filing",
+    "deadline_note": "Nothing to spend. Applied when you file Form BE (by 30 April 2027) or Form B (by 30 June 2027) for YA 2026.",
+    "who": "Resident individual who gets the RM9,000 self relief and whose chargeable income for YA 2026 is not more than RM35,000.",
+    "law": {
+      "ref": "ITA 1967 s.6A(2)(a)",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967 (Act 53), s.6A(2)(a)",
+        "quote": "(a) four hundred ringgit in the case of an individual who has been allowed a deduction under paragraph 46(1)(a) for that year of assessment where his chargeable income for that year of assessment does not exceed thirty-five thousand ringgit;",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://ef.hasil.gov.my/eBE2026/Pdf/Nota_BE_e.pdf",
+        "title": "LHDN Explanatory Notes, Form BE 2025, item B21",
+        "quote": "Self A rebate of RM400 is granted to an individual whose chargeable income does not exceed RM35,000. Paragraph 6A(2)(a) of ITA 1967.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "File your return; e-Filing applies the rebate automatically when chargeable income is RM35,000 or less."
+    ],
+    "need": [
+      "Nothing beyond your normal filing records"
+    ],
+    "watch_out": [
+      "It cannot create a refund: if your tax is below RM400, the unused part is lost (s.6A(4)).",
+      "RM35,000 is chargeable income (after reliefs), not gross income."
+    ],
+    "efiling_field": "Form BE 2025 item B21 (Total rebate): Self (YA 2026 form not yet released)",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "spouse-rebate-400",
+    "name_en": "RM400 spouse rebate for chargeable income up to RM35,000",
+    "name_ms": "Rebat suami / isteri RM400",
+    "summary": "If you claim spouse relief and your chargeable income is RM35,000 or less, a further RM400 comes off your tax.",
+    "topic": "rebate",
+    "kind": "rebate",
+    "audience": [
+      "married"
+    ],
+    "cap_rm": null,
+    "cap_basis": "per individual",
+    "rebate_rm": 400,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "filing",
+    "deadline_note": "Nothing to spend. Applied when you file for YA 2026.",
+    "who": "Resident individual allowed the spouse deduction (s.47 for a husband claiming for a wife, s.45A for a wife claiming for a husband) whose chargeable income for YA 2026 is not more than RM35,000.",
+    "law": {
+      "ref": "ITA 1967 s.6A(2)(b) and (c)",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967 (Act 53), s.6A(2)(b)-(c)",
+        "quote": "(b) four hundred ringgit in the case of an individual who has been allowed a deduction under subsection 47(1) or (2) for that year of assessment where his chargeable income for that year of assessment does not exceed thirty-five thousand ringgit; (c) four hundred ringgit in the case of a wife who has been allowed a deduction under section 45A for that year of assessment where her chargeable income for that year of assessment does not exceed thirty-five thousand ringgit:",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://ef.hasil.gov.my/eBE2026/Pdf/Nota_BE_e.pdf",
+        "title": "LHDN Explanatory Notes, Form BE 2025, item B21",
+        "quote": "Husband and wife A rebate of RM400 is granted to an individual whose chargeable income does not exceed RM35,000 and where he / she has been allowed a deduction of RM4,000 for the spouse.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Claim spouse relief when you file.",
+      "e-Filing applies the rebate when your chargeable income is RM35,000 or less."
+    ],
+    "need": [
+      "Marriage certificate",
+      "Evidence your spouse has no or low income, as required for spouse relief"
+    ],
+    "watch_out": [
+      "Only available if you actually get the spouse relief (see spouse-relief).",
+      "Together with the self rebate this is RM800, but rebates cannot exceed the tax charged."
+    ],
+    "efiling_field": "Form BE 2025 item B21 (Total rebate): Husband and wife (YA 2026 form not yet released)",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": []
+  }
+]

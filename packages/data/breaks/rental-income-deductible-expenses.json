@@ -5,6 +5,9 @@
   "summary": "If you let a property without providing comprehensive maintenance services, rent is non-business income and you can deduct assessment, quit rent, loan interest, fire insurance, rent collection and renewal costs, and ordinary repairs.",
   "topic": "investing",
   "kind": "deduction",
+  "audience": [
+    "landlord"
+  ],
   "cap_rm": null,
   "cap_basis": "none",
   "rebate_rm": null,
@@ -35,6 +38,18 @@
       "title": "LHDN Public Ruling No. 12/2018, para 8.4.1",
       "quote": "if the period the real property is not rented out occurs after it has been let out and it is clear that it is ready to be let out, then expenses during that period are allowable",
       "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/PR_12_2018.pdf",
+      "title": "LHDN Public Ruling No. 12/2018, para 12 and para 14",
+      "quote": "If the letting of a furnished real property is treated as non-business source, cost of replacing furnishings such as furniture and air conditioner can be claimed as a deduction from gross income from that letting. ... This PR replaces the PR No. 4/2011 dated 10 March 2011.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/en/perundangan/ketetapan-umum/",
+      "title": "LHDN Public Rulings list (latest letting ruling; no later edition listed)",
+      "quote": "No. 12/2018 Income From Letting Of Real Property. 19.12.2018",
+      "accessed": "2026-12-07"
     }
   ],
   "steps": [
@@ -53,13 +68,11 @@
   "watch_out": [
     "Costs to get the first tenant (agent commission, stamp duty, legal fees, ads) are not deductible.",
     "Renovations and upgrades are capital, not repairs.",
-    "No capital allowances on furniture for s.4(d) letting; allowances apply only when letting is a business (PR 12/2018 para 10.1)."
+    "No capital allowances on furniture for s.4(d) letting; allowances apply only when letting is a business (PR 12/2018 para 10.1).",
+    "Replacing furniture or air conditioners in a furnished non-business letting is deductible (PR 12/2018 para 12)."
   ],
   "efiling_field": "Form BE/B: Rents from sources in Malaysia (item B9 on Form B YA 2025)",
   "ya2027": null,
   "confidence": "high",
-  "open_questions": [
-    "PR 12/2018 is the 2018 edition; a newer edition was not found.",
-    "Treatment of furniture replacement for s.4(d) letting not confirmed in the primary text read."
-  ]
+  "open_questions": []
 }

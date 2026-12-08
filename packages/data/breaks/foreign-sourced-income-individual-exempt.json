@@ -5,6 +5,9 @@
   "summary": "Foreign-sourced income a resident individual brings into Malaysia is exempt from 1 Jan 2022 to 31 Dec 2036, except income of partnership businesses.",
   "topic": "investing",
   "kind": "exemption",
+  "audience": [
+    "investor"
+  ],
   "cap_rm": null,
   "cap_basis": "none",
   "rebate_rm": null,

@@ -1,0 +1,52 @@
+{
+  "slug": "scholarship-exempt",
+  "name_en": "Scholarships and study grants",
+  "name_ms": "Biasiswa",
+  "summary": "Scholarships, study grants and similar allowances are tax-free, whether or not they come from your employer, and do not count as a child's income for child relief.",
+  "topic": "exemption",
+  "kind": "exemption",
+  "audience": [
+    "student",
+    "parent"
+  ],
+  "cap_rm": null,
+  "cap_basis": "none",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "other",
+  "deadline_note": "No action by 31 December.",
+  "who": "Any individual receiving a scholarship or similar grant or allowance.",
+  "law": {
+    "ref": "ITA 1967 Schedule 6 para 24",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967 (online version as at 1 January 2026), Schedule 6 para 24",
+      "quote": "Any sums paid by way or in the nature of a scholarship or other similar grant or allowance to an individual, whether or not in connection with an employment of that individual.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://ef.hasil.gov.my/eBE2026/Pdf/Nota_BE_e.pdf",
+      "title": "LHDN Explanatory Notes Form BE YA 2025, Section G, child relief",
+      "quote": "However, the following receipts are not treated as income of a child: • Amount received as scholarship, grant or allowance of a similar nature (paragraph 24 Schedule 6 of ITA 1967)",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Do not declare scholarship receipts.",
+    "When claiming child relief, ignore your child's scholarship when checking whether the child has their own income."
+  ],
+  "need": [
+    "Scholarship award letter"
+  ],
+  "watch_out": [
+    "Salary paid to you during study leave is employment income, not a scholarship."
+  ],
+  "efiling_field": null,
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": []
+}

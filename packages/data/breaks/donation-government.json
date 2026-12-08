@@ -1,0 +1,51 @@
+{
+  "slug": "donation-government",
+  "name_en": "Gift of money to the Government, a State Government or a local authority",
+  "name_ms": "Hadiah wang kepada Kerajaan / Kerajaan Negeri / pihak berkuasa tempatan",
+  "summary": "Cash gifts to the Federal Government, a State Government or a local authority are deductible in full from aggregate income, with no 10% cap.",
+  "topic": "giving-religion",
+  "kind": "deduction",
+  "audience": [
+    "donor"
+  ],
+  "cap_rm": null,
+  "cap_basis": "none",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "dec-31",
+  "deadline_note": "Gifts made between 1 Jan and 31 Dec 2026 count for YA 2026.",
+  "who": "Any individual who gives money directly to the Government, a State Government or a local authority and holds an official receipt.",
+  "law": {
+    "ref": "ITA 1967 s.44(6)",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+      "title": "LHDN Public Ruling No. 5/2026, para 5.2.1",
+      "quote": "The amount allowed as a deduction is equivalent to the amount of gift of money made to the Government, a State Government, or a local authority with no restrictions.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://ef.hasil.gov.my/eBE2026/Pdf/Nota_BE_e.pdf",
+      "title": "LHDN Explanatory Notes, Form BE 2025, Part F",
+      "quote": "Gift of money to the Government / State Government / local authority Subsection 44(6) of ITA 1967.",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Give by traceable means and get an official government receipt.",
+    "Enter the amount in Part F."
+  ],
+  "need": [
+    "Official receipt from the government body"
+  ],
+  "watch_out": [
+    "Gifts to a government-linked foundation or fund are not 'the Government'; those need s.44(6) approval and fall under the 10% cap."
+  ],
+  "efiling_field": "Form BE 2025 Part F (Donations / gifts / contributions), total carried to item B9 (YA 2026 form not yet released)",
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": []
+}

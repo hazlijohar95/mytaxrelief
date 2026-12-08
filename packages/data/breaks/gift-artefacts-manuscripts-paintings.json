@@ -1,0 +1,47 @@
+{
+  "slug": "gift-artefacts-manuscripts-paintings",
+  "name_en": "Gift of artefacts, manuscripts or paintings",
+  "name_ms": "Hadiah artifak / manuskrip / lukisan kepada Kerajaan atau Balai Seni",
+  "summary": "Artefacts, manuscripts or paintings given to the Government or a State Government, or paintings given to the National Art Gallery or a state art gallery, are deductible at the value set by the relevant museum, archive or gallery.",
+  "topic": "giving-religion",
+  "kind": "deduction",
+  "audience": [
+    "donor"
+  ],
+  "cap_rm": null,
+  "cap_basis": "none",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "dec-31",
+  "deadline_note": "Gifts made between 1 Jan and 31 Dec 2026 count for YA 2026.",
+  "who": "Any individual giving such items to the Government, a State Government, the National Art Gallery or a state art gallery.",
+  "law": {
+    "ref": "ITA 1967 s.44(6A) and s.44(11)",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+      "title": "LHDN Public Ruling No. 5/2026, paras 5.2.2 and 5.2.6",
+      "quote": "The amount allowed as a deduction is equivalent to the value of the gift as determined by the Department of Museums Malaysia or the National Archives. ... The amount allowed as a deduction is equivalent to the value of the gift of painting as determined by the National Art Gallery or the respective state art galleries.",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Arrange the gift with the museum, archive or gallery.",
+    "Obtain their written valuation.",
+    "Enter the value in Part F."
+  ],
+  "need": [
+    "Acknowledgement of the gift",
+    "Written valuation from the Department of Museums, National Archives or art gallery"
+  ],
+  "watch_out": [
+    "The deduction is the official valuation, not your purchase price."
+  ],
+  "efiling_field": "Form BE 2025 Part F (Donations / gifts / contributions), total carried to item B9 (YA 2026 form not yet released)",
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": []
+}

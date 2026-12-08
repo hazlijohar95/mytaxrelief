@@ -1,0 +1,60 @@
+{
+  "slug": "tax-refund-claim-time-limit",
+  "name_en": "Getting a refund of overpaid tax",
+  "name_ms": "Bayaran balik cukai terlebih bayar",
+  "summary": "If your PCB is more than your tax, filing your return counts as the refund claim; a refund claim must be made within five years after the end of the year of assessment.",
+  "topic": "filing",
+  "kind": "rule",
+  "audience": [
+    "everyone"
+  ],
+  "cap_rm": null,
+  "cap_basis": "none",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "filing",
+  "deadline_note": "For YA 2026, claim within five years after 31 Dec 2026.",
+  "who": "Anyone who paid more tax (by PCB or otherwise) than they owe.",
+  "law": {
+    "ref": "ITA 1967 s.111(1), (1A), (2)",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967 (online version as at 1 January 2026), s.111(1A)",
+      "quote": "Where a person has furnished a return in accordance with subsection 77(1) or section 77A to the Director General for a year of assessment and that person has paid tax in excess of the amount payable— (a) that return shall be deemed to be a notification under subsection (1); and (b) that person is deemed to have been notified of the excess amount on the day that return is furnished.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967 (online version as at 1 January 2026), s.111(2)",
+      "quote": "No claim for repayment under this section shall be valid unless it is made within five years after the end of the year of assessment to which the claim relates",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967 (online version as at 1 January 2026), s.111(4A)",
+      "quote": "Any amount of excess in respect of tax payable for a year of assessment which is to be refunded to a person under subsection (1) may be utilized by the Director General for the payment of any other amount of— (a) tax which is due and payable",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "File your return with all reliefs.",
+    "Fill in your bank account or DuitNow details in the bank section of the form.",
+    "Track the refund status on MyTax."
+  ],
+  "need": [
+    "Form EA",
+    "Bank account details"
+  ],
+  "watch_out": [
+    "LHDN can use your refund to settle other tax you owe.",
+    "If you disagree with the refund amount you have 30 days to appeal."
+  ],
+  "efiling_field": "Bank account / DuitNow details for refund (Form BE items D6 to D8 in the YA 2025 form). Form item numbers for YA 2026 are based on the YA 2025 Form BE and may change.",
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": []
+}

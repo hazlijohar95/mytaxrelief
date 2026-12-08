@@ -1,0 +1,54 @@
+{
+  "slug": "employer-loan-interest-subsidy-exempt",
+  "name_en": "Interest subsidy on housing, education or car loans",
+  "name_ms": "Subsidi faedah pinjaman perumahan, pendidikan atau kereta",
+  "summary": "Interest your employer subsidises on your housing, education or car loan is fully tax-free if your total loans are RM300,000 or less; above that only a proportion is exempt.",
+  "topic": "employee",
+  "kind": "exemption",
+  "audience": [
+    "employee"
+  ],
+  "cap_rm": null,
+  "cap_basis": "none",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "other",
+  "deadline_note": "No action by 31 December. The employer applies the exemption in payroll.",
+  "who": "Employees whose employer subsidises interest on a housing loan (any residential property), an education loan for the employee's own education, or a car loan (not a commercial vehicle). Does not apply to an employee who has control over the employer (controlling shareholder, partner or sole proprietor).",
+  "law": {
+    "ref": "Income Tax (Exemption) Order 2009 [P.U.(A) 152/2009]; Public Ruling 5/2019 para 7.3",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/PR_05_2019_2.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/spesifikasi-kaedah-pengiraan-berkomputer-pcb-2026.pdf",
+      "title": "LHDN Specification for MTD Calculations Using Computerized Calculation for 2026, list of tax exempt allowances",
+      "quote": "Subsidized interest for housing, education or car loan is fully exempted from tax if the total amount of loan taken in aggregate does not exceed RM300,000. If the total amount of loan exceeds RM300,000, the amount of subsidized interest to be exempted from tax is limited in accordance with the following formula",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/PR_05_2019_2.pdf",
+      "title": "LHDN Public Ruling 5/2019 Perquisites from Employment, para 7.3.1(c)",
+      "quote": "The exemption of subsidised interest on education loan is only in relation to education loan which is utilised for the employee’s own education.",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Get your employer's statement of the interest subsidy and the loan principal.",
+    "If total principal is over RM300,000, the exempt part is subsidy x (lower of balance outstanding or RM300,000) / total principal.",
+    "Declare the taxable remainder as a perquisite."
+  ],
+  "need": [
+    "Form EA",
+    "Loan statements showing principal and balance"
+  ],
+  "watch_out": [
+    "The RM300,000 test is on total principal across housing, education and car loans combined.",
+    "An education loan for your child does not qualify."
+  ],
+  "efiling_field": "Not declared on Form BE: the exempt amount is left out of employment income (Form EA Part F). Form item numbers for YA 2026 are based on the YA 2025 Form BE and may change.",
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": []
+}

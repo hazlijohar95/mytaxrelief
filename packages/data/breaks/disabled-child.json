@@ -5,6 +5,10 @@
   "summary": "RM8,000 for each unmarried disabled child you maintain, at any age and whether or not the child is studying.",
   "topic": "family",
   "kind": "relief",
+  "audience": [
+    "parent",
+    "disabled"
+  ],
   "cap_rm": 8000,
   "cap_basis": "per child",
   "rebate_rm": null,

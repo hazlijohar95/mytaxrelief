@@ -5,6 +5,10 @@
   "summary": "When an individual sells property, RM10,000 or 10% of the chargeable gain, whichever is higher, is exempt from RPGT on each disposal.",
   "topic": "investing",
   "kind": "exemption",
+  "audience": [
+    "homeowner",
+    "investor"
+  ],
   "cap_rm": null,
   "cap_basis": "none",
   "rebate_rm": null,

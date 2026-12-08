@@ -5,6 +5,10 @@
   "summary": "A further RM6,000 on top of the RM4,000 spouse relief if your husband or wife is a registered disabled person.",
   "topic": "family",
   "kind": "relief",
+  "audience": [
+    "married",
+    "disabled"
+  ],
   "cap_rm": 6000,
   "cap_basis": "per individual",
   "rebate_rm": null,
@@ -50,9 +54,7 @@
     "Older copies of the ITA (for example the text as at 21 May 2024) still show RM5,000; Finance Act 2024 raised it to RM6,000 from YA 2025."
   ],
   "efiling_field": "Form BE 2025 Part G item G15 (YA 2026 form not yet released)",
-  "ya2027": null,
+  "ya2027": "Budget 2027 proposes no change to this relief; its individual relief measures (Appendices 2-9) do not cover it (https://belanjawan.mof.gov.my/pdf/belanjawan2027/ucapan/tax-measures.pdf).",
   "confidence": "high",
-  "open_questions": [
-    "Budget 2027 tax measures (Appendices 1-9) propose no change to this relief for YA 2027."
-  ]
+  "open_questions": []
 }

@@ -1,0 +1,56 @@
+{
+  "slug": "fertility-treatment",
+  "name_en": "Fertility treatment for self or spouse",
+  "name_ms": "Rawatan kesuburan ke atas diri sendiri atau suami / isteri",
+  "summary": "Married couples can claim IUI, IVF and other fertility treatment, including consultation and medicines, inside the RM10,000 medical expenses limit.",
+  "topic": "health",
+  "kind": "relief",
+  "audience": [
+    "married"
+  ],
+  "cap_rm": 10000,
+  "cap_basis": "per individual",
+  "rebate_rm": null,
+  "shares_limit_with": "medical-10000",
+  "sub_limit_of": "medical-expenses-serious-disease",
+  "deadline": "dec-31",
+  "deadline_note": "Only treatment paid for in 2026 counts for YA 2026.",
+  "who": "A married resident individual who pays for fertility treatment for themselves or their spouse. Fertility treatment means intrauterine insemination (IUI), in vitro fertilisation (IVF) or any other fertility treatment, including consultation fees and medicines. The claim needs a receipt and certification from an MMC-registered doctor.",
+  "law": {
+    "ref": "ITA 1967 s.46(1)(g)(ii) and proviso (c)",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+      "title": "LHDN Public Ruling No. 5/2026, para 6.6.3",
+      "quote": "The claim for fertility treatment is only eligible for married individuals. “Fertility treatment” means Intrauterine Insemination (IUI) or In Vitro Fertilization (IVF) treatment or any other fertility treatment. Besides that, consultation fees and medicines are also part of the fertility treatment for the purpose of claiming this deduction.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+      "title": "LHDN Public Ruling No. 5/2026, Example 9",
+      "quote": "Fahim 10,000 10,000 (Restricted to) Anita 10,000 Not eligible Anita is not eligible to claim this deduction since the receipt was issued in her husband’s name even though Anita also incurred the expenses.",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Ask the fertility clinic to issue receipts in the name of the spouse who pays; if both pay, get separate receipts.",
+    "Get certification from the MMC-registered doctor that the treatment was given.",
+    "Claim the amount, within the RM10,000 medical expenses limit you share with serious disease, vaccination, dental and screening costs."
+  ],
+  "need": [
+    "Official receipts in the claimant's name",
+    "Doctor's certification of the fertility treatment",
+    "Marriage certificate"
+  ],
+  "watch_out": [
+    "A receipt in one spouse's name means only that spouse can claim, even if both paid (PR 5/2026 Example 9).",
+    "With separate receipts, each spouse assessed separately can claim up to RM10,000 (PR 5/2026 Example 10).",
+    "Unmarried individuals cannot claim."
+  ],
+  "efiling_field": "Form BE 2025 Part G item G6(ii) (YA 2026 form not yet released)",
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": []
+}

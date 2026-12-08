@@ -5,6 +5,9 @@
   "summary": "ICT equipment, computer software, custom software development fees, and heavy or general machinery bought from local manufacturers between 11 Oct 2025 and 31 Dec 2026 get 20% initial plus 40% annual allowance, so the cost is written off in two years.",
   "topic": "self-employed",
   "kind": "incentive",
+  "audience": [
+    "self-employed"
+  ],
   "cap_rm": null,
   "cap_basis": "none",
   "rebate_rm": null,
@@ -46,7 +49,7 @@
     "Standard ICT allowance (40% IA / 20% AA) remains available if this ACA does not apply."
   ],
   "efiling_field": "Working Sheet HK-1.2",
-  "ya2027": "Budget 2027 Appendix 28 proposes extending this ACA to qualifying expenditure incurred 1 Jan 2027 to 31 Dec 2030.",
+  "ya2027": "Budget 2027 Appendix 28 proposes extending this ACA to qualifying expenditure incurred 1 Jan 2027 to 31 Dec 2030. Status at 7 Dec 2026: a Budget proposal only; no gazetted rules extending it were found.",
   "confidence": "medium",
   "open_questions": [
     "Gazetted P.U.(A) for the Budget 2026 ACA was not found; the LHDN draft ACA Public Ruling lists rules only up to P.U.(A) 162/2026 and does not include it.",

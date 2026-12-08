@@ -1,0 +1,54 @@
+{
+  "slug": "zakat-fitrah-rebate",
+  "name_en": "Zakat and fitrah rebate",
+  "name_ms": "Rebat zakat dan fitrah",
+  "summary": "Obligatory zakat, fitrah and other Islamic dues paid to a state religious authority come off your tax ringgit for ringgit, up to the tax charged; any excess is lost.",
+  "topic": "giving-religion",
+  "kind": "rebate",
+  "audience": [
+    "muslim"
+  ],
+  "cap_rm": null,
+  "cap_basis": "none",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "dec-31",
+  "deadline_note": "Zakat or fitrah must be paid in 2026 to count for YA 2026.",
+  "who": "Individual resident in 2026 who pays obligatory zakat, fitrah or other Islamic religious dues to an appropriate religious authority and holds its receipt. This covers zakat on salary, savings and other wealth; sole proprietors' business zakat is covered under zakat-business-individual-rebate.",
+  "law": {
+    "ref": "ITA 1967 s.6A(3) and s.6A(4)",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967 (Act 53), s.6A(3)-(4)",
+      "quote": "(3) A rebate shall be granted for a year of assessment for any zakat, fitrah or any other Islamic religious dues payment of which is obligatory and which are paid in the basis year for that year of assessment to, and evidenced by a receipt issued by, an appropriate religious authority established under any written law. ... (4) Where the total amount of the rebate under subsections (2), (2A) and (3) exceeds the income tax charged (before any such rebate) for any year of assessment, the excess shall not be paid to the individual or available as a credit to set off his tax liability for that year of assessment or any subsequent year.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://ef.hasil.gov.my/eBE2026/Pdf/Nota_BE_e.pdf",
+      "title": "LHDN Explanatory Notes, Form BE 2025, item B21",
+      "quote": "Zakat and fitrah Payment of obligatory zakat and fitrah in the basis year. Subsection 6A(3) of ITA 1967.",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Pay zakat to your state zakat body (or through salary deduction) by 31 Dec 2026.",
+    "Keep the official receipt or the year-end statement.",
+    "Enter the total in the zakat and fitrah rebate field."
+  ],
+  "need": [
+    "Official receipt or annual statement from the state zakat body"
+  ],
+  "watch_out": [
+    "Any zakat above your tax charged is not refunded or carried forward.",
+    "Zakat deducted from salary (potongan gaji) already reduces your monthly PCB; enter the full year's zakat once, do not double count.",
+    "Sadaqah or voluntary donations are not zakat; they only qualify as a deduction if the recipient is s.44(6)-approved."
+  ],
+  "efiling_field": "Form BE 2025 item B21 (Total rebate): Zakat and fitrah (YA 2026 form not yet released)",
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": []
+}

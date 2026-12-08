@@ -1,0 +1,53 @@
+{
+  "slug": "dental-self-family",
+  "name_en": "Dental examination and treatment for self, spouse and child",
+  "name_ms": "Pemeriksaan dan rawatan pergigian ke atas diri sendiri, suami / isteri atau anak",
+  "summary": "Up to RM1,000 a year for dental check-ups and treatment for you, your spouse or child, inside the RM10,000 medical expenses limit.",
+  "topic": "health",
+  "kind": "relief",
+  "audience": [
+    "everyone"
+  ],
+  "cap_rm": 1000,
+  "cap_basis": "per individual",
+  "rebate_rm": null,
+  "shares_limit_with": "medical-10000",
+  "sub_limit_of": "medical-expenses-serious-disease",
+  "deadline": "dec-31",
+  "deadline_note": "Only dental work paid for in 2026 counts for YA 2026.",
+  "who": "A resident individual who pays for dental examination or treatment for themselves, their spouse or child. The claim needs a receipt and certification from a dentist registered with the Malaysian Dental Council.",
+  "law": {
+    "ref": "ITA 1967 s.46(1)(g)(iv) and proviso (a)(ii)",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967, updated text as at 1 January 2026, s.46(1)(g)(iv)",
+      "quote": "on himself, his wife or child for dental examination or treatment, or in the case of a wife on herself, her husband or child for dental examination or treatment, an amount limited to a maximum of one thousand ringgit",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+      "title": "LHDN Public Ruling No. 5/2026, para 6.6.6 and Example 13",
+      "quote": "For dental examination and treatment, claims must be proved by receipts and certificates issued by dental practitioners registered with the Malaysian Dental Council. ... Dental examination and treatment (children) 1,400 1,000 (Restricted to)",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Keep the dental clinic's receipt and ask for a certificate or statement of treatment from the dentist.",
+    "Claim up to RM1,000 for the family."
+  ],
+  "need": [
+    "Official receipt from the dental clinic",
+    "Dentist's certification (MDC-registered)"
+  ],
+  "watch_out": [
+    "The RM1,000 is for the whole family, not per person.",
+    "Parents' dental treatment goes under the RM8,000 parent relief (parent-medical)."
+  ],
+  "efiling_field": "Form BE 2025 Part G item G6(iv) (YA 2026 form not yet released)",
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": []
+}

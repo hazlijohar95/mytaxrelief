@@ -12,6 +12,7 @@ function entry(over: Partial<Break>): Break {
     summary: "s",
     topic: "lifestyle",
     kind: "relief",
+    audience: ["everyone"],
     cap_rm: 1000,
     cap_basis: "per individual",
     rebate_rm: null,

@@ -5,6 +5,10 @@
   "summary": "A further RM8,000 on top of the RM8,000 disabled child relief (RM16,000 in total) for an unmarried disabled child over 18 in diploma-or-higher study in Malaysia or degree-or-higher study overseas.",
   "topic": "family",
   "kind": "relief",
+  "audience": [
+    "parent",
+    "disabled"
+  ],
   "cap_rm": 8000,
   "cap_basis": "per child",
   "rebate_rm": null,
@@ -35,6 +39,12 @@
       "title": "LHDN Tax Relief page, Year of Assessment 2025 table, item 16c (second row)",
       "quote": "Additional exemption of RM8,000 disable child age 18 years old and above, not married and pursuing diplomas or above qualification in Malaysia @ bachelor degree or above outside Malaysia in program and in Higher Education Institute that is accredited by related Government authorities | 8,000",
       "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://ef.hasil.gov.my/eBE2026/Pdf/Nota_BE_e.pdf",
+      "title": "LHDN Explanatory Notes, Form BE Year of Assessment 2025, item G16c(ii)",
+      "quote": "An additional relief of RM8,000 is allowed if the disabled child is unmarried, 18 years of age and above, and satisfies the following conditions: • receiving full-time instruction (excluding matriculation course / pre degree / A-Level) at a university, college or other similar educational establishment in Malaysia; or • serving under articles or indentures with a view to qualify in a trade or profession in Malaysia; or • receiving full-time instruction outside Malaysia in respect of a degree (including a degree at Master or Doctorate level) or the equivalent of a degree.",
+      "accessed": "2026-12-07"
     }
   ],
   "steps": [
@@ -48,12 +58,11 @@
   ],
   "watch_out": [
     "Overseas study must be degree level or above; overseas diplomas do not qualify.",
-    "Matriculation, foundation, pre-degree and A-Level do not qualify for the additional RM8,000."
+    "Matriculation, foundation, pre-degree and A-Level do not qualify for the additional RM8,000.",
+    "PR 5/2026 para 6.20.2(b) can be read as degree-only; the ITA s.48(3)(a) proviso applies the degree requirement only to study outside Malaysia, and the Form BE 2025 notes allow diploma or above in Malaysia."
   ],
   "efiling_field": "Form BE 2025 Part G item G16c(ii), with Working Sheet HK-17 (YA 2026 form not yet released)",
   "ya2027": null,
   "confidence": "high",
-  "open_questions": [
-    "PR 5/2026 para 6.20.2(b) describes the further RM8,000 as for study 'in or outside Malaysia (a degree including a degree at Master's or Doctorate level)', which reads as degree-only even in Malaysia. The ITA, Form BE notes and LHDN relief page allow diploma or above in Malaysia. This entry follows the ITA."
-  ]
+  "open_questions": []
 }

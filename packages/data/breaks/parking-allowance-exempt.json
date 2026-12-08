@@ -1,0 +1,58 @@
+{
+  "slug": "parking-allowance-exempt",
+  "name_en": "Parking allowance or parking paid by employer",
+  "name_ms": "Kadar atau elaun letak kereta (pengecualian)",
+  "summary": "Parking allowance, or parking your employer pays directly to the operator, is tax-free if the amount is reasonable.",
+  "topic": "employee",
+  "kind": "exemption",
+  "audience": [
+    "employee"
+  ],
+  "cap_rm": null,
+  "cap_basis": "none",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "other",
+  "deadline_note": "No action by 31 December. The employer applies the exemption in payroll.",
+  "who": "Employees receiving parking rate or parking allowance. Does not apply to an employee who has control over the employer (controlling shareholder, partner or sole proprietor).",
+  "law": {
+    "ref": "Income Tax (Exemption) Order 2009 [P.U.(A) 152/2009]; Public Ruling 5/2019 para 7.2.2",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/PR_05_2019_2.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/PR_05_2019_2.pdf",
+      "title": "LHDN Public Ruling 5/2019 Perquisites from Employment, para 7.2.2",
+      "quote": "Parking rate or parking allowance received by an employee is exempted from tax. This exemption includes parking rate paid by the employer directly to the parking operator.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/PR_05_2019_2.pdf",
+      "title": "LHDN Public Ruling 5/2019 Perquisites from Employment, para 7.2.2(b)",
+      "quote": "The amount of parking rate or parking allowance provided by the employer to his employee has to be reasonable and not excessive.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/spesifikasi-kaedah-pengiraan-berkomputer-pcb-2026.pdf",
+      "title": "LHDN Specification for MTD Calculations Using Computerized Calculation for 2026, list of tax exempt allowances",
+      "quote": "Parking rate and parking allowance. This includes parking rate paid by the employer directly to the parking operator.",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Check Form EA Part F shows the parking amount as exempt.",
+    "Leave it out of your employment income."
+  ],
+  "need": [
+    "Form EA"
+  ],
+  "watch_out": [
+    "There is no fixed ringgit limit, but an excessive amount can be taxed.",
+    "A general car allowance labelled for other purposes is not parking allowance."
+  ],
+  "efiling_field": "Not declared on Form BE: the exempt amount is left out of employment income (Form EA Part F). Form item numbers for YA 2026 are based on the YA 2025 Form BE and may change.",
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": []
+}

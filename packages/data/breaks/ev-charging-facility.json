@@ -1,0 +1,51 @@
+{
+  "slug": "ev-charging-facility",
+  "name_en": "EV charging equipment, installation, rental or subscription",
+  "name_ms": "Pemasangan, sewaan, pembelian termasuk sewa-beli peralatan atau langganan kemudahan pengecasan kenderaan elektrik",
+  "summary": "Installing, buying (including hire purchase) or renting an EV charger, or paying for a charging subscription, for your own non-business vehicle counts toward the RM2,500 cap, for YA 2023 to 2027.",
+  "topic": "lifestyle",
+  "kind": "relief",
+  "audience": [
+    "everyone"
+  ],
+  "cap_rm": 2500,
+  "cap_basis": "per individual",
+  "rebate_rm": null,
+  "shares_limit_with": "green-home-2500",
+  "sub_limit_of": "ev-charging-composting-cctv-relief",
+  "deadline": "dec-31",
+  "deadline_note": "Payments made in 2026.",
+  "who": "Resident individual, for household or own-vehicle use, not for business. The receipt must be in the claimant's name. The vehicle must be the claimant's own.",
+  "law": {
+    "ref": "ITA 1967 s.46(1)(v)(i)",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967 (Act 53), s.46(1)(v)(i)",
+      "quote": "(i) for the payment of installation, rental, purchase including hire-purchase of equipment or subscription for the use of electric vehicle charging facility for his own vehicle and not being used for the purposes of his own business for each basis year for the years of assessment 2023, 2024, 2025, 2026 and 2027;",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967 (Act 53), s.46(1A)",
+      "quote": "(b) the deduction under subparagraph (1)(v)(ii) shall be claimed once either in the year of assessment 2025, 2026 or 2027; (c) the deduction under subparagraphs (1)(v)(iii) and (iv) shall be claimed once either in the year of assessment 2026 or 2027; and (d) the total amount of deduction under this paragraph is subject to a maximum amount of two thousand five hundred ringgit.",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Keep the charger invoice, installation bill or charging subscription receipts for 2026.",
+    "Add them to the EV/composter/CCTV total."
+  ],
+  "need": [
+    "Receipts in your own name"
+  ],
+  "watch_out": [
+    "Pay-per-use public charging without a subscription is not clearly covered; the law lists installation, rental, purchase and subscription."
+  ],
+  "efiling_field": "Form BE 2025 Part G item G21(i) (YA 2026 form not yet released)",
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": []
+}

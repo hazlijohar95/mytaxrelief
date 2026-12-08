@@ -5,6 +5,9 @@
   "summary": "Every resident individual assessed in their own name gets an automatic RM9,000 relief.",
   "topic": "family",
   "kind": "relief",
+  "audience": [
+    "everyone"
+  ],
   "cap_rm": 9000,
   "cap_basis": "per individual",
   "rebate_rm": null,
@@ -35,6 +38,18 @@
       "title": "LHDN Explanatory Notes, Form BE Year of Assessment 2025, item G1",
       "quote": "Relief of RM9,000 for an individual in respect of himself and his dependent relatives is granted automatically.",
       "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr&lang=en",
+      "title": "Parliament of Malaysia, Dewan Rakyat bills list, D.R.28/2026 Finance Bill 2026 (quote re-assembled from table cells)",
+      "quote": "D.R.28/2026 2026 Finance Bill 2026 Passed ... First Reading Date : 16/11/2026 Second Reading Date : 30/11/2026 ... Passed At : 30/11/2026 Presented by : YB Tuan Liew Chin Tong (Timbalan Menteri Kewangan)",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.thestar.com.my/news/nation/2026/11/16/finance-bill-proposes-higher-personal-tax-relief-lower-rates-for-small-businesses",
+      "title": "The Star, 16 Nov 2026, 'Finance Bill proposes higher personal tax relief' (secondary; bill content)",
+      "quote": "The Bill seeks to amend five existing laws and proposes increasing individual tax relief under Section 46(1)(a) of the Income Tax Act 1967 from RM9,000 to RM12,000. Liew said the increase was provided for under Clause 6, which amends Section 46 of the Act.",
+      "accessed": "2026-12-07"
     }
   ],
   "steps": [
@@ -49,10 +64,7 @@
     "If you elect joint assessment in your spouse's name, you have no income assessed in your own name, so only your spouse claims this relief."
   ],
   "efiling_field": "Form BE 2025 Part G item G1 (granted automatically; YA 2026 form not yet released)",
-  "ya2027": "Budget 2027 proposes raising this relief from RM9,000 to RM12,000 from YA 2027 (Budget 2027 tax measures, Appendix 2: 'it is proposed that the individual income tax relief for individual and dependent relatives be increased from RM9,000 to RM12,000. Effective Date: From the year of assessment 2027.' https://belanjawan.mof.gov.my/pdf/belanjawan2027/ucapan/tax-measures.pdf). This is a proposal until the Finance Bill is passed and gazetted.",
+  "ya2027": "Budget 2027 proposes raising this relief from RM9,000 to RM12,000 from YA 2027 (Budget 2027 tax measures, Appendix 2: 'it is proposed that the individual income tax relief for individual and dependent relatives be increased from RM9,000 to RM12,000. Effective Date: From the year of assessment 2027.' https://belanjawan.mof.gov.my/pdf/belanjawan2027/ucapan/tax-measures.pdf). Status at 7 Dec 2026: the Finance Bill 2026 (D.R.28/2026) carrying this change was passed by the Dewan Rakyat on 30 Nov 2026 but has not yet been passed by the Dewan Negara or gazetted, so it is not yet law (parlimen.gov.my).",
   "confidence": "high",
-  "open_questions": [
-    "Form BE 2026 item number not confirmed (the YA 2026 form is not yet published); Form BE 2025 uses item G1.",
-    "Whether the Finance Bill carrying the Budget 2027 RM12,000 increase has been passed was not checked."
-  ]
+  "open_questions": []
 }

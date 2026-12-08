@@ -1,0 +1,62 @@
+{
+  "slug": "education-fees-self",
+  "name_en": "Education fees (self)",
+  "name_ms": "Yuran pengajian (Sendiri)",
+  "summary": "Up to RM7,000 for your own fees for a recognised Malaysian course in law, accounting, Islamic finance, technical, vocational, industrial, scientific or technology fields, any Masters or PhD, or (up to RM2,000) a DSD-recognised upskilling course.",
+  "topic": "education",
+  "kind": "relief",
+  "audience": [
+    "student"
+  ],
+  "cap_rm": 7000,
+  "cap_basis": "per individual",
+  "rebate_rm": null,
+  "shares_limit_with": "education-fees-7000",
+  "sub_limit_of": null,
+  "deadline": "dec-31",
+  "deadline_note": "Only fees paid in 2026 count for YA 2026.",
+  "who": "Resident individual paying fees for their own study at an institution or professional body in Malaysia recognised by the Government or approved by the Minister. Below Masters, the field must be law, accounting, Islamic finance (approved by BNM or SC), technical, vocational, industrial, scientific or technology. Masters and Doctorate: any field.",
+  "law": {
+    "ref": "ITA 1967 s.46(1)(f)",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967 (Act 53), s.46(1)(f)",
+      "quote": "(f) fees expended in that basis year by that individual on himself for— (i) any course of study up to tertiary level, other than a Masters or Doctorate degree, undertaken for the purpose of acquiring legal, accounting, Islamic financing, technical, vocational, industrial, scientific or technological qualification or skill, in any institution or professional body in Malaysia recognized by the Government or approved by the Minister; (ii) any course of study for a Masters or Doctorate degree undertaken for the purpose of acquiring any qualification or skill, in any institution or professional body in Malaysia recognized by the Government or approved by the Minister; ... and the total deduction under this paragraph shall be subject to a maximum amount of seven thousand ringgit;",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+      "title": "LHDN Public Ruling No. 5/2026, para 6.5.1",
+      "quote": "Paragraph 46(1)(f) of the ITA provides that a deduction of up to RM7,000 is allowed to the individual on the fees expended by that individual for any field of study undertaken by him",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/en/individu/pelepasan-cukai/",
+      "title": "LHDN Tax Relief page, Year of Assessment 2025 table, item 5",
+      "quote": "3. Course of study undertaken for the purpose of upskilling or self-enhancement (Restricted to RM2,000) | 7,000 (Restricted)",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Confirm the institution or professional body is recognised (MOHE list) and the field qualifies.",
+    "Keep 2026 fee receipts in your name.",
+    "Claim up to RM7,000 in the education fees (self) field."
+  ],
+  "need": [
+    "Fee receipts",
+    "Offer letter or proof of enrolment showing the course and institution"
+  ],
+  "watch_out": [
+    "Only your own fees; children's fees are not claimable here.",
+    "Overseas institutions do not qualify; the institution must be in Malaysia.",
+    "If you abandon a Doctorate, fees paid for it in that year are disallowed (PR 5/2026 Example 6).",
+    "A bachelor's degree in a field outside the listed ones (e.g. arts, business) does not qualify; a Masters or PhD in any field does."
+  ],
+  "efiling_field": "Form BE 2025 Part G item G5 (YA 2026 form not yet released)",
+  "ya2027": "Budget 2027 proposes renaming this 'Education and Skills Training Fees' from YA 2027, keeping the RM7,000 cap but opening Certificate to PhD study in any field, adding a RM3,000 sub-limit for TVET upskilling for self or spouse, and a RM2,000 sub-limit for non-job courses (self or spouse) or STEM, arts, language and religion classes or tuition for children (Budget 2027 tax measures, Appendix 5: 'reclassified as Education and Skills Training Fees with the relief limit remains at RM7,000.' https://belanjawan.mof.gov.my/pdf/belanjawan2027/ucapan/tax-measures.pdf). This is a proposal until the Finance Bill is passed and gazetted.",
+  "confidence": "high",
+  "open_questions": []
+}

@@ -1,0 +1,61 @@
+{
+  "slug": "ev-charging-composting-cctv-relief",
+  "name_en": "EV charging, food waste composter or grinder, and home CCTV relief",
+  "name_ms": "Kemudahan pengecasan kenderaan elektrik, mesin kompos sisa makanan, mesin pengisar sisa makanan dan CCTV",
+  "summary": "Up to RM2,500 in total for EV charging equipment or subscriptions, a household food waste composting machine, and (new for YA 2026) a food waste grinder or home CCTV.",
+  "topic": "lifestyle",
+  "kind": "relief",
+  "audience": [
+    "everyone"
+  ],
+  "cap_rm": 2500,
+  "cap_basis": "per individual",
+  "rebate_rm": null,
+  "shares_limit_with": "green-home-2500",
+  "sub_limit_of": null,
+  "deadline": "dec-31",
+  "deadline_note": "Only payments made in 2026 count for YA 2026.",
+  "who": "Resident individual, for household or own-vehicle use, not for business. The receipt must be in the claimant's name.",
+  "law": {
+    "ref": "ITA 1967 s.46(1)(v) and s.46(1A)",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967 (Act 53), s.46(1A)",
+      "quote": "(b) the deduction under subparagraph (1)(v)(ii) shall be claimed once either in the year of assessment 2025, 2026 or 2027; (c) the deduction under subparagraphs (1)(v)(iii) and (iv) shall be claimed once either in the year of assessment 2026 or 2027; and (d) the total amount of deduction under this paragraph is subject to a maximum amount of two thousand five hundred ringgit.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+      "title": "LHDN Public Ruling No. 5/2026, para 6.16",
+      "quote": "Paragraph 46(1)(v) of the ITA provides that a deduction of up to RM2,500 can be claimed by an individual for electric vehicle charging facility fees and purchase of domestic food waste composting machine for household use.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://belanjawan.mof.gov.my/pdf/belanjawan2026/ucapan/tax-measures.pdf",
+      "title": "Budget 2026 tax measures, Appendix 5",
+      "quote": "it is proposed scope of individual income tax relief of up to RM2,500 for expenses on electric vehicle charging facilities and food composting machines be expanded to include: i. household food waste grinders; and ii. Closed-Circuit Television (CCTV) for home use. The tax relief claim for the purchase of food waste grinders and / or CCTV is allowed once within a period of 2 years of assessment. Effective Date For the year of assessment 2026 and 2027.",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Keep 2026 receipts in your name for EV charger purchase/installation/rental or charging subscriptions, a composting machine, a food waste grinder or home CCTV.",
+    "Check the once-only rules before claiming a composter, grinder or CCTV.",
+    "Claim the total, up to RM2,500, in this field."
+  ],
+  "need": [
+    "Receipts in your own name",
+    "For prepaid multi-year charging subscriptions, a receipt showing the period covered"
+  ],
+  "watch_out": [
+    "All four items share one RM2,500 cap.",
+    "A composter can be claimed once in YA 2025-2027; a grinder and CCTV once in YA 2026-2027. If you claimed a composter in YA 2025 you cannot claim another in YA 2026.",
+    "A prepaid multi-year EV charging subscription is spread over the years it covers (PR 5/2026 Example 38)."
+  ],
+  "efiling_field": "Form BE 2025 Part G item G21 (YA 2026 form not yet released; grinder and CCTV are new for YA 2026)",
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": []
+}

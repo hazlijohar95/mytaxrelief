@@ -1,0 +1,59 @@
+{
+  "slug": "vaccination-self-family",
+  "name_en": "Vaccination for self, spouse and child",
+  "name_ms": "Pemvaksinan ke atas diri sendiri, suami / isteri atau anak",
+  "summary": "Up to RM1,000 a year for any NPRA-registered vaccine for you, your spouse or child, inside the RM10,000 medical expenses limit.",
+  "topic": "health",
+  "kind": "relief",
+  "audience": [
+    "everyone"
+  ],
+  "cap_rm": 1000,
+  "cap_basis": "per individual",
+  "rebate_rm": null,
+  "shares_limit_with": "medical-10000",
+  "sub_limit_of": "medical-expenses-serious-disease",
+  "deadline": "dec-31",
+  "deadline_note": "Only vaccinations paid for in 2026 count for YA 2026.",
+  "who": "A resident individual who pays for vaccinations for themselves, their spouse or child. From YA 2026 any vaccine registered and approved by the National Pharmaceutical Regulatory Agency (NPRA) qualifies, for example dengue, typhoid, measles, rubella, hepatitis A and B, yellow fever, influenza, HPV and pneumococcal.",
+  "law": {
+    "ref": "ITA 1967 s.46(1)(g)(iii) and proviso (d)",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967, updated text as at 1 January 2026, s.46(1)(g)(iii) and proviso (d)",
+      "quote": "on himself, his wife or child for vaccination, or in the case of a wife, on herself, her husband or child for vaccination an amount limited to a maximum of one thousand ringgit; ... for the purposes of subparagraph (iii), the vaccination which qualifies for deduction shall be vaccines registered with the National Pharmaceutical Regulatory Agency;",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+      "title": "LHDN Public Ruling No. 5/2026, para 6.6.4",
+      "quote": "The vaccinations which qualify for deduction include all types of vaccines registered and approved for use by NPRA, MOH. The list of vaccines registered and approved can be obtained on the NPRA official website. Among the vaccines included in the scope of this relief are Dengue, Typhoid, Measles, Rubella, Hepatitis A & B and Yellow Fever Vaccines.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://belanjawan.mof.gov.my/pdf/belanjawan2026/ucapan/tax-measures.pdf",
+      "title": "Budget 2026 tax measures, Appendix 1",
+      "quote": "Individual income tax relief of up to RM1,000 is provided for vaccination expenses for self, husband / wife or children ... it is proposed types of vaccines eligible for individual income tax relief be expanded to cover all vaccines registered and approved for use by the National Pharmaceutical Regulatory Agency, Ministry of Health. Effective Date From the year of assessment 2026.",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Keep the clinic receipt, which should name the vaccine.",
+    "Claim up to RM1,000 in total for the family."
+  ],
+  "need": [
+    "Official receipt naming the vaccine"
+  ],
+  "watch_out": [
+    "Form BE 2025 notes list only 8 vaccines; that list was for YA 2025. From YA 2026 any NPRA-registered vaccine counts.",
+    "Free government vaccinations cannot be claimed because nothing was paid.",
+    "Vaccinations for parents go under the RM1,000 parent medical examination limit (parent-medical-exam), not here."
+  ],
+  "efiling_field": "Form BE 2025 Part G item G6(iii) (YA 2026 form not yet released)",
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": []
+}

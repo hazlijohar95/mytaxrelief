@@ -1,0 +1,52 @@
+{
+  "slug": "socso-eis-contributions",
+  "name_en": "SOCSO (PERKESO) and EIS contributions",
+  "name_ms": "Caruman kepada Pertubuhan Keselamatan Sosial (PERKESO)",
+  "summary": "Up to RM350 a year for your own contributions to SOCSO under the Employees' Social Security Act 1969 and to the Employment Insurance System.",
+  "topic": "savings-retirement",
+  "kind": "relief",
+  "audience": [
+    "employee"
+  ],
+  "cap_rm": 350,
+  "cap_basis": "per individual",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "dec-31",
+  "deadline_note": "Counts the employee contributions deducted in 2026.",
+  "who": "A resident individual who makes or suffers SOCSO contributions under the Employees' Social Security Act 1969 or EIS contributions under the Employment Insurance System Act 2017 in 2026, in practice private sector employees through payroll.",
+  "law": {
+    "ref": "ITA 1967 s.46(1)(n)",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967, updated text as at 1 January 2026, s.46(1)(n)",
+      "quote": "an amount limited to a maximum of three hundred and fifty ringgit in respect of a contribution made or suffered in that basis year by that individual to the Social Security Organization pursuant to the Employees’ Social Security Act 1969 or Employment Insurance System Act 2017 [Act 800];",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+      "title": "LHDN Public Ruling No. 5/2026, para 6.10.2",
+      "quote": "The amount allowed as a deduction is limited to a maximum of RM350.",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Add up the employee SOCSO and EIS amounts on your 2026 payslips or EA form.",
+    "Claim the total, up to RM350."
+  ],
+  "need": [
+    "EA form or payslips showing employee SOCSO and EIS deductions"
+  ],
+  "watch_out": [
+    "Only your share counts, not your employer's.",
+    "For YA 2026 the relief covers the Employees' Social Security Act 1969 and EIS; self-employed LINDUNG KENDIRI contributions are only proposed to be added from YA 2027."
+  ],
+  "efiling_field": "Form BE 2025 Part G item G20 (YA 2026 form not yet released)",
+  "ya2027": "Budget 2027 Appendix 9 proposes, from YA 2027, extending the RM350 relief to mandatory contributions to the Self-Employment Social Security Scheme (LINDUNG KENDIRI) for passenger transport, goods or food transport and hawkers, and an additional relief of up to RM150 for voluntary contributions to LINDUNG 24 and the 17 non-mandatory LINDUNG KENDIRI sectors (https://belanjawan.mof.gov.my/pdf/belanjawan2027/ucapan/tax-measures.pdf). This is a proposal until the Finance Bill is passed.",
+  "confidence": "high",
+  "open_questions": []
+}

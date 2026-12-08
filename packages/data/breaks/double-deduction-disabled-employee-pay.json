@@ -5,6 +5,9 @@
   "summary": "A business that employs a disabled person can claim a further deduction on that person's remuneration on top of the normal deduction.",
   "topic": "self-employed",
   "kind": "deduction",
+  "audience": [
+    "self-employed"
+  ],
   "cap_rm": null,
   "cap_basis": "none",
   "rebate_rm": null,
@@ -23,6 +26,12 @@
       "title": "LHDN Appendix D Claim Codes (2021), further deductions",
       "quote": "202 Remuneration of disabled employees P.U. (A) 73/1982 W.e.f YA 1982 Person P.U. (A) 204/2019 [Amendments to P.U. (A) 73/1982] W.e.f YA 2019",
       "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/lampiran_individu_2025_1_final.pdf",
+      "title": "LHDN Lampiran Individu YA 2025, Lampiran D: Kod Tuntutan, code 202",
+      "quote": "202 Penggajian bagi pekerja kurang upaya P.U. (A) 73/1982 Mulai TT 1982 Orang P.U. (A) 204/2019 Mulai TT 2019 [Meminda P.U. (A) 73/1982]",
+      "accessed": "2026-12-07"
     }
   ],
   "steps": [
@@ -37,11 +46,10 @@
   "watch_out": [
     "The amendment P.U.(A) 204/2019 may add conditions (such as a pay ceiling); check before claiming."
   ],
-  "efiling_field": "Claim code 202 (further deductions)",
+  "efiling_field": "Form B Part J item J1, claim code 202 (further deductions; YA 2025 claim code list)",
   "ya2027": null,
   "confidence": "medium",
   "open_questions": [
-    "P.U.(A) 73/1982 and P.U.(A) 204/2019 were not read; the further-deduction amount and any pay limit are unconfirmed.",
-    "Source is a 2021 claim code list; still in force for YA 2026 is assumed, not verified."
+    "P.U.(A) 73/1982 and P.U.(A) 204/2019 were not read; the further-deduction amount and any pay limit are unconfirmed."
   ]
 }

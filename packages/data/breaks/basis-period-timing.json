@@ -5,6 +5,9 @@
   "summary": "For a business with a 31 December year end, an expense counts for YA 2026 only if incurred by 31 Dec 2026, and an asset gets capital allowances for YA 2026 only if owned and in use at 31 Dec 2026.",
   "topic": "filing",
   "kind": "rule",
+  "audience": [
+    "everyone"
+  ],
   "cap_rm": null,
   "cap_basis": "none",
   "rebate_rm": null,

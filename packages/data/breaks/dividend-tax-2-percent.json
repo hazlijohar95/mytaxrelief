@@ -5,6 +5,9 @@
   "summary": "Dividends from Malaysian companies are exempt up to RM100,000 a year; the part above RM100,000 is taxed at 2% on the related chargeable income.",
   "topic": "investing",
   "kind": "rule",
+  "audience": [
+    "investor"
+  ],
   "cap_rm": 100000,
   "cap_basis": "per individual",
   "rebate_rm": null,
@@ -29,6 +32,18 @@
       "title": "Explanatory Notes Form B YA 2025, item B8 example",
       "quote": "The amount of RM100,000 should be deducted from the dividend statutory income.",
       "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://belanjawan.mof.gov.my/pdf/belanjawan2025/ucapan/ub25.pdf",
+      "title": "MOF Ucapan Belanjawan 2025, Lampiran 10 (Cukai Dividen), items D and E",
+      "quote": "D. Pengecualian Cukai Dividen adalah ke atas: i. pendapatan dividen daripada luar negara; ii. pendapatan dividen yang diagihkan daripada keuntungan syarikat yang mendapat taraf perintis dan elaun pelaburan semula; iii. pendapatan dividen yang dibayar, dikreditkan atau diagihkan daripada keuntungan syarikat perkapalan (shipping) yang dikecualikan daripada cukai; iv. pendapatan dividen yang diagihkan oleh koperasi; v. pendapatan dividen yang diisytiharkan oleh dana tertutup; vi. pendapatan dividen yang diterima oleh pemastautin daripada entiti Labuan; dan vii. mana-mana pengecualian yang telah diberi ke atas pendapatan dividen di peringkat pemegang saham individu sepertimana yang ditetapkan oleh Menteri Kewangan. E. Kenaan Cukai Dividen tidak terpakai ke atas agihan keuntungan yang dibuat kepada pencarum dan penyimpan oleh: i. Kumpulan Wang Simpanan Pekerja (KWSP); ii. Lembaga Tabung Angkatan Tentera (LTAT); iii. Amanah Saham Nasional Bumiputera (ASNB); atau iv. mana-mana unit amanah.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/joint-memorandum-on-issues-arising-from-2025-budget-speech-tax-bills-2024.pdf",
+      "title": "Joint Memorandum on Issues Arising from 2025 Budget Speech & Tax Bills 2024, LHDNM response on item 1.2(a)",
+      "quote": "Ya. Penentuan pendapatan kasar dividen yang diterima oleh individu yang tertakluk kepada Cukai Dividen adalah tidak termasuk dividen yang dikecualikan.",
+      "accessed": "2026-12-07"
     }
   ],
   "steps": [
@@ -42,12 +57,11 @@
   ],
   "watch_out": [
     "The RM100,000 applies per individual.",
-    "Reliefs reduce the dividend chargeable income proportionately under P.U.(A) 148/2025."
+    "Reliefs reduce the dividend chargeable income proportionately under P.U.(A) 148/2025.",
+    "Under the Budget 2025 measure as set out by MOF, distributions from EPF, LTAT, ASNB and any unit trust are outside the dividend tax and do not count toward the RM100,000; nor do foreign dividends, dividends from pioneer-status, reinvestment-allowance or exempt shipping profits, co-operative and closed-end fund dividends, and Labuan entity dividends."
   ],
   "efiling_field": "Form B/BE item B8 (statutory income from dividends); B22a/B22b for joint assessment",
   "ya2027": null,
   "confidence": "high",
-  "open_questions": [
-    "Which payouts are excluded (e.g. ASNB, unit trust distributions, exempt-account dividends) was not confirmed from a primary source."
-  ]
+  "open_questions": []
 }

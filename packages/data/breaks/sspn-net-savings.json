@@ -1,0 +1,60 @@
+{
+  "slug": "sspn-net-savings",
+  "name_en": "Net savings in SSPN (National Education Savings Scheme)",
+  "name_ms": "Tabungan bersih dalam Skim Simpanan Pendidikan Nasional (SSPN)",
+  "summary": "Up to RM8,000 a year for net deposits (deposits minus withdrawals in the year) you make into a PTPTN SSPN account for your child.",
+  "topic": "savings-retirement",
+  "kind": "relief",
+  "audience": [
+    "parent"
+  ],
+  "cap_rm": 8000,
+  "cap_basis": "per individual",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "dec-31",
+  "deadline_note": "Deposits must be made by 31 December 2026; the relief counts only the net amount deposited in 2026.",
+  "who": "A parent or guardian who deposits into an SSPN account for their child (opened for a child aged 18 and below and kept until 29). The relief is available for YA 2025 to YA 2027. Married couples assessed separately: only one of you can claim. Divorced parents can each claim up to RM8,000. The cap is RM8,000 however many children you have.",
+  "law": {
+    "ref": "ITA 1967 s.46(1)(k)",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967, updated text as at 1 January 2026, s.46(1)(k)",
+      "quote": "an amount limited to a maximum of eight thousand ringgit deposited for each basis year for the years of assessment 2025, 2026 and 2027 by that individual for his child into the Skim Simpanan Pendidikan Nasional account established under the Perbadanan Tabung Pendidikan Tinggi Nasional Act 1997 [Act 566]",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+      "title": "LHDN Public Ruling No. 5/2026, para 6.9.3",
+      "quote": "Effective from YA 2025 to YA 2027, the allowable deduction is subject to the following conditions: (a) spouses who elect separate assessment for a YA, the deduction can only be claimed by either the husband or the wife who makes savings in the NESS, with a maximum amount of RM8,000; (b) withdrawals from the NESS account for the purpose of financing the education costs of children who continue their studies to the higher level (diploma level and above) are not taken into account in the calculation of net savings for the relevant basis year; and (c) the maximum amount of RM8,000 applies notwithstanding that the individual may have more than one child.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+      "title": "LHDN Public Ruling No. 5/2026, para 6.9.5",
+      "quote": "If the account is opened under the child’s name, the child is not eligible for deduction on the deposit made into the account because the deduction under paragraph 46(1)(k) of the ITA is only eligible for the depositors who are the parents or the guardians. The parents are also not eligible for deduction since they are not depositors of the account when it is opened under the child’s name.",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Make sure the SSPN account is one where you, the parent, are the depositor.",
+    "Deposit up to RM8,000 (plus any amount you expect to withdraw for non-education reasons) by 31 December 2026.",
+    "Download the 2026 SSPN tax statement from PTPTN and claim deposits minus non-education withdrawals."
+  ],
+  "need": [
+    "PTPTN SSPN annual statement showing 2026 deposits and withdrawals"
+  ],
+  "watch_out": [
+    "Withdrawals in 2026 (other than for the child's diploma-or-higher studies) reduce the relief.",
+    "Only 2026 deposits count; the opening balance does not.",
+    "If spouses are assessed separately, only one of you can claim, even if both deposit."
+  ],
+  "efiling_field": "Form BE 2025 Part G item G13 (YA 2026 form not yet released)",
+  "ya2027": "Still available for YA 2027 under s.46(1)(k), which covers YA 2025, 2026 and 2027. No change proposed in Budget 2027 tax measures.",
+  "confidence": "high",
+  "open_questions": []
+}

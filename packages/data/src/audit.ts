@@ -2,6 +2,9 @@ import type { Break } from "./schema.ts"
 
 export type Finding = { slug: string; level: "error" | "warn"; message: string }
 
+/** High confidence means nothing is left open. */
+const STRICT = true
+
 /** The ways a source can write an RM amount: 2500, 2,500, 2 500, RM2.5k is not accepted. */
 function spellings(n: number): string[] {
   const plain = String(n)
@@ -69,7 +72,12 @@ export function audit(breaks: Break[]): Finding[] {
     const primary = b.sources.filter((s) => /(^|\.)(hasil|mof|agc|kwsp|perkeso|ptptn|ppa|treasury|parlimen|sc|bnm)\.gov\.my$|(^|\.)(kwsp|ptptn|ppa)\.(gov\.)?my$|lom\.agc\.gov\.my$/.test(new URL(s.url).hostname))
     if (primary.length === 0) findings.push({ slug: b.slug, level: "warn", message: "no primary (.gov.my) source" })
     if (b.confidence === "high" && b.open_questions.length > 0)
-      findings.push({ slug: b.slug, level: "warn", message: `confidence is high but ${b.open_questions.length} open question(s) remain` })
+      findings.push({ slug: b.slug, level: STRICT ? "error" : "warn", message: `confidence is high but ${b.open_questions.length} open question(s) remain` })
+    // A rebate with no figure is uncapped (zakat comes off tax ringgit for ringgit); its summary must say so.
+    if (b.kind === "rebate" && b.rebate_rm === null && b.cap_rm === null && !/ringgit for ringgit|up to the tax/i.test(b.summary))
+      findings.push({ slug: b.slug, level: "warn", message: "a rebate with no figure must say in its summary how much it takes off" })
+    if (b.audience.includes("everyone") && b.audience.length > 1)
+      findings.push({ slug: b.slug, level: "warn", message: `audience "everyone" plus others; drop "everyone" or the rest` })
     if (b.confidence !== "high" && b.open_questions.length === 0)
       findings.push({ slug: b.slug, level: "warn", message: `confidence is ${b.confidence} but no open question says why` })
     if (b.deadline === "dec-31" && !/2026|31 dec|december|basis (year|period)|calendar year|in the year|that year|same year/i.test(b.deadline_note))

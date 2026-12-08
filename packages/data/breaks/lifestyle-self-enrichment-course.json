@@ -1,0 +1,52 @@
+{
+  "slug": "lifestyle-self-enrichment-course",
+  "name_en": "Lifestyle relief: self-enrichment course fees",
+  "name_ms": "Gaya hidup: yuran kursus peningkatan kemahiran / kemajuan diri",
+  "summary": "Fees for hobby, language, religious or other self-enrichment courses you attend count toward the RM2,500 lifestyle cap; the course need not be government-recognised.",
+  "topic": "lifestyle",
+  "kind": "relief",
+  "audience": [
+    "everyone"
+  ],
+  "cap_rm": 2500,
+  "cap_basis": "per individual",
+  "rebate_rm": null,
+  "shares_limit_with": "lifestyle-2500",
+  "sub_limit_of": "lifestyle-relief",
+  "deadline": "dec-31",
+  "deadline_note": "Course fees paid in 2026.",
+  "who": "Resident individual, for courses attended by the claimant only (not spouse or child). The course must teach skills unrelated to the claimant's job and must not be a DSD-recognised upskilling course (those go under education fees).",
+  "law": {
+    "ref": "ITA 1967 s.46(1)(p)(v)",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+      "title": "LHDN Public Ruling No. 5/2026, para 6.11.2",
+      "quote": "These expenses are allowed as tax deduction under paragraph 46(1)(p) of the ITA and limited to courses attended by that individual only. The course does not need to be registered or recognized by any government body. The receipts issued by the course provider as proof of expenditure is sufficient. The course attended must be one that encourages individuals to learn skills unrelated to their job such as courses related to hobbies, religion, languages, and so on.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967 (Act 53), s.46(1)(p), closing words",
+      "quote": "as evidenced by receipts issued in respect of the purchase or payment, as the case may be, and the total deduction under this paragraph is subject to a maximum amount of two thousand five hundred ringgit;",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Keep the course provider's receipt.",
+    "Add the fee to the lifestyle total."
+  ],
+  "need": [
+    "Receipt from the course provider"
+  ],
+  "watch_out": [
+    "Courses for your spouse or children do not qualify.",
+    "A DSD-recognised upskilling course belongs under education fees (RM2,000 sub-limit), not here; you cannot claim the same fee twice."
+  ],
+  "efiling_field": "Form BE 2025 Part G item G9(iv) (YA 2026 form not yet released)",
+  "ya2027": "Budget 2027 proposes moving this into a new 'Education and Skills Training Fees' relief from YA 2027, with a RM2,000 limit for non-job-related courses for self or spouse, or STEM, arts, language and religion classes or tuition for children (Budget 2027 tax measures, Appendix 5: 'The individual income tax relief on fees for upskilling or self-enhancement courses under lifestyle be merged into the individual income tax relief for Education and Skills Training Fees.' https://belanjawan.mof.gov.my/pdf/belanjawan2027/ucapan/tax-measures.pdf). This is a proposal until the Finance Bill is passed and gazetted.",
+  "confidence": "high",
+  "open_questions": []
+}

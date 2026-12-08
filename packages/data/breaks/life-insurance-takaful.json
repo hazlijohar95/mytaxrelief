@@ -1,0 +1,68 @@
+{
+  "slug": "life-insurance-takaful",
+  "name_en": "Life insurance premiums, family takaful and extra voluntary EPF",
+  "name_ms": "Premium insurans nyawa / sumbangan takaful keluarga atau caruman sukarela tambahan KWSP",
+  "summary": "Up to RM3,000 for life insurance premiums or family takaful on you, your spouse or (new for YA 2026) your child, or extra voluntary EPF, inside the RM7,000 life insurance and EPF limit.",
+  "topic": "savings-retirement",
+  "kind": "relief",
+  "audience": [
+    "everyone"
+  ],
+  "cap_rm": 3000,
+  "cap_basis": "per individual",
+  "rebate_rm": null,
+  "shares_limit_with": "life-epf-7000",
+  "sub_limit_of": "life-insurance-epf",
+  "deadline": "dec-31",
+  "deadline_note": "Only premiums actually paid in 2026 count for YA 2026.",
+  "who": "A resident individual who pays premiums on a life insurance policy or family takaful certificate contracted on their own life, their spouse's life, joint lives, or from YA 2026 their child's life. The child must be unmarried and under 18, or 18 and above in full-time education or articles/indentures, or disabled (no age limit). The policy must secure a capital sum or deferred annuity on death, with an insurer or takaful operator (overseas insurers without a Malaysian branch are accepted).",
+  "law": {
+    "ref": "ITA 1967 s.49(1)(a), (3), (3A), (5)",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967, updated text as at 1 January 2026, s.49(1)(a) and (3A)",
+      "quote": "not exceeding three thousand ringgit, in respect of premium paid by that individual for any insurance or any voluntary contribution made by that individual to the Employees Provident Fund or for both; ... (3A) A deduction under subsection (1) shall be allowed where an insurance under subsection (3) is contracted for by an individual on the life of the child of the individual.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+      "title": "LHDN Public Ruling No. 5/2026, para 6.21.4 and Example 56",
+      "quote": "Effective from YA 2026, payments for life insurance premiums or family Takaful contributions is extended to children to encourage the intake of life insurance or family Takaful as financial protection in the event of accidents or unexpected death. ... Family Takaful contribution 4,500 3,000 (Restricted to) Paragraph 49(1)(a) of the ITA",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967, updated text as at 1 January 2026, s.49(5)",
+      "quote": "A child in this section is a child— (a) under the age of eighteen years and unmarried; (b) who attains the age of eighteen years and above, unmarried and is receiving full-time instruction at any university, college, school or other similar educational establishment; (c) who is unmarried and is serving under articles or indentures with a view to qualifying in a trade or profession; or (d) who is unmarried and physically or mentally disabled in accordance with any written law.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://belanjawan.mof.gov.my/pdf/belanjawan2026/ucapan/tax-measures.pdf",
+      "title": "Budget 2026 tax measures, Appendix 4",
+      "quote": "the scope of individual income tax relief of up to RM3,000 for life insurance premiums or takaful contributions for self, husband / wife be expanded to include children; ... Effective Date From the year of assessment 2026.",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Get the 2026 premium statement for each life policy or family takaful certificate.",
+    "Include policies on your child's life from 2026 if the child meets the age/study/disability test.",
+    "Claim up to RM3,000 together with any voluntary EPF above the RM4,000 EPF part."
+  ],
+  "need": [
+    "Annual premium/contribution statement from the insurer or takaful operator",
+    "Proof the child qualifies (age, student status or disability card) if claiming a child policy"
+  ],
+  "watch_out": [
+    "Form BE 2025 notes say child policies are not allowed; that was YA 2025. From YA 2026 they are allowed.",
+    "Medical riders and medical or education policies belong in the RM4,000 education and medical insurance relief; only the life part counts here.",
+    "Unpaid premiums covered by a non-forfeiture clause or deducted from the payout do not count.",
+    "Pensionable public servants who make no EPF contributions get only this RM3,000, not RM7,000."
+  ],
+  "efiling_field": "Form BE 2025 Part G item G17 (YA 2026 form not yet released)",
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": []
+}

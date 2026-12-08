@@ -1,0 +1,72 @@
+{
+  "slug": "life-insurance-epf",
+  "name_en": "Life insurance, takaful and EPF relief (combined limit)",
+  "name_ms": "Insurans nyawa dan KWSP",
+  "summary": "EPF or other approved-scheme contributions (up to RM4,000) and life insurance, family takaful or extra voluntary EPF (up to RM3,000) share one combined limit of RM7,000.",
+  "topic": "savings-retirement",
+  "kind": "relief",
+  "audience": [
+    "employee",
+    "self-employed"
+  ],
+  "cap_rm": 7000,
+  "cap_basis": "per individual",
+  "rebate_rm": null,
+  "shares_limit_with": "life-epf-7000",
+  "sub_limit_of": null,
+  "deadline": "dec-31",
+  "deadline_note": "Only contributions and premiums actually paid in 2026 count for YA 2026.",
+  "who": "Any resident individual. The RM7,000 is made of two parts: up to RM4,000 for mandatory or voluntary contributions to EPF or another approved scheme (not PRS), or to a widow, widower and orphan's pension scheme under written law, by an employee, a self-employed person or a pensionable public servant; and up to RM3,000 for life insurance premiums or family takaful contributions on your own life, your spouse's life or (from YA 2026) your child's life, or extra voluntary EPF contributions. Pensionable public servants lost the separate RM7,000 life-insurance-only limit from YA 2023: if they make no EPF contribution, they can claim only the RM3,000 insurance part.",
+  "law": {
+    "ref": "ITA 1967 s.49(1), (1A), (2), (3), (3A); s.50(2)-(3)",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967, updated text as at 1 January 2026, s.49(1A)(a)",
+      "quote": "the total amount of deduction under subsection (1) shall not exceed seven thousand ringgit;",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+      "title": "LHDN Public Ruling No. 5/2026, para 6.21.3, Example 55",
+      "quote": "Haikal is a public servant who has opted for the EPF scheme under section 2, Pension Act 1980 [Act 277]. In the year 2026, Haikal made a payment of premium for life insurance amounting to RM7,100 and made an EPF contribution of RM3,500. ... Life insurance premium 7,100 3,000 (Restricted to) Paragraph 49(1)(a) of the ITA EPF contribution 3,500 3,500 Paragraph 49(1)(b) of the ITA Total 10,600 6,500",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://ef.hasil.gov.my/eBE2026/Pdf/Nota_BE_e.pdf",
+      "title": "LHDN Explanatory Notes, Form BE Year of Assessment 2025, item G17, Example 4",
+      "quote": "With the cancellation of paragraph 49(1A)(c) from year of assessment 2023, pension scheme public servants are only eligible to claim tax relief of RM3,000 for life insurance premium payments or family takaful contributions under paragraph 49(1)(a).",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/en/individu/pelepasan-cukai/",
+      "title": "LHDN Tax Relief page, Year of Assessment 2025 table, item 17",
+      "quote": "Life insurance and EPFCivil servants pension schemes, non-civil servants pension schemes and self-employed category:1. Mandatory contributions to approved schemes or voluntary contributions to EPF (excluding private retirement schemes) or contributions under any written law (Restricted to RM4,000)2. Life insurance premium payments or family takaful contributions or additional voluntary contributions to EPF (Restricted to RM3,000)7,000 (Restricted)",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Check your 2026 EPF statement (i-Akaun) for total employee and voluntary contributions.",
+    "Get the 2026 premium statement from each life insurer or takaful operator.",
+    "Claim EPF up to RM4,000 first; put life insurance, family takaful and any EPF above RM4,000 that was voluntary into the RM3,000 part.",
+    "If you want more relief before year end, a voluntary EPF top-up or premium paid by 31 December 2026 counts for YA 2026."
+  ],
+  "need": [
+    "EPF annual statement or EA form showing employee EPF contributions",
+    "Receipts for voluntary EPF contributions",
+    "Insurer or takaful operator's annual premium statement in your name"
+  ],
+  "watch_out": [
+    "Mandatory EPF above RM4,000 does not spill into the RM3,000 part; only voluntary EPF can (Form BE 2025 notes, Example 2).",
+    "Your employer's EPF share is not your contribution and cannot be claimed.",
+    "Premiums treated as paid under a non-forfeiture clause, or carried as a policy debt, do not count.",
+    "Medical and education policies go under the separate RM4,000 education and medical insurance relief, not here.",
+    "PRS contributions are excluded here; they have their own RM3,000 relief."
+  ],
+  "efiling_field": "Form BE 2025 Part G item G17 (YA 2026 form not yet released)",
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": []
+}

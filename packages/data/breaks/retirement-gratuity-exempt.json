@@ -1,0 +1,62 @@
+{
+  "slug": "retirement-gratuity-exempt",
+  "name_en": "Retirement gratuity",
+  "name_ms": "Ganjaran persaraan",
+  "summary": "A gratuity on retirement is fully tax-free if you retire due to ill-health, or at 55 or the compulsory retirement age after 10 years with the same employer or group; otherwise RM1,000 per completed year of service is exempt.",
+  "topic": "exemption",
+  "kind": "exemption",
+  "audience": [
+    "employee",
+    "senior"
+  ],
+  "cap_rm": 1000,
+  "cap_basis": "none",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "other",
+  "deadline_note": "No action by 31 December.",
+  "who": "Employees receiving a gratuity on retirement or on termination of a contract of employment. Full exemption needs ill-health retirement, or retirement at 55 or the compulsory retirement age (or at 50 to 54 under a contract or collective agreement) after 10 years with the same employer or group. Gratuities paid out of public funds on retirement are also fully exempt.",
+  "law": {
+    "ref": "ITA 1967 Schedule 6 paras 25, 25A, 25B, 25D; Public Ruling 9/2016",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967 (online version as at 1 January 2026), Schedule 6 para 25(1)(b)",
+      "quote": "if the retirement takes place on or after reaching the age of 55, or on reaching the compulsory age of retirement from employment specified under any written law and in either case from an employment which has lasted ten years with the same employer or with companies in the same group",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967 (online version as at 1 January 2026), Schedule 6 para 25D",
+      "quote": "Provided that the sums shall not exceed an amount ascertained by multiplying the sum of one thousand ringgit by the number of completed year of service of that individual.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://ef.hasil.gov.my/eBE2026/Pdf/Nota_BE_e.pdf",
+      "title": "LHDN Explanatory Notes Form BE YA 2025, item B1, Gratuity",
+      "quote": "is eligible for an exemption of RM1,000 for each completed year of service. However, for the purpose of computing partial exemption, the period of employment with other companies within the same group is NOT REGARDED as a period of employment with the same employer.",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Check your age and years with the employer (or group) at retirement.",
+    "If you meet the full exemption test, the whole gratuity is tax-free.",
+    "If not, exempt RM1,000 x completed years of service and declare the rest using Working Sheet HK-2.2."
+  ],
+  "need": [
+    "Gratuity payment letter",
+    "Service record",
+    "Form EA"
+  ],
+  "watch_out": [
+    "For the partial RM1,000 exemption, years with other group companies do not count, unlike the full exemption test.",
+    "A gratuity is taxed in the year you receive it."
+  ],
+  "efiling_field": "Taxable gratuity goes into employment income via Working Sheet HK-2.2 (Form BE item B1). Form item numbers for YA 2026 are based on the YA 2025 Form BE and may change.",
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": []
+}

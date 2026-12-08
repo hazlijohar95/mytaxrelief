@@ -5,6 +5,9 @@
   "summary": "A Malaysian citizen or permanent resident can elect once in a lifetime to fully exempt the gain on selling one private residence.",
   "topic": "investing",
   "kind": "exemption",
+  "audience": [
+    "homeowner"
+  ],
   "cap_rm": null,
   "cap_basis": "none",
   "rebate_rm": null,

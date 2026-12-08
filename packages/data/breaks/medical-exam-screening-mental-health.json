@@ -1,0 +1,72 @@
+{
+  "slug": "medical-exam-screening-mental-health",
+  "name_en": "Medical check-up, disease screening, self-test devices and mental health consultation",
+  "name_ms": "Pemeriksaan perubatan penuh, ujian pengesanan penyakit, peralatan pemeriksaan kesihatan kendiri dan pemeriksaan kesihatan mental",
+  "summary": "Up to RM1,000 a year, inside the RM10,000 medical expenses limit, for full medical check-ups, disease detection tests, registered self-test devices and mental health consultations for you, your spouse or child.",
+  "topic": "health",
+  "kind": "relief",
+  "audience": [
+    "everyone"
+  ],
+  "cap_rm": 1000,
+  "cap_basis": "per individual",
+  "rebate_rm": null,
+  "shares_limit_with": "medical-10000",
+  "sub_limit_of": "medical-expenses-serious-disease",
+  "deadline": "dec-31",
+  "deadline_note": "Only amounts paid in 2026 count for YA 2026.",
+  "who": "A resident individual who pays, for themselves, their spouse or child, for: (a) a complete medical examination or disease detection test (blood test, ultrasound, mammogram, pap smear, influenza or COVID-19 tests) with a receipt from a hospital or MMC-registered doctor; (b) a self-testing medical device registered under the Medical Device Act 2012, such as a pulse oximeter, blood pressure monitor, thermometer or self-test kit, not used for business; or (c) a mental health examination or consultation with a hospital, a psychiatrist, a clinical psychologist registered with the Malaysian Allied Health Professions Council, or a counsellor registered with the Board of Counsellors.",
+  "law": {
+    "ref": "ITA 1967 s.46(1)(h)",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967, updated text as at 1 January 2026, s.46(1)(h)",
+      "quote": "an amount limited to a maximum of one thousand ringgit expended or deemed expended under subsection (3) in that basis year by that individual on himself or on his wife or on his child, or in the case of a wife, on herself or on her husband or on her child, in respect of— (i) complete medical examination expenses or payment of fees for disease detection test as evidenced by receipts issued by a hospital or a medical practitioner registered with the Malaysian Medical Council; (ii) the purchase of self-testing medical device registered under the Medical Device Act 2012 [Act 737] (not being used for the purposes of his own business), as evidenced by receipts of the purchase; or (iii) mental health examination or consultation as evidenced by receipts issued by a hospital, a psychiatrist within the meaning of section 2 of the Mental Health Act 2001 [Act 615], a clinical psychologist registered with the Malaysian Allied Health Professions Council under the Allied Health Professions Act 2016 [Act 774] or a counsellor registered with the Board of Counsellors under the Counsellors Act 1998 [Act 580]: Provided that the deduction under this paragraph shall be part of the amount limited to a maximum of *ten thousand ringgit in paragraph (g);",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+      "title": "LHDN Public Ruling No. 5/2026, para 6.7.4",
+      "quote": "A person who undergoes laboratory tests such as blood tests, urine analysis, and x-ray examination is not eligible for this deduction as such tests cannot be categorized as a complete medical examination.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+      "title": "LHDN Public Ruling No. 5/2026, Example 14",
+      "quote": "He has obtained consultation treatment at a registered psychological clinic with a fee of RM800. In the same year, John also had a complete medical examination with a charge of RM800. ... The amount eligible to be claimed by John under paragraph 46(1)(h) of the ITA for YA 2026 is limited to RM1,000.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+      "title": "LHDN Public Ruling No. 5/2026, para 6.7.6",
+      "quote": "Payment of fees for disease detection examination: (a) tests carried out in clinics or hospitals; (b) detection examination such as blood test, ultrasound, mammogram, pap smear, including influenza virus and COVID-19; and (c) the expenses must be proven by a receipt issued by a hospital or clinic or medical practitioner registered with the Malaysian Medical Council.",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Keep receipts for check-ups, screening tests, therapy or counselling sessions and device purchases.",
+    "For therapy, make sure the provider is a psychiatrist, a registered clinical psychologist or a registered counsellor.",
+    "For devices, check the product is registered under the Medical Device Act 2012.",
+    "Add them up and claim up to RM1,000 in total."
+  ],
+  "need": [
+    "Receipts from the hospital, clinic, doctor, psychologist or counsellor",
+    "Purchase receipts for self-test devices"
+  ],
+  "watch_out": [
+    "Check-ups, screening, devices and mental health share one RM1,000; they do not each get RM1,000.",
+    "PR 5/2026 para 6.7.4 says lab tests on their own (blood, urine, x-ray) are not a complete medical examination; para 6.7.6 then allows blood tests as disease detection tests done at a clinic or hospital. Keep the receipt showing it was a detection test.",
+    "Only devices registered under the Medical Device Act 2012 count; check the registration before relying on this for a fitness tracker or smart watch.",
+    "Parents' check-ups go under the RM1,000 parent limit (parent-medical-exam), which is separate."
+  ],
+  "efiling_field": "Form BE 2025 Part G item G7(i)-(iii) (YA 2026 form not yet released)",
+  "ya2027": null,
+  "confidence": "medium",
+  "open_questions": [
+    "PR 5/2026 paras 6.7.4 and 6.7.6 conflict on whether a stand-alone blood test qualifies; how LHDN applies this in practice was not confirmed.",
+    "Whether a counselling session with an unregistered counsellor or a life coach qualifies: the ITA lists only hospitals, psychiatrists, registered clinical psychologists and registered counsellors, so this entry assumes it does not."
+  ]
+}

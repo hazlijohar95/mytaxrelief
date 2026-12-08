@@ -5,6 +5,9 @@
   "summary": "MSMEs can deduct up to RM50,000 a year (YA 2024 to 2027) for consultancy fees to build customised e-invoice software and for external e-invoice implementation services.",
   "topic": "self-employed",
   "kind": "deduction",
+  "audience": [
+    "self-employed"
+  ],
   "cap_rm": 50000,
   "cap_basis": "per individual",
   "rebate_rm": null,
@@ -29,6 +32,12 @@
       "title": "LHDN Public Ruling No. 8/2025, para 6.7.3",
       "quote": "However, this deduction does not include: (a) expenditure incurred at the planning stage or initial procedures for the development of such customized software; and (b) consultation fees related to the issuance of e-Invoices through the MyInvois Portal.",
       "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/lampiran_individu_2025_1_final.pdf",
+      "title": "LHDN Lampiran Individu YA 2025, Lampiran D: Kod Tuntutan, code 172",
+      "quote": "172 Potongan bagi suatu amaun yang bersamaan dengan perbelanjaan yang dilakukan dalam tempoh asas berhubung dengan ESG (tidak melebihi RM50,000) P.U. (A) 193/2025 TT 2024 - TT 2027 ▪ Institusi Kewangan ▪ Syarikat ▪ Syarikat Labuan ▪ Perusahaan Mikro atau Perusahaan Kecil dan Sederhana",
+      "accessed": "2026-12-07"
     }
   ],
   "steps": [
@@ -44,11 +53,10 @@
     "Planning-stage costs and MyInvois Portal consultancy are excluded.",
     "Cannot be combined with a s.33 claim or another s.154 rule on the same cost."
   ],
-  "efiling_field": null,
+  "efiling_field": "Form B Part J item J1, claim code 172 (YA 2025 claim code list)",
   "ya2027": null,
   "confidence": "low",
   "open_questions": [
-    "P.U.(A) 193/2025 itself was not read; eligibility of sole proprietors and partnerships is unknown. Secondary sites describe it as available to 'MSMEs' generally.",
-    "Form B field or claim code for this deduction not found."
+    "P.U.(A) 193/2025 itself was not read; eligibility of sole proprietors and partnerships is unknown. The YA 2025 claim code list names 'Perusahaan Mikro atau Perusahaan Kecil dan Sederhana' separately from companies, which suggests unincorporated MSMEs may qualify, but the rules were not checked."
   ]
 }

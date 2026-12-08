@@ -5,6 +5,9 @@
   "summary": "Royalties from publishing artistic works or recordings are exempt up to RM10,000, translations up to RM12,000, and literary works, original paintings or musical compositions up to RM20,000.",
   "topic": "investing",
   "kind": "exemption",
+  "audience": [
+    "investor"
+  ],
   "cap_rm": 20000,
   "cap_basis": "per individual",
   "rebate_rm": null,

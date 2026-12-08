@@ -1,0 +1,60 @@
+{
+  "slug": "prs-deferred-annuity",
+  "name_en": "Private Retirement Scheme and deferred annuity",
+  "name_ms": "Skim persaraan swasta dan anuiti tertangguh",
+  "summary": "Up to RM3,000 a year for contributions to a Securities Commission-approved Private Retirement Scheme (PRS) and deferred annuity premiums combined.",
+  "topic": "savings-retirement",
+  "kind": "relief",
+  "audience": [
+    "everyone"
+  ],
+  "cap_rm": 3000,
+  "cap_basis": "per individual",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "dec-31",
+  "deadline_note": "Contributions must be made in 2026 to count for YA 2026. Check your PRS provider's year-end cut-off.",
+  "who": "Any resident individual who contributes to a PRS approved by the Securities Commission or pays premiums for a deferred annuity on their own or their spouse's life. The PRS deduction runs from YA 2012 to YA 2030. Under joint assessment the couple shares one RM3,000.",
+  "law": {
+    "ref": "ITA 1967 s.49(1D), (1E), (3); s.50(2)",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+      "title": "LHDN Public Ruling No. 5/2026, para 6.23",
+      "quote": "Subsection 49(1D) of the ITA provides that a deduction not exceeding RM3,000 can be claimed by an individual who has - (a) paid premiums for a deferred annuity; or (b) made or suffered the making of a contribution to a private retirement scheme approved by the Securities Commission. The deduction claim period for payments made for private retirement schemes is from the YA 2012 to the YA 2030.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967, updated text as at 1 January 2026, s.49(1D)-(1E)",
+      "quote": "there shall be allowed for that year of assessment a deduction of the aggregate amount of the payments or contribution or both or a deduction of three thousand ringgit whichever is the less. (1E) For the purposes of subsection (1D), where subsection 50(2) or (3) applies, the total deduction under that subsection shall not exceed three thousand ringgit.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://ef.hasil.gov.my/eBE2026/Pdf/Nota_BE_e.pdf",
+      "title": "LHDN Explanatory Notes, Form BE Year of Assessment 2025, item G18",
+      "quote": "The total deduction for PRS contributions and deferred annuity premiums is restricted to RM3,000 for an individual and RM3,000 for the spouse who has source of income. If the husband or wife elects for joint assessment, the deduction allowed for the aggregate amount of PRS contributions and deferred annuity premiums is restricted to RM3,000.",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Open a PRS account with an approved provider (through the PPA or a provider) if you do not have one.",
+    "Contribute up to RM3,000 before 31 December 2026.",
+    "Download the provider's annual tax statement and claim the amount."
+  ],
+  "need": [
+    "PRS provider's annual contribution or tax statement",
+    "Deferred annuity premium statement, if any"
+  ],
+  "watch_out": [
+    "PRS is separate from the RM7,000 EPF and life insurance limit; it does not use that room.",
+    "Employer PRS contributions made for you are not your contribution."
+  ],
+  "efiling_field": "Form BE 2025 Part G item G18 (YA 2026 form not yet released)",
+  "ya2027": "No change proposed in Budget 2027 tax measures. The PRS deduction runs to YA 2030 under the current law (PR 5/2026 para 6.23).",
+  "confidence": "high",
+  "open_questions": []
+}

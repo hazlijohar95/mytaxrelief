@@ -1,0 +1,54 @@
+{
+  "slug": "donation-national-interest-project",
+  "name_en": "Gift or contribution in kind for an approved project of national interest",
+  "name_ms": "Hadiah wang atau kos sumbangan barangan bagi projek kepentingan negara yang diluluskan",
+  "summary": "Cash or the cost of in-kind contributions to a project of national interest approved by the Minister of Finance are deductible, within the shared 10%-of-aggregate-income ceiling.",
+  "topic": "giving-religion",
+  "kind": "deduction",
+  "audience": [
+    "donor"
+  ],
+  "cap_rm": null,
+  "cap_basis": "percent-of-aggregate-income",
+  "rebate_rm": null,
+  "shares_limit_with": "gifts-10pct-aggregate",
+  "sub_limit_of": null,
+  "deadline": "dec-31",
+  "deadline_note": "Gifts made between 1 Jan and 31 Dec 2026 count for YA 2026.",
+  "who": "Any individual contributing money or goods to a project of national interest approved by the Minister of Finance.",
+  "law": {
+    "ref": "ITA 1967 s.44(11C)",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+      "title": "LHDN Public Ruling No. 5/2026, para 5.2.8",
+      "quote": "The amount allowed as a deduction is equivalent to the amount of gift of money or cost of contribution in kind provided that the amount shall not exceed the difference between the amount of 10% of the aggregate income and the total amount that has been deducted pursuant to the proviso to subsections 44(6), 44(11B) and 44(11D) of the ITA.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://ef.hasil.gov.my/eBE2026/Pdf/Nota_BE_e.pdf",
+      "title": "LHDN Explanatory Notes, Form BE 2025, Part F",
+      "quote": "Gift of money or cost of contribution in kind for any project of national interest approved by the Minister of Finance",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Confirm the project has MOF approval.",
+    "Keep a receipt or acknowledgement stating the cash amount or the cost of goods given.",
+    "Enter it in Part F."
+  ],
+  "need": [
+    "Receipt or acknowledgement",
+    "Evidence of cost for in-kind contributions",
+    "Copy of MOF approval"
+  ],
+  "watch_out": [
+    "Gifts to approved institutions (s.44(6)), approved sports activities (s.44(11B)), national interest projects (s.44(11C)) and wakaf/endowment (s.44(11D)) share a single 10%-of-aggregate-income ceiling."
+  ],
+  "efiling_field": "Form BE 2025 Part F (Donations / gifts / contributions), total carried to item B9 (YA 2026 form not yet released)",
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": []
+}

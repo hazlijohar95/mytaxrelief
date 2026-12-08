@@ -1,0 +1,67 @@
+{
+  "slug": "care-allowance-child-parent-exempt",
+  "name_en": "Childcare and elderly care allowance from employer",
+  "name_ms": "Elaun penjagaan bagi anak, ibu atau bapa, atau datuk atau nenek (pengecualian)",
+  "summary": "Care allowance your employer pays you, or pays straight to a care centre, for your child aged 12 or under, parents, adoptive parents or grandparents is tax-free up to RM3,000 a year.",
+  "topic": "employee",
+  "kind": "exemption",
+  "audience": [
+    "employee",
+    "parent",
+    "carer"
+  ],
+  "cap_rm": 3000,
+  "cap_basis": "per individual",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "other",
+  "deadline_note": "No action by 31 December. The employer applies the exemption in payroll.",
+  "who": "Employees who receive a care allowance from their employer for a child aged 12 and below, or for parents, adoptive parents or grandparents. Each spouse who is an employee gets their own limit. Not available to an employee who controls the employer.",
+  "law": {
+    "ref": "Income Tax (Exemption) Order 2009 [P.U.(A) 152/2009] para 2(3)(c), as amended by P.U.(A) 113/2025 from YA 2025",
+    "url": "https://belanjawan.mof.gov.my/pdf/belanjawan2025/ucapan/tax-measure.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://belanjawan.mof.gov.my/pdf/belanjawan2025/ucapan/tax-measure.pdf",
+      "title": "Budget 2025 Tax Measures, Appendix 3",
+      "quote": "The individual income tax exemption of up to RM3,000 per year given on child care allowance received by employees or paid directly by employers to child care centres be expanded to include elderly care (parents/grandparents).",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/spesifikasi-kaedah-pengiraan-berkomputer-pcb-2026.pdf",
+      "title": "LHDN Specification for MTD Calculations Using Computerized Calculation for 2026, list of tax exempt allowances",
+      "quote": "Child care allowance in respect of children up to 12 years of age. Tax exemption limit income on child care allowance received by the employee or paid directly by the employer to the child care centre increased to RM3,000 per year.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/PR_05_2019_2.pdf",
+      "title": "LHDN Public Ruling 5/2019 Perquisites from Employment, para 7.2.4(b) and Example 24",
+      "quote": "For the purposes of this exemption, child means a child of the age of 12 years and below ... Both Ziad and his wife are each entitled for an exemption on child care allowance",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Ask HR whether your employer offers a childcare or elderly care allowance, or will pay the care centre directly.",
+    "Give HR proof of the child's age or your relationship to the parent or grandparent if asked.",
+    "Check that Form EA Part F shows the exempt amount."
+  ],
+  "need": [
+    "Form EA",
+    "Birth certificate or proof of relationship",
+    "Care centre invoices if the employer pays the centre"
+  ],
+  "watch_out": [
+    "RM3,000 is one total limit for child, parent and grandparent care allowance combined.",
+    "A child aged 13 or older does not qualify.",
+    "This is separate from the childcare fees relief you claim on your own return. Fees your employer paid for you are not your own spending, so don't also claim them as relief.",
+    "Allowance above RM3,000 is taxable employment income."
+  ],
+  "efiling_field": "Not declared on Form BE: the exempt amount is left out of employment income (Form EA Part F). Form item numbers for YA 2026 are based on the YA 2025 Form BE and may change.",
+  "ya2027": null,
+  "confidence": "medium",
+  "open_questions": [
+    "The amending order P.U.(A) 113/2025 was read from a downloaded copy; I could not find its lom.agc.gov.my URL, so the cited sources are the Budget 2025 proposal and the LHDN 2026 MTD specification (which still describes only child care)."
+  ]
+}

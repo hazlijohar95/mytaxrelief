@@ -5,6 +5,9 @@
   "summary": "Revenue expenses incurred before a business starts are generally not deductible because there is no business source yet; capital spending on assets for a business you are about to start is treated as incurred on the day the business starts, so capital allowances can still be claimed.",
   "topic": "self-employed",
   "kind": "rule",
+  "audience": [
+    "self-employed"
+  ],
   "cap_rm": null,
   "cap_basis": "none",
   "rebate_rm": null,
@@ -29,6 +32,12 @@
       "title": "LHDN Appendix D Claim Codes (2021): limited statutory exceptions",
       "quote": "115 Pre-commencement of business training expenses incurred P.U. (A) 160/1996 Company",
       "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/lampiran_individu_2025_1_final.pdf",
+      "title": "LHDN Lampiran Individu YA 2025, Lampiran D: Kod Tuntutan, code 140",
+      "quote": "140 Potongan bagi perbelanjaan sebelum memulakan perniagaan yang berhubungan dengan pengambilan pekerja P.U. (A) 361/2008 Mulai TT 2009 Orang yang bermastautin",
+      "accessed": "2026-12-07"
     }
   ],
   "steps": [
@@ -43,13 +52,13 @@
   ],
   "watch_out": [
     "Specific pre-commencement deductions in the claim code list (e.g. training, code 115) are for companies.",
-    "Initial costs to find the first tenant of a rental property are also not deductible (PR 12/2018)."
+    "Initial costs to find the first tenant of a rental property are also not deductible (PR 12/2018).",
+    "Claim code 140 (P.U.(A) 361/2008) covers only pre-commencement expenses on recruiting employees, for resident persons; it is not a general pre-commencement deduction."
   ],
   "efiling_field": null,
   "ya2027": null,
   "confidence": "medium",
   "open_questions": [
-    "No LHDN ruling on pre-commencement revenue expenses for individuals was read; the 'generally not deductible' position is inferred from s.33(1) wording ('in the production of gross income from that source').",
-    "Claim code 140 (P.U.(A) 361/2008, 'Resident person') relates to some pre-commencement expenses; its scope was not checked."
+    "No LHDN ruling on pre-commencement revenue expenses for individuals was read; the 'generally not deductible' position is inferred from s.33(1) wording ('in the production of gross income from that source')."
   ]
 }

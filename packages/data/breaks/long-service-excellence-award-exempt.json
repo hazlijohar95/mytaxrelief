@@ -1,0 +1,54 @@
+{
+  "slug": "long-service-excellence-award-exempt",
+  "name_en": "Long service, excellence or innovation award",
+  "name_ms": "Anugerah perkhidmatan cemerlang, perkhidmatan lama, inovasi atau produktiviti",
+  "summary": "Awards from your employer for long service (over 10 years), past achievement, service excellence, innovation or productivity are tax-free up to RM2,000 a year in total.",
+  "topic": "employee",
+  "kind": "exemption",
+  "audience": [
+    "employee"
+  ],
+  "cap_rm": 2000,
+  "cap_basis": "per individual",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "other",
+  "deadline_note": "No action needed. The limit applies per year of assessment.",
+  "who": "Employees receiving such an award in cash or in kind. The long service award qualifies only after more than 10 years with the same employer (or group). Not available to an employee who controls the employer.",
+  "law": {
+    "ref": "ITA 1967 Schedule 6 para 25C",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967 (online version as at 1 January 2026), Schedule 6 para 25C",
+      "quote": "Perquisite consisting of long service, past achievement, service excellence, innovation or productivity award, whether in money or otherwise, provided to an employee pursuant to his employment, limited to a maximum amount or value of two thousand ringgit for each employee for a year of assessment provided that exemption in respect of long service award shall apply only after the employee has exercised an employment for more than ten years with the same employer.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/PR_05_2019_2.pdf",
+      "title": "LHDN Public Ruling 5/2019 Perquisites from Employment, Example 11",
+      "quote": "The total value of perquisite received by Andrew in the YA 2018, in respect of long service and excellent service is RM8,000. Out of this amount, RM2,000 will be tax exempt by virtue of paragraph 25C, Schedule 6, ITA.",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Check Form EA Part F for the exempt part of any award.",
+    "Declare only the part above RM2,000 as employment income."
+  ],
+  "need": [
+    "Form EA",
+    "Award letter showing the value and type of award"
+  ],
+  "watch_out": [
+    "RM2,000 is one limit for all these awards combined in the year, not per award.",
+    "A long service award at 10 years exactly does not qualify; service must be more than 10 years.",
+    "A certificate with no money value is not income at all."
+  ],
+  "efiling_field": "Not declared on Form BE: the exempt amount is left out of employment income (Form EA Part F). Form item numbers for YA 2026 are based on the YA 2025 Form BE and may change.",
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": []
+}

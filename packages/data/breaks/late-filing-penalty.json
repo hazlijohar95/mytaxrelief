@@ -1,0 +1,56 @@
+{
+  "slug": "late-filing-penalty",
+  "name_en": "Penalty for filing late or not filing",
+  "name_ms": "Penalti lewat atau tidak mengemukakan borang nyata",
+  "summary": "Not filing is an offence with a fine of RM200 to RM20,000 or up to 6 months' jail; if LHDN does not prosecute it can instead charge a penalty of up to three times the tax payable.",
+  "topic": "filing",
+  "kind": "rule",
+  "audience": [
+    "everyone"
+  ],
+  "cap_rm": null,
+  "cap_basis": "none",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "filing",
+  "deadline_note": "Penalty runs from 1 May 2027 (Form BE) or 1 July 2027 (Form B) if you file after the grace period.",
+  "who": "Anyone required to file a return who files late or not at all.",
+  "law": {
+    "ref": "ITA 1967 s.112(1), (1A), (3)",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967 (online version as at 1 January 2026), s.112(1)",
+      "quote": "shall, if he does so without reasonable excuse, be guilty of an offence and shall, on conviction, be liable to a fine of not less than two hundred ringgit and not more than twenty thousand ringgit or to imprisonment for a term not exceeding six months or to both.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967 (online version as at 1 January 2026), s.112(3)(a)",
+      "quote": "the Director General may require that person to pay a penalty equal to treble the amount of that tax which, before any set-off, repayment or relief under this Act, is payable for that year;",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/en/perundangan/kesalahan-denda-dan-penalti/",
+      "title": "LHDN Offences, Fines and Penalties page",
+      "quote": "Not returning Income Tax Return Form 112(1) 200.00 to 20,000.00 / Imprisonment for a term not exceeding 6 months / Both",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "File by the due date even if you can't pay in full.",
+    "If you can't file in time, contact LHDN before the deadline."
+  ],
+  "need": [],
+  "watch_out": [
+    "The penalty is based on tax payable before PCB set-off, so it can be large even if PCB covered your tax.",
+    "Failing to file for two or more years carries a fine of RM1,000 to RM20,000 plus a special penalty of treble the tax."
+  ],
+  "efiling_field": null,
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": []
+}

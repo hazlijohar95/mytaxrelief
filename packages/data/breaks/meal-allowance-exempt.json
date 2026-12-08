@@ -1,0 +1,59 @@
+{
+  "slug": "meal-allowance-exempt",
+  "name_en": "Meal allowance",
+  "name_ms": "Elaun makan (pengecualian)",
+  "summary": "A regular meal allowance paid at the same rate to all staff, and overtime or outstation meal allowances paid at rates set in a written company policy, are tax-free.",
+  "topic": "employee",
+  "kind": "exemption",
+  "audience": [
+    "employee"
+  ],
+  "cap_rm": null,
+  "cap_basis": "none",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "other",
+  "deadline_note": "No action by 31 December. The employer applies the exemption in payroll.",
+  "who": "Employees. A regular meal allowance must be paid at the same rate to all employees; overtime, outstation and per diem meal allowances must follow the employer's internal circular or written instruction. Does not apply to an employee who has control over the employer (controlling shareholder, partner or sole proprietor).",
+  "law": {
+    "ref": "Income Tax (Exemption) Order 2009 [P.U.(A) 152/2009]; Public Ruling 5/2019 para 7.2.3",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/PR_05_2019_2.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/PR_05_2019_2.pdf",
+      "title": "LHDN Public Ruling 5/2019 Perquisites from Employment, para 7.2.3",
+      "quote": "Meal allowance received by an employee on a regular basis, for example on a daily or monthly basis, given at the same rate to all employees is exempted from tax.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/PR_05_2019_2.pdf",
+      "title": "LHDN Public Ruling 5/2019 Perquisites from Employment, para 7.2.3(c)",
+      "quote": "However, the meal allowance and per diem allowance are only exempted if they are given based on the rate fixed in the internal circular or written instruction of the employer.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/spesifikasi-kaedah-pengiraan-berkomputer-pcb-2026.pdf",
+      "title": "LHDN Specification for MTD Calculations Using Computerized Calculation for 2026, list of tax exempt allowances",
+      "quote": "Meal allowance received on a regular basis and given at the same rate to all employees. Meal allowance provided for purposes such as overtime or outstation / overseas trips and other similar purposes in exercising an employment are only exempted if given based on the rate fixed in the internal circular or written instruction of the employer.",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Check Form EA Part F shows the meal allowance as exempt.",
+    "For outstation claims, make sure your employer has a written per diem rate policy."
+  ],
+  "need": [
+    "Form EA",
+    "Employer's written allowance policy (held by employer)"
+  ],
+  "watch_out": [
+    "A meal allowance paid only to some staff at different rates may be taxable unless it is an overtime or outstation allowance under a written policy.",
+    "The amount must be reasonable and not excessive."
+  ],
+  "efiling_field": "Not declared on Form BE: the exempt amount is left out of employment income (Form EA Part F). Form item numbers for YA 2026 are based on the YA 2025 Form BE and may change.",
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": []
+}

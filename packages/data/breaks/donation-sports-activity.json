@@ -1,0 +1,53 @@
+{
+  "slug": "donation-sports-activity",
+  "name_en": "Gift of money for an approved sports activity",
+  "name_ms": "Hadiah wang bagi aktiviti sukan yang diluluskan oleh Menteri Kewangan",
+  "summary": "Cash gifts for a sports activity approved by the Minister of Finance are deductible, within the shared 10%-of-aggregate-income ceiling.",
+  "topic": "giving-religion",
+  "kind": "deduction",
+  "audience": [
+    "donor"
+  ],
+  "cap_rm": null,
+  "cap_basis": "percent-of-aggregate-income",
+  "rebate_rm": null,
+  "shares_limit_with": "gifts-10pct-aggregate",
+  "sub_limit_of": null,
+  "deadline": "dec-31",
+  "deadline_note": "Gifts made between 1 Jan and 31 Dec 2026 count for YA 2026.",
+  "who": "Any individual giving money for a sports activity approved by the Minister of Finance.",
+  "law": {
+    "ref": "ITA 1967 s.44(11B)",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967 (Act 53), s.44(11B) proviso",
+      "quote": "Provided that the amount to be deducted pursuant to this subsection shall not exceed the difference between the amount of ten per cent of the aggregate income of that person in the relevant year and the total amount that has been deducted pursuant to the proviso to subsections (6), (11C) and (11D) for that relevant year.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+      "title": "LHDN Public Ruling No. 5/2026, para 5.2.7",
+      "quote": "The amount allowed as a deduction is equivalent to the amount of gift of money made for any sports activity approved by the Minister of Finance.",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Ask the organiser for the Ministry of Finance approval letter.",
+    "Get an official receipt carrying the approval reference number.",
+    "Enter it in Part F."
+  ],
+  "need": [
+    "Receipt",
+    "Copy of the MOF approval"
+  ],
+  "watch_out": [
+    "Gifts to approved institutions (s.44(6)), approved sports activities (s.44(11B)), national interest projects (s.44(11C)) and wakaf/endowment (s.44(11D)) share a single 10%-of-aggregate-income ceiling."
+  ],
+  "efiling_field": "Form BE 2025 Part F (Donations / gifts / contributions), total carried to item B9 (YA 2026 form not yet released)",
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": []
+}

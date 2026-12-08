@@ -5,6 +5,9 @@
   "summary": "Instead of depreciation, claim an initial allowance of 20% plus an annual allowance of 20% (vehicles, heavy machinery), 14% (plant and machinery) or 10% (other assets such as furniture and office equipment); ICT equipment and software get 40% initial plus 20% annual.",
   "topic": "self-employed",
   "kind": "deduction",
+  "audience": [
+    "self-employed"
+  ],
   "cap_rm": null,
   "cap_basis": "none",
   "rebate_rm": null,
@@ -35,6 +38,18 @@
       "title": "Explanatory Notes Form B YA 2025, item B1",
       "quote": "Claim for depreciation on the use of business assets is disallowed. However, it is allowed in the form of capital allowance which is deductible from the adjusted business / partnership income. The applicable rate of allowance depends on the type of asset.",
       "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/PR_12_2014.pdf",
+      "title": "LHDN Public Ruling No. 12/2014, Qualifying Plant and Machinery for Claiming Capital Allowances, para 5 (table re-assembled)",
+      "quote": "The rates of allowances provided under Schedule 3 of the ITA and P.U.(A) 52/2000 are prescribed for the three main categories of assets: Category Of Qualifying Asset / Initial Allowance / Annual Allowance: Heavy machinery, motor vehicle 20 20; Plant and machinery 20 14; Others 20 10. The three (3) rates mentioned above shall apply to any asset regardless of the type of industry or business.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/en/syarikat/perniagaan-digital/",
+      "title": "LHDN Perniagaan Digital page (last updated 19/05/2026), capital allowance rates",
+      "quote": "Initial Allowance - All types of asset (20%) - Annual Allowance - Computer and ICT Equipment (40%) - Motor vehicles, heavy machinery (20 %) - Plant and machinery (14%) - Office equipment, furniture and fittings and others (10%)",
+      "accessed": "2026-12-07"
     }
   ],
   "steps": [
@@ -56,9 +71,7 @@
     "Budget 2026 Appendix 21 describes these rates for 'Companies'; the same Schedule 3 rates apply to any person carrying on a business."
   ],
   "efiling_field": "Form B: capital allowance is deducted from adjusted income in Working Sheet HK-1; computed in HK-1.2 / HK-1.2A",
-  "ya2027": "No change to standard rates announced. Budget 2027 extends the 20% IA / 40% AA accelerated allowance to 31 Dec 2030 (see aca-budget-2026 entry).",
+  "ya2027": "No change to standard rates announced. Budget 2027 Appendix 28 proposes extending the 20% IA / 40% AA accelerated allowance for locally made machinery and ICT to expenditure incurred up to 31 Dec 2030 (see aca-budget-2026 entry). Status at 7 Dec 2026: a Budget proposal only; no gazetted rules extending it were found.",
   "confidence": "high",
-  "open_questions": [
-    "P.U.(A) 52/2000 (annual allowance rates) itself was not read; rates confirmed through MOF Budget 2026 and PR 6/2015."
-  ]
+  "open_questions": []
 }

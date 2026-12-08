@@ -5,6 +5,9 @@
   "summary": "A loss from your business in 2026 can be deducted from your total income for YA 2026, including salary, rental and other income.",
   "topic": "self-employed",
   "kind": "deduction",
+  "audience": [
+    "self-employed"
+  ],
   "cap_rm": null,
   "cap_basis": "none",
   "rebate_rm": null,

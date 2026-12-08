@@ -1,0 +1,58 @@
+{
+  "slug": "tourism-attraction-entrance-fees",
+  "name_en": "Entrance fees to tourist attractions and cultural or arts programmes",
+  "name_ms": "Fi masuk ke tempat tarikan pelancongan dan program kebudayaan dan kesenian",
+  "summary": "New for YA 2026 (Visit Malaysia Year 2026): up to RM1,000 for entrance fees to tourist attractions such as museums, theme parks, national and marine parks, zoos and geoparks, and to cultural and arts programmes.",
+  "topic": "lifestyle",
+  "kind": "relief",
+  "audience": [
+    "everyone"
+  ],
+  "cap_rm": 1000,
+  "cap_basis": "per individual",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "dec-31",
+  "deadline_note": "Only entrance fees paid in 2026 count for YA 2026.",
+  "who": "Resident individual who pays the entrance fee and has a receipt. Spending by a spouse is deemed spent by the assessed spouse under joint assessment (s.46(3) lists paragraph (sa)).",
+  "law": {
+    "ref": "ITA 1967 s.46(1)(sa)",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967 (Act 53), s.46(1)(sa)",
+      "quote": "(sa) an amount limited to a maximum of one thousand ringgit expended or deemed to have been expended under subsection (3) in that basis year by the individual as evidenced by a receipt on the amount expended for the payment of entrance fee to a tourist attraction, or for a cultural and arts programme;",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+      "title": "LHDN Public Ruling No. 5/2026, para 6.14",
+      "quote": "Effective from the YA 2026, a tax deduction under paragraph 46(1)(sa) of the ITA has been introduced to support the government’s efforts in organising the Visit Malaysia Year 2026. An incentive to Malaysians travelling domestically through tax relief of up to RM1,000 on expenses for entrance fees as follows: (a) tourism centre such as museum, theme park, national park, marine park, wildlife park, zoo, and geopark; and (b) cultural and arts programme.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://belanjawan.mof.gov.my/pdf/belanjawan2026/ucapan/tax-measures.pdf",
+      "title": "Budget 2026 tax measures, Appendix 6",
+      "quote": "it is proposed individual income tax relief be given up to RM1,000 for expenses on entrance fee as follows: i. tourist attractions such as museums, theme parks, national parks, marine parks, zoos and geoparks; and ii. cultural and art programmes. Effective Date For the year of assessment 2026.",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Keep receipts or e-tickets for attraction and cultural/arts programme entry in 2026.",
+    "Claim up to RM1,000 in the tourism relief field when you file."
+  ],
+  "need": [
+    "Receipt or e-ticket showing the amount paid and the venue or programme"
+  ],
+  "watch_out": [
+    "Only entrance fees count; hotels, travel packages and transport are not covered (unlike the 2020-2022 tourism relief).",
+    "The ruling frames this as domestic travel; overseas attraction tickets are unlikely to qualify."
+  ],
+  "efiling_field": "Not on Form BE 2025 (new relief for YA 2026; YA 2026 form not yet released)",
+  "ya2027": "Budget 2027 proposes extending this relief for one more year, to YA 2027 (Budget 2027 tax measures, Appendix 8: 'it is proposed that individual income tax relief for tourism expenses be extended for one year. Effective Date For the year of assessment 2027.' https://belanjawan.mof.gov.my/pdf/belanjawan2027/ucapan/tax-measures.pdf). This is a proposal until the Finance Bill is passed and gazetted.",
+  "confidence": "high",
+  "open_questions": []
+}

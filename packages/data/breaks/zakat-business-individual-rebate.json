@@ -2,9 +2,13 @@
   "slug": "zakat-business-individual-rebate",
   "name_en": "Zakat paid by a sole proprietor (tax rebate)",
   "name_ms": "Rebat zakat (termasuk zakat perniagaan individu)",
-  "summary": "For individuals, zakat (including on business) paid to a state religious authority is a rebate that reduces tax ringgit for ringgit, up to the tax charged; the 2.5% zakat perniagaan deduction is only for companies and other non-individuals.",
+  "summary": "Sole proprietors and partners: zakat on business is claimed as the same individual zakat rebate, ringgit for ringgit up to your tax (see Zakat and fitrah rebate); the 2.5% zakat perniagaan deduction is only for companies and other non-individuals.",
   "topic": "self-employed",
-  "kind": "rebate",
+  "kind": "rule",
+  "audience": [
+    "self-employed",
+    "muslim"
+  ],
   "cap_rm": null,
   "cap_basis": "none",
   "rebate_rm": null,
@@ -41,7 +45,8 @@
   ],
   "watch_out": [
     "Any rebate above your tax charged is lost, not refunded.",
-    "Zakat deducted through salary (potongan gaji) also counts; avoid double counting."
+    "Zakat deducted through salary (potongan gaji) also counts; avoid double counting.",
+    "Claim business zakat together with your other zakat under the zakat and fitrah rebate, as one amount."
   ],
   "efiling_field": "Form B, item B32 (Total rebate): Zakat and fitrah",
   "ya2027": null,

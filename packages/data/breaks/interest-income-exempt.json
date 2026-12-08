@@ -5,6 +5,9 @@
   "summary": "Interest a resident individual earns on deposits with licensed banks, Islamic banks, development financial institutions, Tabung Haji, MBSB, Borneo Housing Finance and registered co-operatives is exempt.",
   "topic": "investing",
   "kind": "exemption",
+  "audience": [
+    "investor"
+  ],
   "cap_rm": null,
   "cap_basis": "none",
   "rebate_rm": null,

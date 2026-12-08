@@ -11,6 +11,7 @@ Year of assessment (YA) 2026 = income earned 1 Jan to 31 Dec 2026, filed in 2027
   "summary": "One plain sentence: what it is and the cap.",
   "topic": "employee | family | health | education | savings-retirement | home | lifestyle | giving-religion | self-employed | investing | rebate | exemption | filing",
   "kind": "relief | rebate | deduction | exemption | incentive | rule",
+  "audience": ["everyone"],                 // one or more of: everyone, employee, self-employed, married, parent, carer, disabled, student, senior, homeowner, landlord, investor, muslim, donor
   "cap_rm": 2500,                           // max amount of relief/deduction/exemption in RM for YA 2026, or null
   "cap_basis": "per individual | per child | per couple | per parent | percent-of-aggregate-income | none",
   "rebate_rm": null,                        // for rebates: RM off tax directly

@@ -1,0 +1,50 @@
+{
+  "slug": "amended-return-6-months",
+  "name_en": "Amending a return that understated tax",
+  "name_ms": "Borang nyata pindaan",
+  "summary": "You can file one amended return within six months after the due date to declare more income or less relief; the extra tax is increased by 10%.",
+  "topic": "filing",
+  "kind": "rule",
+  "audience": [
+    "everyone"
+  ],
+  "cap_rm": null,
+  "cap_basis": "none",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "other",
+  "deadline_note": "For YA 2026, by 31 Oct 2027 (Form BE) or 31 Dec 2027 (Form B), six months after the due dates.",
+  "who": "Anyone who filed a YA 2026 return on time and finds they under-declared, before LHDN has raised an assessment under s.91.",
+  "law": {
+    "ref": "ITA 1967 s.77B",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967 (online version as at 1 January 2026), s.77B(2)",
+      "quote": "An amended return under subsection (1) shall only be made after the due date for the furnishing of the return in accordance with subsection subsection 77(1) or subsection 77A(1) or (1B), but not later than six months from that date.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967 (online version as at 1 January 2026), s.77B(4) and (5)",
+      "quote": "The tax or additional tax payable under subsection (1) shall be increased by a sum equal to ten per cent of the amount of such tax or additional tax. ... The amendment under subsection (1) shall only be made once.",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Wait until after the original due date, then file the amended return on MyTax.",
+    "Pay the extra tax plus 10% on the day you file the amended return."
+  ],
+  "need": [],
+  "watch_out": [
+    "This route only increases tax. To reduce tax for a mistake, use the error or mistake relief instead.",
+    "Only one amendment is allowed."
+  ],
+  "efiling_field": "MyTax amended return (e-BE / e-B pindaan).",
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": []
+}

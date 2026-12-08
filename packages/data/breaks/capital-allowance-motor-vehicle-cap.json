@@ -5,6 +5,9 @@
   "summary": "For a car not licensed for commercial transport, the cost you can claim capital allowance on is capped at RM100,000 if the car is new and costs RM150,000 or less, and at RM50,000 otherwise.",
   "topic": "self-employed",
   "kind": "rule",
+  "audience": [
+    "self-employed"
+  ],
   "cap_rm": 100000,
   "cap_basis": "none",
   "rebate_rm": null,

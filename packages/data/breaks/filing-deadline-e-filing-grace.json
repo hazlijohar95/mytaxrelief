@@ -1,0 +1,62 @@
+{
+  "slug": "filing-deadline-e-filing-grace",
+  "name_en": "Filing deadlines and e-Filing grace period",
+  "name_ms": "Tarikh akhir pengemukaan borang nyata dan tempoh lanjutan e-Filing",
+  "summary": "The YA 2026 return is due 30 April 2027 (Form BE, no business income) or 30 June 2027 (Form B, business income); LHDN has given 15 extra days for e-Filing in past programmes.",
+  "topic": "filing",
+  "kind": "rule",
+  "audience": [
+    "everyone"
+  ],
+  "cap_rm": null,
+  "cap_basis": "none",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "filing",
+  "deadline_note": "Form BE by 30 April 2027; Form B by 30 June 2027. The YA 2025 programme gave e-Filing grace to 15 May and 15 July.",
+  "who": "Resident individuals with chargeable income, or who filed or were required to file the previous year.",
+  "law": {
+    "ref": "ITA 1967 s.77(1), (1B); LHDN RF Filing Programme",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967 (online version as at 1 January 2026), s.77(1)",
+      "quote": "(a) in the case of that person who is carrying on a business, not later than 30 June in the year following that year of assessment; or ... (b) in any other case than the case in paragraph (a), not later than 30 April in the year following the year of assessment",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/rf-filing-programme-for-2026.pdf",
+      "title": "LHDN Return Form (RF) Filing Programme for the Year 2026, Guide Note 1(ii)",
+      "quote": "RF furnished through e-Filing after the due date for submission of the relevant RF shall be deemed to be received within the stipulated period if it is received within the grace period after the due date for submission of the mentioned RF.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/rf-filing-programme-for-2026.pdf",
+      "title": "LHDN Return Form (RF) Filing Programme for the Year 2026, Guide Note 1, Example 1",
+      "quote": "The due date for submission of Form BE for Year of Assessment 2025 is 30 April 2026. Grace period is given until 15 May 2026 for the e-Filing of Form BE (Form e-BE) for Year of Assessment 2025. If a taxpayer furnished his Form e-BE for Year of Assessment 2025 on 16 May 2026, the receipt of his RF shall be considered late as from 1 May 2026",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "File on MyTax (e-Filing is mandatory for individuals from YA 2023).",
+    "Aim for 30 April 2027 (Form BE) or 30 June 2027 (Form B); treat the grace period as a buffer only.",
+    "Pay any balance of tax by the same date."
+  ],
+  "need": [
+    "Form EA",
+    "Receipts for reliefs claimed"
+  ],
+  "watch_out": [
+    "If you file after the grace period, LHDN counts you late from the original due date, not from the end of the grace period.",
+    "The grace period also covers paying the balance of tax only for e-Filed returns."
+  ],
+  "efiling_field": "MyTax e-BE / e-B.",
+  "ya2027": null,
+  "confidence": "medium",
+  "open_questions": [
+    "LHDN had not published the RF Filing Programme for 2027 (covering YA 2026) when checked on 7 Dec 2026; the 15-day grace period is from the 2026 programme for YA 2025."
+  ]
+}

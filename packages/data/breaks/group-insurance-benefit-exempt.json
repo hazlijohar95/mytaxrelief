@@ -1,0 +1,53 @@
+{
+  "slug": "group-insurance-benefit-exempt",
+  "name_en": "Employer-paid group accident insurance",
+  "name_ms": "Premium insurans berkumpulan (manfaat berupa barangan)",
+  "summary": "Group insurance premiums your employer pays to cover workers in case of accident are not taxed as a benefit.",
+  "topic": "employee",
+  "kind": "exemption",
+  "audience": [
+    "employee"
+  ],
+  "cap_rm": null,
+  "cap_basis": "none",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "other",
+  "deadline_note": "No action by 31 December. The employer applies the exemption in payroll.",
+  "who": "Employees covered by an employer group insurance policy against accidents. Also covers obligatory insurance for foreign workers in place of SOCSO. Does not apply to an employee who has control over the employer (controlling shareholder, partner or sole proprietor).",
+  "law": {
+    "ref": "Public Ruling 11/2019 paras 8.2.5 and 8.2.6",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/PR_11_2019.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/PR_11_2019.pdf",
+      "title": "LHDN Public Ruling 11/2019 Benefits in Kind, para 8.2",
+      "quote": "However, there are certain benefits-in-kind which are either exempted from tax or are regarded as not taxable. ... Insurance premiums which are obligatory for foreign workers as a replacement to SOCSO contributions. Group insurance premium to cover workers in the event of an accident.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://ef.hasil.gov.my/eBE2026/Pdf/Nota_BE_e.pdf",
+      "title": "LHDN Explanatory Notes Form BE YA 2025, item B1",
+      "quote": "Salary, bonus, director’s fee, commission and any perquisite [such as share option scheme (Public Ruling No. 11/2012) [Original and amended], insurance premium / school and tuition fee paid by the employer] have to be declared.",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Nothing to declare for group accident insurance premiums."
+  ],
+  "need": [
+    "Form EA"
+  ],
+  "watch_out": [
+    "Life or medical insurance premiums your employer pays on a policy for you personally are listed by LHDN as a perquisite to declare.",
+    "Only the group accident cover is named in the ruling; check with your employer how other group policies are reported."
+  ],
+  "efiling_field": "Not declared on Form BE: an exempt benefit in kind is left out of the benefits-in-kind figure (Working Sheet HK-2.4). Form item numbers for YA 2026 are based on the YA 2025 Form BE and may change.",
+  "ya2027": null,
+  "confidence": "medium",
+  "open_questions": [
+    "Public Ruling 11/2019 names only group insurance 'in the event of an accident'. Whether group hospitalisation or group term life premiums are also exempt is not stated in the sources I read."
+  ]
+}

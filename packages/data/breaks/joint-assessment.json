@@ -5,6 +5,9 @@
   "summary": "A married couple living together can file separately (the default) or elect to combine one spouse's total income into the other's return; the choice changes which reliefs each can claim.",
   "topic": "family",
   "kind": "rule",
+  "audience": [
+    "married"
+  ],
   "cap_rm": null,
   "cap_basis": "none",
   "rebate_rm": null,
@@ -47,6 +50,12 @@
       "title": "LHDN Public Ruling No. 5/2026, Examples 29-30 (breastfeeding)",
       "quote": "Alicia is eligible to claim a tax deduction of RM750 for the purchase of breastfeeding equipment for the YA 2026 because the assessment is made in her name. ... The deduction on the purchase of breastfeeding equipment for RM750 is not allowable as the assessment is made in her husband’s name.",
       "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967, updated text as at 1 January 2026, s.46(1)(c) (no 'deemed expended' wording)",
+      "quote": "an amount limited to a maximum of eight thousand ringgit in respect of medical treatment, dental treatment, complete medical examination, special needs or carer expenses expended in that basis year by that individual for his parents or grandparents",
+      "accessed": "2026-12-07"
     }
   ],
   "steps": [
@@ -60,17 +69,13 @@
   ],
   "watch_out": [
     "The electing spouse loses their own RM9,000 self relief and most personal reliefs; the other spouse gains the RM4,000 spouse relief instead.",
-    "Under joint assessment, spending by the electing spouse on reliefs such as childcare, disability equipment, medical, lifestyle and SSPN is treated as spent by the assessed spouse; the parent medical relief (s.46(1)(c)) and breastfeeding (s.46(1)(q)) are not on that list.",
+    "Under joint assessment, spending by the electing spouse on reliefs such as childcare, disability equipment, medical, lifestyle and SSPN is treated as spent by the assessed spouse; the parent medical relief (s.46(1)(c)) and breastfeeding (s.46(1)(q)) are not on that list, so the electing spouse's own spending on those is lost.",
     "Breastfeeding relief is lost if the joint assessment is in the husband's name.",
     "Under separate assessment, spouse relief is not available, and childcare, SSPN and child reliefs cannot be double-claimed by both spouses.",
     "Couples who separated or divorced during 2026 cannot elect joint assessment."
   ],
   "efiling_field": "Form BE 2025 Part A item A6 (type of assessment codes 1-5); spouse's income at items B11-B12",
-  "ya2027": null,
+  "ya2027": "Budget 2027 proposes no change to joint assessment; none of its tax measures (Appendices 1-36) cover it (https://belanjawan.mof.gov.my/pdf/belanjawan2027/ucapan/tax-measures.pdf).",
   "confidence": "high",
-  "open_questions": [
-    "Budget 2027 tax measures propose no change to joint assessment.",
-    "The RM400/RM800 tax rebate interaction with joint assessment belongs to the rebate file and was not verified here.",
-    "Whether the electing spouse's own spending on reliefs not listed in s.46(3) (for example parent medical) can be claimed by the assessed spouse is not addressed in the sources checked."
-  ]
+  "open_questions": []
 }

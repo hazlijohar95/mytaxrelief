@@ -5,6 +5,10 @@
   "summary": "Up to RM6,000 for buying necessary basic supporting equipment, such as a wheelchair or hearing aid, for yourself, your spouse, child or parent who is a registered disabled person.",
   "topic": "family",
   "kind": "relief",
+  "audience": [
+    "disabled",
+    "carer"
+  ],
   "cap_rm": 6000,
   "cap_basis": "per individual",
   "rebate_rm": null,
@@ -49,13 +53,11 @@
   "watch_out": [
     "Spectacles and optical lenses are excluded.",
     "No relief if the user is not registered with JKM, even if clearly disabled (PR 5/2026 Example 4).",
-    "Grandparents are not listed; only self, spouse, child or parent."
+    "Grandparents are not listed; only self, spouse, child or parent.",
+    "PR 5/2026 para 6.3.2 gives examples of basic supporting equipment, not a full list; an item not named there must still be necessary basic supporting equipment for the disabled person's use."
   ],
   "efiling_field": "Form BE 2025 Part G item G3 (YA 2026 form not yet released)",
-  "ya2027": null,
+  "ya2027": "Budget 2027 proposes no change to this relief; its individual relief measures (Appendices 2-9) do not cover it (https://belanjawan.mof.gov.my/pdf/belanjawan2027/ucapan/tax-measures.pdf).",
   "confidence": "high",
-  "open_questions": [
-    "Budget 2027 tax measures propose no change to this relief.",
-    "No official exhaustive list of 'basic supporting equipment' was found; PR 5/2026 gives examples only."
-  ]
+  "open_questions": []
 }

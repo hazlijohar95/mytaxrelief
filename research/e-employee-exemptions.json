@@ -1,0 +1,1433 @@
+[
+  {
+    "slug": "travel-petrol-toll-allowance-exempt",
+    "name_en": "Travel, petrol and toll allowance for official duties",
+    "name_ms": "Elaun perjalanan, elaun petrol atau kadar tol (pengecualian)",
+    "summary": "Travel allowance, petrol allowance, petrol card or toll paid by your employer for official duties is tax-free up to RM6,000 a year.",
+    "topic": "employee",
+    "kind": "exemption",
+    "audience": [
+      "employee"
+    ],
+    "cap_rm": 6000,
+    "cap_basis": "per individual",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "other",
+    "deadline_note": "No action by 31 December. The employer applies the exemption in payroll and reports it on Form EA.",
+    "who": "Employees who receive travelling allowance, petrol allowance, petrol card or toll payments for travel in exercising their employment. Not available to an employee who has control over the employer (e.g. a controlling shareholder-director or sole proprietor).",
+    "law": {
+      "ref": "Income Tax (Exemption) Order 2009 [P.U.(A) 152/2009]; Public Ruling 5/2019 para 7.2.1; Public Ruling 11/2019 para 8.2.12",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/PR_05_2019_2.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/spesifikasi-kaedah-pengiraan-berkomputer-pcb-2026.pdf",
+        "title": "LHDN Specification for MTD Calculations Using Computerized Calculation for 2026, list of tax exempt allowances",
+        "quote": "Petrol card, petrol allowance, travelling allowance or toll payment or any of its combination for official duties. If the amount received exceeds RM6,000 a year, the employee can make a further deduction in respect of the amount spent for official duties. Records pertaining to the claim for official duties and the exempted amount must be kept for a period of 7 years for audit purpose.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/PR_05_2019_2.pdf",
+        "title": "LHDN Public Ruling 5/2019 Perquisites from Employment, para 7.2.1",
+        "quote": "Travelling allowance, petrol allowance or toll rate received by an employee for travelling in exercising an employment is exempted up to an amount of RM6,000 per year.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/PR_11_2019.pdf",
+        "title": "LHDN Public Ruling 11/2019 Benefits in Kind, para 8.2.12(c)",
+        "quote": "Enjoy the exemption on free petrol benefit but limited to RM6,000 per year for travelling in exercising an employment and the excess exceeding RM6,000 to be chargeable to tax.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Check your EA form Part F to see how much travel, petrol and toll allowance your employer treated as exempt.",
+      "If you received more than RM6,000 and spent more than that on official travel, keep a mileage log and receipts.",
+      "Claim the official-duty spending above RM6,000 as a deduction against your employment income when filing."
+    ],
+    "need": [
+      "Form EA",
+      "Mileage or travel log for official trips",
+      "Petrol, toll and travel receipts (keep 7 years)"
+    ],
+    "watch_out": [
+      "Travel between home and office is not official duty.",
+      "The RM6,000 is one combined limit for travel, petrol and toll, not RM6,000 each.",
+      "If you have a company car with free petrol, you choose between the prescribed petrol value with no exemption, or actual petrol cost with this RM6,000 exemption.",
+      "A fixed car allowance that is not for official travel is fully taxable."
+    ],
+    "efiling_field": "Not declared on Form BE: exempt amounts are left out of employment income (Form EA Part F). Any official-duty deduction above RM6,000 reduces the employment income figure in Working Sheet HK-2. Form item numbers for YA 2026 are based on the YA 2025 Form BE and may change.",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "care-allowance-child-parent-exempt",
+    "name_en": "Childcare and elderly care allowance from employer",
+    "name_ms": "Elaun penjagaan bagi anak, ibu atau bapa, atau datuk atau nenek (pengecualian)",
+    "summary": "Care allowance your employer pays you, or pays straight to a care centre, for your child aged 12 or under, parents, adoptive parents or grandparents is tax-free up to RM3,000 a year.",
+    "topic": "employee",
+    "kind": "exemption",
+    "audience": [
+      "employee",
+      "parent",
+      "carer"
+    ],
+    "cap_rm": 3000,
+    "cap_basis": "per individual",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "other",
+    "deadline_note": "No action by 31 December. The employer applies the exemption in payroll.",
+    "who": "Employees who receive a care allowance from their employer for a child aged 12 and below, or for parents, adoptive parents or grandparents. Each spouse who is an employee gets their own limit. Not available to an employee who controls the employer.",
+    "law": {
+      "ref": "Income Tax (Exemption) Order 2009 [P.U.(A) 152/2009] para 2(3)(c), as amended by P.U.(A) 113/2025 from YA 2025",
+      "url": "https://belanjawan.mof.gov.my/pdf/belanjawan2025/ucapan/tax-measure.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://belanjawan.mof.gov.my/pdf/belanjawan2025/ucapan/tax-measure.pdf",
+        "title": "Budget 2025 Tax Measures, Appendix 3",
+        "quote": "The individual income tax exemption of up to RM3,000 per year given on child care allowance received by employees or paid directly by employers to child care centres be expanded to include elderly care (parents/grandparents).",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/spesifikasi-kaedah-pengiraan-berkomputer-pcb-2026.pdf",
+        "title": "LHDN Specification for MTD Calculations Using Computerized Calculation for 2026, list of tax exempt allowances",
+        "quote": "Child care allowance in respect of children up to 12 years of age. Tax exemption limit income on child care allowance received by the employee or paid directly by the employer to the child care centre increased to RM3,000 per year.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/PR_05_2019_2.pdf",
+        "title": "LHDN Public Ruling 5/2019 Perquisites from Employment, para 7.2.4(b) and Example 24",
+        "quote": "For the purposes of this exemption, child means a child of the age of 12 years and below ... Both Ziad and his wife are each entitled for an exemption on child care allowance",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Ask HR whether your employer offers a childcare or elderly care allowance, or will pay the care centre directly.",
+      "Give HR proof of the child's age or your relationship to the parent or grandparent if asked.",
+      "Check that Form EA Part F shows the exempt amount."
+    ],
+    "need": [
+      "Form EA",
+      "Birth certificate or proof of relationship",
+      "Care centre invoices if the employer pays the centre"
+    ],
+    "watch_out": [
+      "RM3,000 is one total limit for child, parent and grandparent care allowance combined.",
+      "A child aged 13 or older does not qualify.",
+      "This is separate from the childcare fees relief you claim on your own return. Fees your employer paid for you are not your own spending, so don't also claim them as relief.",
+      "Allowance above RM3,000 is taxable employment income."
+    ],
+    "efiling_field": "Not declared on Form BE: the exempt amount is left out of employment income (Form EA Part F). Form item numbers for YA 2026 are based on the YA 2025 Form BE and may change.",
+    "ya2027": null,
+    "confidence": "medium",
+    "open_questions": [
+      "The amending order P.U.(A) 113/2025 was read from a downloaded copy; I could not find its lom.agc.gov.my URL, so the cited sources are the Budget 2025 proposal and the LHDN 2026 MTD specification (which still describes only child care)."
+    ]
+  },
+  {
+    "slug": "long-service-excellence-award-exempt",
+    "name_en": "Long service, excellence or innovation award",
+    "name_ms": "Anugerah perkhidmatan cemerlang, perkhidmatan lama, inovasi atau produktiviti",
+    "summary": "Awards from your employer for long service (over 10 years), past achievement, service excellence, innovation or productivity are tax-free up to RM2,000 a year in total.",
+    "topic": "employee",
+    "kind": "exemption",
+    "audience": [
+      "employee"
+    ],
+    "cap_rm": 2000,
+    "cap_basis": "per individual",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "other",
+    "deadline_note": "No action needed. The limit applies per year of assessment.",
+    "who": "Employees receiving such an award in cash or in kind. The long service award qualifies only after more than 10 years with the same employer (or group). Not available to an employee who controls the employer.",
+    "law": {
+      "ref": "ITA 1967 Schedule 6 para 25C",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967 (online version as at 1 January 2026), Schedule 6 para 25C",
+        "quote": "Perquisite consisting of long service, past achievement, service excellence, innovation or productivity award, whether in money or otherwise, provided to an employee pursuant to his employment, limited to a maximum amount or value of two thousand ringgit for each employee for a year of assessment provided that exemption in respect of long service award shall apply only after the employee has exercised an employment for more than ten years with the same employer.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/PR_05_2019_2.pdf",
+        "title": "LHDN Public Ruling 5/2019 Perquisites from Employment, Example 11",
+        "quote": "The total value of perquisite received by Andrew in the YA 2018, in respect of long service and excellent service is RM8,000. Out of this amount, RM2,000 will be tax exempt by virtue of paragraph 25C, Schedule 6, ITA.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Check Form EA Part F for the exempt part of any award.",
+      "Declare only the part above RM2,000 as employment income."
+    ],
+    "need": [
+      "Form EA",
+      "Award letter showing the value and type of award"
+    ],
+    "watch_out": [
+      "RM2,000 is one limit for all these awards combined in the year, not per award.",
+      "A long service award at 10 years exactly does not qualify; service must be more than 10 years.",
+      "A certificate with no money value is not income at all."
+    ],
+    "efiling_field": "Not declared on Form BE: the exempt amount is left out of employment income (Form EA Part F). Form item numbers for YA 2026 are based on the YA 2025 Form BE and may change.",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "parking-allowance-exempt",
+    "name_en": "Parking allowance or parking paid by employer",
+    "name_ms": "Kadar atau elaun letak kereta (pengecualian)",
+    "summary": "Parking allowance, or parking your employer pays directly to the operator, is tax-free if the amount is reasonable.",
+    "topic": "employee",
+    "kind": "exemption",
+    "audience": [
+      "employee"
+    ],
+    "cap_rm": null,
+    "cap_basis": "none",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "other",
+    "deadline_note": "No action by 31 December. The employer applies the exemption in payroll.",
+    "who": "Employees receiving parking rate or parking allowance. Does not apply to an employee who has control over the employer (controlling shareholder, partner or sole proprietor).",
+    "law": {
+      "ref": "Income Tax (Exemption) Order 2009 [P.U.(A) 152/2009]; Public Ruling 5/2019 para 7.2.2",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/PR_05_2019_2.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/PR_05_2019_2.pdf",
+        "title": "LHDN Public Ruling 5/2019 Perquisites from Employment, para 7.2.2",
+        "quote": "Parking rate or parking allowance received by an employee is exempted from tax. This exemption includes parking rate paid by the employer directly to the parking operator.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/PR_05_2019_2.pdf",
+        "title": "LHDN Public Ruling 5/2019 Perquisites from Employment, para 7.2.2(b)",
+        "quote": "The amount of parking rate or parking allowance provided by the employer to his employee has to be reasonable and not excessive.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/spesifikasi-kaedah-pengiraan-berkomputer-pcb-2026.pdf",
+        "title": "LHDN Specification for MTD Calculations Using Computerized Calculation for 2026, list of tax exempt allowances",
+        "quote": "Parking rate and parking allowance. This includes parking rate paid by the employer directly to the parking operator.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Check Form EA Part F shows the parking amount as exempt.",
+      "Leave it out of your employment income."
+    ],
+    "need": [
+      "Form EA"
+    ],
+    "watch_out": [
+      "There is no fixed ringgit limit, but an excessive amount can be taxed.",
+      "A general car allowance labelled for other purposes is not parking allowance."
+    ],
+    "efiling_field": "Not declared on Form BE: the exempt amount is left out of employment income (Form EA Part F). Form item numbers for YA 2026 are based on the YA 2025 Form BE and may change.",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "meal-allowance-exempt",
+    "name_en": "Meal allowance",
+    "name_ms": "Elaun makan (pengecualian)",
+    "summary": "A regular meal allowance paid at the same rate to all staff, and overtime or outstation meal allowances paid at rates set in a written company policy, are tax-free.",
+    "topic": "employee",
+    "kind": "exemption",
+    "audience": [
+      "employee"
+    ],
+    "cap_rm": null,
+    "cap_basis": "none",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "other",
+    "deadline_note": "No action by 31 December. The employer applies the exemption in payroll.",
+    "who": "Employees. A regular meal allowance must be paid at the same rate to all employees; overtime, outstation and per diem meal allowances must follow the employer's internal circular or written instruction. Does not apply to an employee who has control over the employer (controlling shareholder, partner or sole proprietor).",
+    "law": {
+      "ref": "Income Tax (Exemption) Order 2009 [P.U.(A) 152/2009]; Public Ruling 5/2019 para 7.2.3",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/PR_05_2019_2.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/PR_05_2019_2.pdf",
+        "title": "LHDN Public Ruling 5/2019 Perquisites from Employment, para 7.2.3",
+        "quote": "Meal allowance received by an employee on a regular basis, for example on a daily or monthly basis, given at the same rate to all employees is exempted from tax.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/PR_05_2019_2.pdf",
+        "title": "LHDN Public Ruling 5/2019 Perquisites from Employment, para 7.2.3(c)",
+        "quote": "However, the meal allowance and per diem allowance are only exempted if they are given based on the rate fixed in the internal circular or written instruction of the employer.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/spesifikasi-kaedah-pengiraan-berkomputer-pcb-2026.pdf",
+        "title": "LHDN Specification for MTD Calculations Using Computerized Calculation for 2026, list of tax exempt allowances",
+        "quote": "Meal allowance received on a regular basis and given at the same rate to all employees. Meal allowance provided for purposes such as overtime or outstation / overseas trips and other similar purposes in exercising an employment are only exempted if given based on the rate fixed in the internal circular or written instruction of the employer.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Check Form EA Part F shows the meal allowance as exempt.",
+      "For outstation claims, make sure your employer has a written per diem rate policy."
+    ],
+    "need": [
+      "Form EA",
+      "Employer's written allowance policy (held by employer)"
+    ],
+    "watch_out": [
+      "A meal allowance paid only to some staff at different rates may be taxable unless it is an overtime or outstation allowance under a written policy.",
+      "The amount must be reasonable and not excessive."
+    ],
+    "efiling_field": "Not declared on Form BE: the exempt amount is left out of employment income (Form EA Part F). Form item numbers for YA 2026 are based on the YA 2025 Form BE and may change.",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "phone-broadband-benefit-exempt",
+    "name_en": "Employer-provided phone and phone or broadband bills",
+    "name_ms": "Hadiah telefon dan bil bulanan telefon atau jalur lebar (pengecualian)",
+    "summary": "One phone, one fixed line, one PDA and their monthly bills, plus one broadband subscription, paid or provided by your employer are fully tax-free; a fixed phone allowance is taxable.",
+    "topic": "employee",
+    "kind": "exemption",
+    "audience": [
+      "employee"
+    ],
+    "cap_rm": null,
+    "cap_basis": "none",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "other",
+    "deadline_note": "No action by 31 December. The employer applies the exemption in payroll.",
+    "who": "Employees given a fixed line telephone, mobile phone, pager or PDA, or whose employer pays the monthly bills or broadband subscription, where the line is registered in the employee's or employer's name. Limited to one unit per asset category. Does not apply to an employee who has control over the employer (controlling shareholder, partner or sole proprietor).",
+    "law": {
+      "ref": "Income Tax (Exemption) Order 2009 [P.U.(A) 152/2009]; Public Ruling 5/2019 para 7.4; Public Ruling 11/2019 para 8.2.10",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/PR_05_2019_2.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/spesifikasi-kaedah-pengiraan-berkomputer-pcb-2026.pdf",
+        "title": "LHDN Specification for MTD Calculations Using Computerized Calculation for 2026, list of tax exempt allowances",
+        "quote": "Gift of fixed line telephone, mobile phone, pager or Personal Digital Assistant (PDA) registered in the name of the employee or employer including cost of registration and installation.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/spesifikasi-kaedah-pengiraan-berkomputer-pcb-2026.pdf",
+        "title": "LHDN Specification for MTD Calculations Using Computerized Calculation for 2026, list of tax exempt allowances",
+        "quote": "Monthly bills for subscription of broadband, fixed line telephone, mobile phone, pager and PDA registered in the name of the employee or employer including cost of registration and installation.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/PR_05_2019_2.pdf",
+        "title": "LHDN Public Ruling 5/2019 Perquisites from Employment, para 7.4.4",
+        "quote": "In the situation where an employee receives a fixed allowance for telephone, the full amount of that telephone allowance is taxable as part of his gross income from employment under paragraph 13(1)(a) of the ITA.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "If your employer gives a fixed phone allowance, ask whether it can pay the bill directly instead.",
+      "Check Form EA Part F."
+    ],
+    "need": [
+      "Form EA",
+      "Phone or broadband bills in your or your employer's name"
+    ],
+    "watch_out": [
+      "Only one unit per category is exempt: a second mobile phone and its bills are taxable.",
+      "A fixed monthly phone allowance is fully taxable."
+    ],
+    "efiling_field": "Not declared on Form BE: the exempt amount is left out of employment income (Form EA Part F). Form item numbers for YA 2026 are based on the YA 2025 Form BE and may change.",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "employer-loan-interest-subsidy-exempt",
+    "name_en": "Interest subsidy on housing, education or car loans",
+    "name_ms": "Subsidi faedah pinjaman perumahan, pendidikan atau kereta",
+    "summary": "Interest your employer subsidises on your housing, education or car loan is fully tax-free if your total loans are RM300,000 or less; above that only a proportion is exempt.",
+    "topic": "employee",
+    "kind": "exemption",
+    "audience": [
+      "employee"
+    ],
+    "cap_rm": null,
+    "cap_basis": "none",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "other",
+    "deadline_note": "No action by 31 December. The employer applies the exemption in payroll.",
+    "who": "Employees whose employer subsidises interest on a housing loan (any residential property), an education loan for the employee's own education, or a car loan (not a commercial vehicle). Does not apply to an employee who has control over the employer (controlling shareholder, partner or sole proprietor).",
+    "law": {
+      "ref": "Income Tax (Exemption) Order 2009 [P.U.(A) 152/2009]; Public Ruling 5/2019 para 7.3",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/PR_05_2019_2.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/spesifikasi-kaedah-pengiraan-berkomputer-pcb-2026.pdf",
+        "title": "LHDN Specification for MTD Calculations Using Computerized Calculation for 2026, list of tax exempt allowances",
+        "quote": "Subsidized interest for housing, education or car loan is fully exempted from tax if the total amount of loan taken in aggregate does not exceed RM300,000. If the total amount of loan exceeds RM300,000, the amount of subsidized interest to be exempted from tax is limited in accordance with the following formula",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/PR_05_2019_2.pdf",
+        "title": "LHDN Public Ruling 5/2019 Perquisites from Employment, para 7.3.1(c)",
+        "quote": "The exemption of subsidised interest on education loan is only in relation to education loan which is utilised for the employee’s own education.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Get your employer's statement of the interest subsidy and the loan principal.",
+      "If total principal is over RM300,000, the exempt part is subsidy x (lower of balance outstanding or RM300,000) / total principal.",
+      "Declare the taxable remainder as a perquisite."
+    ],
+    "need": [
+      "Form EA",
+      "Loan statements showing principal and balance"
+    ],
+    "watch_out": [
+      "The RM300,000 test is on total principal across housing, education and car loans combined.",
+      "An education loan for your child does not qualify."
+    ],
+    "efiling_field": "Not declared on Form BE: the exempt amount is left out of employment income (Form EA Part F). Form item numbers for YA 2026 are based on the YA 2025 Form BE and may change.",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "medical-dental-childcare-benefit-exempt",
+    "name_en": "Medical, dental and childcare benefits in kind",
+    "name_ms": "Manfaat rawatan perubatan, pergigian dan penjagaan anak",
+    "summary": "Medical treatment (including maternity and registered traditional medicine), dental treatment and childcare benefits your employer provides are not taxed, with no ringgit limit.",
+    "topic": "employee",
+    "kind": "exemption",
+    "audience": [
+      "employee"
+    ],
+    "cap_rm": null,
+    "cap_basis": "none",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "other",
+    "deadline_note": "No action by 31 December. The employer applies the exemption in payroll.",
+    "who": "Employees who receive medical, dental or childcare benefits provided by the employer, such as panel clinic treatment or an employer-run childcare centre. Does not apply to an employee who has control over the employer (controlling shareholder, partner or sole proprietor).",
+    "law": {
+      "ref": "ITA 1967 s.13(1)(b)(i); Public Ruling 11/2019 paras 8.2.1, 8.2.2, 8.2.11",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967 (online version as at 1 January 2026), s.13(1)(b)(i)",
+        "quote": "an amount equal to the value of the use or enjoyment by the employee of any benefit or amenity (not being a benefit or amenity convertible into money) provided for the employee by or on behalf of his employer, excluding— (i) a benefit or amenity consisting of medical or dental treatment or a benefit for child care;",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/PR_11_2019.pdf",
+        "title": "LHDN Public Ruling 11/2019 Benefits in Kind, para 8.2.11(a) and (d)",
+        "quote": "The medical treatment benefit exempted from tax is in respect of modern medicine, traditional medicine and maternity. ... Complementary medicine is not included in this exemption. Some examples of complementary medicine are aromatherapy, reflexology, spa and Thai traditional massage.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Nothing to declare for qualifying medical, dental or childcare benefits.",
+      "If your employer instead pays a cash medical allowance, check how it is reported on Form EA."
+    ],
+    "need": [
+      "Form EA"
+    ],
+    "watch_out": [
+      "Spa, reflexology, aromatherapy and Thai massage are not covered.",
+      "Traditional medicine must be from a practitioner registered with a body recognised under Ministry of Health rules.",
+      "Employer-paid medical costs can't also be claimed under your own medical relief."
+    ],
+    "efiling_field": "Not declared on Form BE: an exempt benefit in kind is left out of the benefits-in-kind figure (Working Sheet HK-2.4). Form item numbers for YA 2026 are based on the YA 2025 Form BE and may change.",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "group-insurance-benefit-exempt",
+    "name_en": "Employer-paid group accident insurance",
+    "name_ms": "Premium insurans berkumpulan (manfaat berupa barangan)",
+    "summary": "Group insurance premiums your employer pays to cover workers in case of accident are not taxed as a benefit.",
+    "topic": "employee",
+    "kind": "exemption",
+    "audience": [
+      "employee"
+    ],
+    "cap_rm": null,
+    "cap_basis": "none",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "other",
+    "deadline_note": "No action by 31 December. The employer applies the exemption in payroll.",
+    "who": "Employees covered by an employer group insurance policy against accidents. Also covers obligatory insurance for foreign workers in place of SOCSO. Does not apply to an employee who has control over the employer (controlling shareholder, partner or sole proprietor).",
+    "law": {
+      "ref": "Public Ruling 11/2019 paras 8.2.5 and 8.2.6",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/PR_11_2019.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/PR_11_2019.pdf",
+        "title": "LHDN Public Ruling 11/2019 Benefits in Kind, para 8.2",
+        "quote": "However, there are certain benefits-in-kind which are either exempted from tax or are regarded as not taxable. ... Insurance premiums which are obligatory for foreign workers as a replacement to SOCSO contributions. Group insurance premium to cover workers in the event of an accident.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://ef.hasil.gov.my/eBE2026/Pdf/Nota_BE_e.pdf",
+        "title": "LHDN Explanatory Notes Form BE YA 2025, item B1",
+        "quote": "Salary, bonus, director’s fee, commission and any perquisite [such as share option scheme (Public Ruling No. 11/2012) [Original and amended], insurance premium / school and tuition fee paid by the employer] have to be declared.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Nothing to declare for group accident insurance premiums."
+    ],
+    "need": [
+      "Form EA"
+    ],
+    "watch_out": [
+      "Life or medical insurance premiums your employer pays on a policy for you personally are listed by LHDN as a perquisite to declare.",
+      "Only the group accident cover is named in the ruling; check with your employer how other group policies are reported."
+    ],
+    "efiling_field": "Not declared on Form BE: an exempt benefit in kind is left out of the benefits-in-kind figure (Working Sheet HK-2.4). Form item numbers for YA 2026 are based on the YA 2025 Form BE and may change.",
+    "ya2027": null,
+    "confidence": "medium",
+    "open_questions": [
+      "Public Ruling 11/2019 names only group insurance 'in the event of an accident'. Whether group hospitalisation or group term life premiums are also exempt is not stated in the sources I read."
+    ]
+  },
+  {
+    "slug": "employer-discounted-goods-services-exempt",
+    "name_en": "Staff discounts on employer's goods and services",
+    "name_ms": "Harga diskaun barangan dan perkhidmatan majikan",
+    "summary": "Discounts on your employer's own consumable goods are tax-free up to RM1,000 a year, and discounts on your employer's own services are fully tax-free.",
+    "topic": "employee",
+    "kind": "exemption",
+    "audience": [
+      "employee"
+    ],
+    "cap_rm": 1000,
+    "cap_basis": "per individual",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "other",
+    "deadline_note": "No action by 31 December. The employer applies the exemption in payroll.",
+    "who": "Employees buying goods the employer makes or trades in, or services the employer provides, where the discount is offered to all employees, is for personal use, and can't be sold or transferred. Does not apply to an employee who has control over the employer (controlling shareholder, partner or sole proprietor).",
+    "law": {
+      "ref": "Public Ruling 11/2019 para 8.2.9",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/PR_11_2019.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/PR_11_2019.pdf",
+        "title": "LHDN Public Ruling 11/2019 Benefits in Kind, para 8.2.9(b)",
+        "quote": "The value of the discount on goods will be exempted up to a maximum of RM1,000. If the value of the discount exceeds RM1,000, only the amount exceeding RM1,000 will be taxable.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/PR_11_2019.pdf",
+        "title": "LHDN Public Ruling 11/2019 Benefits in Kind, para 8.2.9(b)(b)",
+        "quote": "Discounted price for services provided by the employer for the employee’s benefit is fully exempted from tax.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/PR_11_2019.pdf",
+        "title": "LHDN Public Ruling 11/2019 Benefits in Kind, para 8.2.9(c)",
+        "quote": "Benefits received by an employee from a company within the same group of companies as its employer are not exempted from tax.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Keep track of staff discounts on goods over the year.",
+      "Declare any discount value on goods above RM1,000 as a benefit in kind."
+    ],
+    "need": [
+      "Form EA",
+      "Staff purchase records"
+    ],
+    "watch_out": [
+      "Discounts from a sister company in the same group are taxable.",
+      "Discounts offered only to a selected group of staff do not qualify.",
+      "Investment products are not consumable goods; a discount on them is taxable."
+    ],
+    "efiling_field": "Not declared on Form BE: an exempt benefit in kind is left out of the benefits-in-kind figure (Working Sheet HK-2.4). Form item numbers for YA 2026 are based on the YA 2025 Form BE and may change.",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "leave-passage-exempt",
+    "name_en": "Leave passage (holiday travel) from employer",
+    "name_ms": "Laluan cuti",
+    "summary": "Employer-paid holiday travel is tax-free for up to three trips within Malaysia a year, plus one overseas trip capped at RM3,000, for you and your immediate family.",
+    "topic": "employee",
+    "kind": "exemption",
+    "audience": [
+      "employee"
+    ],
+    "cap_rm": 3000,
+    "cap_basis": "per individual",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "other",
+    "deadline_note": "No action by 31 December. The employer applies the exemption in payroll.",
+    "who": "Employees and their immediate family. Does not apply to an employee who has control over the employer (controlling shareholder, partner or sole proprietor).",
+    "law": {
+      "ref": "ITA 1967 s.13(1)(b)(ii)",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967 (online version as at 1 January 2026), s.13(1)(b)(ii)",
+        "quote": "a benefit or amenity consisting of— (A) leave passages including meals and accommodation for travel within Malaysia not exceeding three times in any calendar year; or (B) one leave passage for travel between Malaysia and any place outside Malaysia in any calendar year, limited to a maximum of three thousand ringgit: Provided that the benefit or amenity enjoyed under this subparagraph is confined only to the employee and members of his immediate family;",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/PR_11_2019.pdf",
+        "title": "LHDN Public Ruling 11/2019 Benefits in Kind, para 8.2.7",
+        "quote": "Overseas leave passage of not more than once in any calendar year limited to a maximum amount of RM3,000.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Count the employer-paid holiday trips taken in 2026.",
+      "Declare a fourth or later local trip, a second overseas trip, and any overseas trip cost above RM3,000 as a benefit in kind."
+    ],
+    "need": [
+      "Form EA",
+      "Travel invoices paid by employer"
+    ],
+    "watch_out": [
+      "The RM3,000 cap applies only to the overseas trip; the local trips have no ringgit cap but are limited to three.",
+      "A cash holiday allowance is not a leave passage and is taxable."
+    ],
+    "efiling_field": "Not declared on Form BE: an exempt benefit in kind is left out of the benefits-in-kind figure (Working Sheet HK-2.4). Form item numbers for YA 2026 are based on the YA 2025 Form BE and may change.",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "compensation-loss-of-employment-exempt",
+    "name_en": "Compensation for loss of employment",
+    "name_ms": "Pampasan kerana kehilangan pekerjaan",
+    "summary": "Retrenchment or termination compensation is tax-free up to RM10,000 for each completed year of service with the same employer or group, and fully tax-free if the job loss was due to ill-health.",
+    "topic": "exemption",
+    "kind": "exemption",
+    "audience": [
+      "employee"
+    ],
+    "cap_rm": 10000,
+    "cap_basis": "none",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "other",
+    "deadline_note": "No action by 31 December.",
+    "who": "Employees paid compensation by their employer for loss of employment, including under a voluntary separation scheme that does not re-employ them, who ceased employment on or after 1 July 2008. Not available for a payment by a controlled company to a director who is not a whole-time service director.",
+    "law": {
+      "ref": "ITA 1967 Schedule 6 para 15",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967 (online version as at 1 January 2026), Schedule 6 para 15(1)",
+        "quote": "(a) if the Director General is satisfied that the payment is made on account of loss of employment due to ill-health; or (b) in the case of a payment made in connection with a period of employment with the same employer or with companies in the same group, in respect of so much of the payments as does not exceed an amount ascertained by multiplying the sum of ten thousand ringgit by the number of completed years of service with that employer or those companies",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://ef.hasil.gov.my/eBE2026/Pdf/Nota_BE_e.pdf",
+        "title": "LHDN Explanatory Notes Form BE YA 2025, item B1, Compensation for Loss of Employment",
+        "quote": "Partial exemption – For termination of employment on or after 1 July 2008, compensation other than paragraph (i) above is eligible for exemption of RM10,000 for each completed year of service with the same employer or companies within the same group.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Get the compensation letter showing the amount and your service dates.",
+      "Count completed years of service only (a part year does not count).",
+      "Exempt amount = RM10,000 x completed years; declare the excess using Working Sheet HK-2.7."
+    ],
+    "need": [
+      "Termination or VSS letter",
+      "Form EA or Form CP22A/clearance documents from employer",
+      "Service record showing start and end dates"
+    ],
+    "watch_out": [
+      "Only the compensation itself is exempt. Salary, leave pay and bonus paid when you leave are taxed as normal employment income.",
+      "The extra RM10,000 per year applied only to people who left employment from 1 Jan 2020 to 31 Dec 2021.",
+      "The RM10,000 is per completed year, so the total exempt amount depends on your service."
+    ],
+    "efiling_field": "Taxable excess goes into employment income via Working Sheet HK-2.7 (Form BE item B1). Form item numbers for YA 2026 are based on the YA 2025 Form BE and may change.",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "retirement-gratuity-exempt",
+    "name_en": "Retirement gratuity",
+    "name_ms": "Ganjaran persaraan",
+    "summary": "A gratuity on retirement is fully tax-free if you retire due to ill-health, or at 55 or the compulsory retirement age after 10 years with the same employer or group; otherwise RM1,000 per completed year of service is exempt.",
+    "topic": "exemption",
+    "kind": "exemption",
+    "audience": [
+      "employee",
+      "senior"
+    ],
+    "cap_rm": 1000,
+    "cap_basis": "none",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "other",
+    "deadline_note": "No action by 31 December.",
+    "who": "Employees receiving a gratuity on retirement or on termination of a contract of employment. Full exemption needs ill-health retirement, or retirement at 55 or the compulsory retirement age (or at 50 to 54 under a contract or collective agreement) after 10 years with the same employer or group. Gratuities paid out of public funds on retirement are also fully exempt.",
+    "law": {
+      "ref": "ITA 1967 Schedule 6 paras 25, 25A, 25B, 25D; Public Ruling 9/2016",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967 (online version as at 1 January 2026), Schedule 6 para 25(1)(b)",
+        "quote": "if the retirement takes place on or after reaching the age of 55, or on reaching the compulsory age of retirement from employment specified under any written law and in either case from an employment which has lasted ten years with the same employer or with companies in the same group",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967 (online version as at 1 January 2026), Schedule 6 para 25D",
+        "quote": "Provided that the sums shall not exceed an amount ascertained by multiplying the sum of one thousand ringgit by the number of completed year of service of that individual.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://ef.hasil.gov.my/eBE2026/Pdf/Nota_BE_e.pdf",
+        "title": "LHDN Explanatory Notes Form BE YA 2025, item B1, Gratuity",
+        "quote": "is eligible for an exemption of RM1,000 for each completed year of service. However, for the purpose of computing partial exemption, the period of employment with other companies within the same group is NOT REGARDED as a period of employment with the same employer.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Check your age and years with the employer (or group) at retirement.",
+      "If you meet the full exemption test, the whole gratuity is tax-free.",
+      "If not, exempt RM1,000 x completed years of service and declare the rest using Working Sheet HK-2.2."
+    ],
+    "need": [
+      "Gratuity payment letter",
+      "Service record",
+      "Form EA"
+    ],
+    "watch_out": [
+      "For the partial RM1,000 exemption, years with other group companies do not count, unlike the full exemption test.",
+      "A gratuity is taxed in the year you receive it."
+    ],
+    "efiling_field": "Taxable gratuity goes into employment income via Working Sheet HK-2.2 (Form BE item B1). Form item numbers for YA 2026 are based on the YA 2025 Form BE and may change.",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "pension-exempt",
+    "name_en": "Pension from Malaysia",
+    "name_ms": "Pencen",
+    "summary": "A pension from the Government or an approved scheme, paid on retiring at 55, at the compulsory retirement age, or due to ill-health, is tax-free; if you get more than one pension only the highest is exempt.",
+    "topic": "exemption",
+    "kind": "exemption",
+    "audience": [
+      "senior"
+    ],
+    "cap_rm": null,
+    "cap_basis": "none",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "other",
+    "deadline_note": "No action by 31 December.",
+    "who": "Individuals receiving a pension derived from Malaysia for former employment in Malaysia, paid under written law or from an approved pension or provident fund scheme, on reaching 55, the compulsory retirement age, or ill-health retirement.",
+    "law": {
+      "ref": "ITA 1967 Schedule 6 para 30",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967 (online version as at 1 January 2026), Schedule 6 para 30",
+        "quote": "Pensions derived from Malaysia and paid to a person on reaching the age of 55, or on reaching the compulsory age of retirement from employment specified under any written law or if the Director General is satisfied that the retirement was due to ill-health— ... Provided that where a person is paid more than one pension, this paragraph shall apply to the higher or the highest pension paid, as the case may be.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://ef.hasil.gov.my/eBE2026/Pdf/Nota_BE_e.pdf",
+        "title": "LHDN Explanatory Notes Form BE YA 2025, Pensions from sources in Malaysia",
+        "quote": "Where a person is paid more than one pension, only the higher or highest pension is exempt from tax. Other pensions have to be reported.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "If you get only one qualifying pension, do not declare it.",
+      "If you get more than one, declare all but the highest as pension income."
+    ],
+    "need": [
+      "Pension statements"
+    ],
+    "watch_out": [
+      "A pension from an unapproved private scheme is taxable.",
+      "An early pension before 55 (not ill-health or compulsory age) is taxable."
+    ],
+    "efiling_field": "Only taxable pensions are declared, under pensions in the Form BE item for interest, royalties, pensions and annuities (item B4 in the YA 2025 notes). Form item numbers for YA 2026 are based on the YA 2025 Form BE and may change.",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "scholarship-exempt",
+    "name_en": "Scholarships and study grants",
+    "name_ms": "Biasiswa",
+    "summary": "Scholarships, study grants and similar allowances are tax-free, whether or not they come from your employer, and do not count as a child's income for child relief.",
+    "topic": "exemption",
+    "kind": "exemption",
+    "audience": [
+      "student",
+      "parent"
+    ],
+    "cap_rm": null,
+    "cap_basis": "none",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "other",
+    "deadline_note": "No action by 31 December.",
+    "who": "Any individual receiving a scholarship or similar grant or allowance.",
+    "law": {
+      "ref": "ITA 1967 Schedule 6 para 24",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967 (online version as at 1 January 2026), Schedule 6 para 24",
+        "quote": "Any sums paid by way or in the nature of a scholarship or other similar grant or allowance to an individual, whether or not in connection with an employment of that individual.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://ef.hasil.gov.my/eBE2026/Pdf/Nota_BE_e.pdf",
+        "title": "LHDN Explanatory Notes Form BE YA 2025, Section G, child relief",
+        "quote": "However, the following receipts are not treated as income of a child: • Amount received as scholarship, grant or allowance of a similar nature (paragraph 24 Schedule 6 of ITA 1967)",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Do not declare scholarship receipts.",
+      "When claiming child relief, ignore your child's scholarship when checking whether the child has their own income."
+    ],
+    "need": [
+      "Scholarship award letter"
+    ],
+    "watch_out": [
+      "Salary paid to you during study leave is employment income, not a scholarship."
+    ],
+    "efiling_field": null,
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "tax-residence-182-days",
+    "name_en": "Tax residence: the 182-day test",
+    "name_ms": "Taraf pemastautin individu",
+    "summary": "You are tax resident for 2026 if you are in Malaysia 182 days or more in 2026, or meet one of three linked-period or 90-day tests; only residents get reliefs and rebates.",
+    "topic": "filing",
+    "kind": "rule",
+    "audience": [
+      "everyone"
+    ],
+    "cap_rm": null,
+    "cap_basis": "none",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "other",
+    "deadline_note": "Based on days in Malaysia from 1 Jan to 31 Dec 2026.",
+    "who": "Any individual, especially those who arrived in or left Malaysia during 2026 or travel often.",
+    "law": {
+      "ref": "ITA 1967 s.7(1), (1A), (1B); Public Ruling 11/2017",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967 (online version as at 1 January 2026), s.7(1)(a)",
+        "quote": "he is in Malaysia in that basis year for a period or periods amounting in all to one hundred and eighty two days or more;",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967 (online version as at 1 January 2026), s.7(1)(b) proviso",
+        "quote": "Provided that any temporary absence from Malaysia— (i) connected with his service in Malaysia and owing to service matters or attending conferences or seminars or study abroad; (ii) owing to ill-health involving himself or a member of his immediate family; and (iii) in respect of social visits not exceeding fourteen days in the aggregate,",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967 (online version as at 1 January 2026), s.7(1)(c) and (d)",
+        "quote": "he is in Malaysia in that basis year for a period or periods amounting in all to ninety days or more, having been with respect to each of any three of the basis years for the four years of assessment immediately preceding that particular year of assessment either— (i) resident in Malaysia within the meaning of this Act for the basis year in question; or (ii) in Malaysia for a period or periods amounting in all to ninety days or more in the basis year in question;",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/PR_11_2017.pdf",
+        "title": "LHDN Public Ruling 11/2017 Residence Status of Individuals, para 5.3",
+        "quote": "In determining the residence status, an individual is considered to be physically present in Malaysia for a whole day although he is present in Malaysia for part(s) of a day.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Count every day you were in Malaysia in 2026; a part day counts as a full day.",
+      "If under 182 days, check whether your stay links to 182 or more consecutive days in 2025 or 2027, or whether the 90-day test applies.",
+      "File Form BE or B as a resident only if you meet a test; otherwise file Form M."
+    ],
+    "need": [
+      "Passport entry and exit stamps or MyTravel records"
+    ],
+    "watch_out": [
+      "Non-residents get no personal reliefs or rebates and are taxed at the non-resident rate.",
+      "Under the linked-period test, only listed temporary absences (work, ill-health, social visits up to 14 days) keep the period unbroken.",
+      "Citizens working overseas in the public service or a statutory body are deemed resident."
+    ],
+    "efiling_field": "Residence status is declared in the basic particulars section of Form BE/B (resident) or by filing Form M (non-resident). Form item numbers for YA 2026 are based on the YA 2025 Form BE and may change.",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "filing-deadline-e-filing-grace",
+    "name_en": "Filing deadlines and e-Filing grace period",
+    "name_ms": "Tarikh akhir pengemukaan borang nyata dan tempoh lanjutan e-Filing",
+    "summary": "The YA 2026 return is due 30 April 2027 (Form BE, no business income) or 30 June 2027 (Form B, business income); LHDN has given 15 extra days for e-Filing in past programmes.",
+    "topic": "filing",
+    "kind": "rule",
+    "audience": [
+      "everyone"
+    ],
+    "cap_rm": null,
+    "cap_basis": "none",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "filing",
+    "deadline_note": "Form BE by 30 April 2027; Form B by 30 June 2027. The YA 2025 programme gave e-Filing grace to 15 May and 15 July.",
+    "who": "Resident individuals with chargeable income, or who filed or were required to file the previous year.",
+    "law": {
+      "ref": "ITA 1967 s.77(1), (1B); LHDN RF Filing Programme",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967 (online version as at 1 January 2026), s.77(1)",
+        "quote": "(a) in the case of that person who is carrying on a business, not later than 30 June in the year following that year of assessment; or ... (b) in any other case than the case in paragraph (a), not later than 30 April in the year following the year of assessment",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/rf-filing-programme-for-2026.pdf",
+        "title": "LHDN Return Form (RF) Filing Programme for the Year 2026, Guide Note 1(ii)",
+        "quote": "RF furnished through e-Filing after the due date for submission of the relevant RF shall be deemed to be received within the stipulated period if it is received within the grace period after the due date for submission of the mentioned RF.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/rf-filing-programme-for-2026.pdf",
+        "title": "LHDN Return Form (RF) Filing Programme for the Year 2026, Guide Note 1, Example 1",
+        "quote": "The due date for submission of Form BE for Year of Assessment 2025 is 30 April 2026. Grace period is given until 15 May 2026 for the e-Filing of Form BE (Form e-BE) for Year of Assessment 2025. If a taxpayer furnished his Form e-BE for Year of Assessment 2025 on 16 May 2026, the receipt of his RF shall be considered late as from 1 May 2026",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "File on MyTax (e-Filing is mandatory for individuals from YA 2023).",
+      "Aim for 30 April 2027 (Form BE) or 30 June 2027 (Form B); treat the grace period as a buffer only.",
+      "Pay any balance of tax by the same date."
+    ],
+    "need": [
+      "Form EA",
+      "Receipts for reliefs claimed"
+    ],
+    "watch_out": [
+      "If you file after the grace period, LHDN counts you late from the original due date, not from the end of the grace period.",
+      "The grace period also covers paying the balance of tax only for e-Filed returns."
+    ],
+    "efiling_field": "MyTax e-BE / e-B.",
+    "ya2027": null,
+    "confidence": "medium",
+    "open_questions": [
+      "LHDN had not published the RF Filing Programme for 2027 (covering YA 2026) when checked on 7 Dec 2026; the 15-day grace period is from the 2026 programme for YA 2025."
+    ]
+  },
+  {
+    "slug": "late-filing-penalty",
+    "name_en": "Penalty for filing late or not filing",
+    "name_ms": "Penalti lewat atau tidak mengemukakan borang nyata",
+    "summary": "Not filing is an offence with a fine of RM200 to RM20,000 or up to 6 months' jail; if LHDN does not prosecute it can instead charge a penalty of up to three times the tax payable.",
+    "topic": "filing",
+    "kind": "rule",
+    "audience": [
+      "everyone"
+    ],
+    "cap_rm": null,
+    "cap_basis": "none",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "filing",
+    "deadline_note": "Penalty runs from 1 May 2027 (Form BE) or 1 July 2027 (Form B) if you file after the grace period.",
+    "who": "Anyone required to file a return who files late or not at all.",
+    "law": {
+      "ref": "ITA 1967 s.112(1), (1A), (3)",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967 (online version as at 1 January 2026), s.112(1)",
+        "quote": "shall, if he does so without reasonable excuse, be guilty of an offence and shall, on conviction, be liable to a fine of not less than two hundred ringgit and not more than twenty thousand ringgit or to imprisonment for a term not exceeding six months or to both.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967 (online version as at 1 January 2026), s.112(3)(a)",
+        "quote": "the Director General may require that person to pay a penalty equal to treble the amount of that tax which, before any set-off, repayment or relief under this Act, is payable for that year;",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/en/perundangan/kesalahan-denda-dan-penalti/",
+        "title": "LHDN Offences, Fines and Penalties page",
+        "quote": "Not returning Income Tax Return Form 112(1) 200.00 to 20,000.00 / Imprisonment for a term not exceeding 6 months / Both",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "File by the due date even if you can't pay in full.",
+      "If you can't file in time, contact LHDN before the deadline."
+    ],
+    "need": [],
+    "watch_out": [
+      "The penalty is based on tax payable before PCB set-off, so it can be large even if PCB covered your tax.",
+      "Failing to file for two or more years carries a fine of RM1,000 to RM20,000 plus a special penalty of treble the tax."
+    ],
+    "efiling_field": null,
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "late-payment-penalty",
+    "name_en": "Penalty for paying tax late",
+    "name_ms": "Penalti lewat bayar cukai",
+    "summary": "Tax not paid by the due date (30 April or 30 June 2027) is automatically increased by 10% of the unpaid amount.",
+    "topic": "filing",
+    "kind": "rule",
+    "audience": [
+      "everyone"
+    ],
+    "cap_rm": null,
+    "cap_basis": "none",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "filing",
+    "deadline_note": "Balance of tax for YA 2026 is due 30 April 2027 (no business income) or 30 June 2027 (business income).",
+    "who": "Anyone with a balance of tax to pay after PCB or instalments.",
+    "law": {
+      "ref": "ITA 1967 s.103(3), (9)",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967 (online version as at 1 January 2026), s.103(3)",
+        "quote": "where any tax due and payable under subsection (1) has not been paid by the due date, so much of the tax as is unpaid upon the expiration of that date shall without any further notice being served be increased by a sum equal to ten per cent of the tax so unpaid",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/en/perundangan/kesalahan-denda-dan-penalti/",
+        "title": "LHDN Offences, Fines and Penalties page",
+        "quote": "Paying taxes after April 30 Besides Business Section 103(3) Starting January 1, 2020, 10% increase in tax payable Paying taxes after June 30 Business",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967 (online version as at 1 January 2026), s.103(9)",
+        "quote": "the Director General may in his discretion for any good cause shown remit the whole or any part of that sum",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Work out your balance of tax when you file.",
+      "Pay through MyTax or your bank by the due date.",
+      "If you can't pay in full, ask LHDN for an instalment plan before the due date."
+    ],
+    "need": [],
+    "watch_out": [
+      "Missing an agreed instalment makes the whole balance due at once, with a further 10% increase.",
+      "Raising PCB through TP1 or additional PCB during 2026 reduces the balance due."
+    ],
+    "efiling_field": null,
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "pcb-final-tax-no-return",
+    "name_en": "PCB as final tax (no return needed)",
+    "name_ms": "PCB sebagai cukai muktamad",
+    "summary": "If your only income is salary from one employer for the whole year, PCB was deducted and not borne by your employer, and your spouse did not elect joint assessment, you may choose not to file and your PCB becomes your final tax.",
+    "topic": "filing",
+    "kind": "rule",
+    "audience": [
+      "employee"
+    ],
+    "cap_rm": null,
+    "cap_basis": "none",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "other",
+    "deadline_note": "The election is made by not filing for YA 2026.",
+    "who": "Employees whose only income is employment income from the same employer for the whole of 2026, with PCB deducted (not employer-borne), and no joint assessment election.",
+    "law": {
+      "ref": "ITA 1967 s.77C",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967 (online version as at 1 January 2026), s.77C(1)",
+        "quote": "(a) has income only in respect of gains or profits from an employment; (b) deductions have been made by his employer in accordance with subsection 107(2) in respect of such gains or profits; (c) the individual is employed by the same employer in that year of assessment; (d) such deductions are not borne by his employer for that year of assessment; and (e) that individual whose husband or wife has not made an election pursuant to section 45, the individual may elect not to furnish a return",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967 (online version as at 1 January 2026), s.77C(3)",
+        "quote": "the Director General shall have the power to make an assessment under subsection 90(3) or section 91 for any year of assessment",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Check whether PCB already reflected all your reliefs (submit TP1 during the year).",
+      "If you have reliefs that PCB did not account for, file anyway: you may get a refund.",
+      "If you change jobs during the year, have other income, or your spouse elects joint assessment, you must file."
+    ],
+    "need": [
+      "Form EA",
+      "Payslips"
+    ],
+    "watch_out": [
+      "Not filing gives up any refund for reliefs that PCB did not include.",
+      "LHDN can still raise an assessment later."
+    ],
+    "efiling_field": null,
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "tp1-update-reliefs-pcb",
+    "name_en": "Use Form TP1 to lower PCB during the year",
+    "name_ms": "Borang TP1 (tuntutan potongan dan rebat untuk PCB)",
+    "summary": "Submit Form TP1 to your employer to have your reliefs and rebates counted in monthly PCB, so less tax is withheld now instead of waiting for a refund.",
+    "topic": "filing",
+    "kind": "rule",
+    "audience": [
+      "employee"
+    ],
+    "cap_rm": null,
+    "cap_basis": "none",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "dec-31",
+    "deadline_note": "Submit TP1 before your December 2026 payroll cut-off so the claim counts in 2026 PCB.",
+    "who": "Employees on PCB who have relief or rebate spending in 2026.",
+    "law": {
+      "ref": "Income Tax (Deductions from Remuneration) Rules 1994 [P.U.(A) 507/1994]",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/bi-explanatory-notes-for-from-tp1-2026-1.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/bi-explanatory-notes-for-from-tp1-2026-1.pdf",
+        "title": "LHDN Explanatory Notes for Form TP1 (2026)",
+        "quote": "The TP1 form is a claim form for individual tax deductions and rebates for the purpose of Monthly Tax Deduction (PCB) submitted to the employer if the employee wishes to claim deductions and rebates for the relevant month",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/bi-explanatory-notes-for-from-tp1-2026-1.pdf",
+        "title": "LHDN Explanatory Notes for Form TP1 (2026)",
+        "quote": "Submission of the TP1 form is allowed more than once in the current year. A copy of the TP1 form (without receipts and supporting documents) must be submitted to the employer. The employer is required to retain the TP1 form for a period of 7 years from the date of the claim. Employees must keep all receipts and documents related to the deductions for a period of 7 years from the year the claim is made.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Download Form TP1 (2026) from hasil.gov.my or use your employer's HR portal.",
+      "Fill in the reliefs you have spent on this month.",
+      "Give the form (without receipts) to HR; resubmit in later months as you spend more."
+    ],
+    "need": [
+      "Receipts for each claim (keep 7 years)"
+    ],
+    "watch_out": [
+      "TP1 only changes how much is withheld; you still need to claim the reliefs on your return.",
+      "Don't give HR your receipts; keep them yourself."
+    ],
+    "efiling_field": null,
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "tax-refund-claim-time-limit",
+    "name_en": "Getting a refund of overpaid tax",
+    "name_ms": "Bayaran balik cukai terlebih bayar",
+    "summary": "If your PCB is more than your tax, filing your return counts as the refund claim; a refund claim must be made within five years after the end of the year of assessment.",
+    "topic": "filing",
+    "kind": "rule",
+    "audience": [
+      "everyone"
+    ],
+    "cap_rm": null,
+    "cap_basis": "none",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "filing",
+    "deadline_note": "For YA 2026, claim within five years after 31 Dec 2026.",
+    "who": "Anyone who paid more tax (by PCB or otherwise) than they owe.",
+    "law": {
+      "ref": "ITA 1967 s.111(1), (1A), (2)",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967 (online version as at 1 January 2026), s.111(1A)",
+        "quote": "Where a person has furnished a return in accordance with subsection 77(1) or section 77A to the Director General for a year of assessment and that person has paid tax in excess of the amount payable— (a) that return shall be deemed to be a notification under subsection (1); and (b) that person is deemed to have been notified of the excess amount on the day that return is furnished.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967 (online version as at 1 January 2026), s.111(2)",
+        "quote": "No claim for repayment under this section shall be valid unless it is made within five years after the end of the year of assessment to which the claim relates",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967 (online version as at 1 January 2026), s.111(4A)",
+        "quote": "Any amount of excess in respect of tax payable for a year of assessment which is to be refunded to a person under subsection (1) may be utilized by the Director General for the payment of any other amount of— (a) tax which is due and payable",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "File your return with all reliefs.",
+      "Fill in your bank account or DuitNow details in the bank section of the form.",
+      "Track the refund status on MyTax."
+    ],
+    "need": [
+      "Form EA",
+      "Bank account details"
+    ],
+    "watch_out": [
+      "LHDN can use your refund to settle other tax you owe.",
+      "If you disagree with the refund amount you have 30 days to appeal."
+    ],
+    "efiling_field": "Bank account / DuitNow details for refund (Form BE items D6 to D8 in the YA 2025 form). Form item numbers for YA 2026 are based on the YA 2025 Form BE and may change.",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "amended-return-6-months",
+    "name_en": "Amending a return that understated tax",
+    "name_ms": "Borang nyata pindaan",
+    "summary": "You can file one amended return within six months after the due date to declare more income or less relief; the extra tax is increased by 10%.",
+    "topic": "filing",
+    "kind": "rule",
+    "audience": [
+      "everyone"
+    ],
+    "cap_rm": null,
+    "cap_basis": "none",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "other",
+    "deadline_note": "For YA 2026, by 31 Oct 2027 (Form BE) or 31 Dec 2027 (Form B), six months after the due dates.",
+    "who": "Anyone who filed a YA 2026 return on time and finds they under-declared, before LHDN has raised an assessment under s.91.",
+    "law": {
+      "ref": "ITA 1967 s.77B",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967 (online version as at 1 January 2026), s.77B(2)",
+        "quote": "An amended return under subsection (1) shall only be made after the due date for the furnishing of the return in accordance with subsection subsection 77(1) or subsection 77A(1) or (1B), but not later than six months from that date.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967 (online version as at 1 January 2026), s.77B(4) and (5)",
+        "quote": "The tax or additional tax payable under subsection (1) shall be increased by a sum equal to ten per cent of the amount of such tax or additional tax. ... The amendment under subsection (1) shall only be made once.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Wait until after the original due date, then file the amended return on MyTax.",
+      "Pay the extra tax plus 10% on the day you file the amended return."
+    ],
+    "need": [],
+    "watch_out": [
+      "This route only increases tax. To reduce tax for a mistake, use the error or mistake relief instead.",
+      "Only one amendment is allowed."
+    ],
+    "efiling_field": "MyTax amended return (e-BE / e-B pindaan).",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "error-mistake-relief-5-years",
+    "name_en": "Correcting an overpayment from your own mistake",
+    "name_ms": "Relief kerana kekhilafan atau kesilapan",
+    "summary": "If you overpaid because of an error in your return (for example a missed relief), you can apply in writing to LHDN for relief within five years after the end of the year in which the assessment was made.",
+    "topic": "filing",
+    "kind": "rule",
+    "audience": [
+      "everyone"
+    ],
+    "cap_rm": null,
+    "cap_basis": "none",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "other",
+    "deadline_note": "For a YA 2026 return filed in 2027, the deemed assessment is made in 2027, so apply by 31 Dec 2032.",
+    "who": "Anyone who paid tax and whose assessment is too high because of an error or mistake in their own return.",
+    "law": {
+      "ref": "ITA 1967 s.131; s.90(1)",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967 (online version as at 1 January 2026), s.131(1)",
+        "quote": "If any person who has paid tax for any year of assessment alleges that an assessment relating to that year is excessive by reason of some error or mistake in a return or statement made by him for the purposes of this Act and furnished by him to the Director General prior to the assessment becoming final and conclusive, he may within five years after the end of the year of assessment within which the assessment was made make an application in writing to the Director General for relief.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967 (online version as at 1 January 2026), s.131(4)",
+        "quote": "No relief shall be given under this section in respect of an error or mistake as to the basis on which the chargeability of the applicant ought to have been computed if the return or statement containing the error or mistake was in fact made on the basis of, or in accordance with, the practice of the Director General generally prevailing",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967 (online version as at 1 January 2026), s.90(1)",
+        "quote": "Where a person has furnished a return in accordance with section 77 or 77A to the Director General for a year of assessment, the Director General shall be deemed to have made, on the day on which the return is furnished, an assessment in respect of that person",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Pay the tax assessed first.",
+      "Write to your LHDN branch with the correct figures and supporting receipts.",
+      "If you disagree with the decision, you may ask for it to go to the Special Commissioners within six months."
+    ],
+    "need": [
+      "Receipts supporting the missed claim"
+    ],
+    "watch_out": [
+      "Relief is refused if your return followed LHDN's general practice at the time."
+    ],
+    "efiling_field": null,
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "record-keeping-7-years",
+    "name_en": "Keep tax records for 7 years",
+    "name_ms": "Simpan rekod selama 7 tahun",
+    "summary": "Keep receipts, invoices and income statements supporting your return for seven years from the end of the year of assessment; if you never filed, seven years from the end of the year you file.",
+    "topic": "filing",
+    "kind": "rule",
+    "audience": [
+      "everyone"
+    ],
+    "cap_rm": null,
+    "cap_basis": "none",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "other",
+    "deadline_note": "For YA 2026, keep records until at least 31 Dec 2033.",
+    "who": "Everyone required to file a return.",
+    "law": {
+      "ref": "ITA 1967 s.82A; s.119A",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967 (online version as at 1 January 2026), s.82A(1)",
+        "quote": "every person who is required to furnish a return of his income for a year of assessment under this Act shall keep and retain in safe custody sufficient documents for a period of seven years from the end of that year of assessment for the purposes of ascertaining his chargeable income and tax payable.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967 (online version as at 1 January 2026), s.82A(6)",
+        "quote": "For the purposes of this section, “documents” means— (a) statement of income and expenditure; and (b) invoices, vouchers, receipts and such other documents as are necessary to verify the particulars in a return.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/en/perundangan/kesalahan-denda-dan-penalti/",
+        "title": "LHDN Offences, Fines and Penalties page",
+        "quote": "Fails (without reasonable excuse) to comply with an order to keep proper records and documentation 119A 300.00 to 10,000.00 / Imprisonment for a term not exceeding 1 year / Both",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Keep a folder (paper or scanned) per year of assessment with Form EA, receipts and statements.",
+      "If you scan paper receipts, keep the originals too."
+    ],
+    "need": [
+      "Form EA",
+      "Receipts and invoices",
+      "Bank and investment statements"
+    ],
+    "watch_out": [
+      "Electronic records must stay readable and convertible to print.",
+      "Records for Malaysian income must be kept in Malaysia."
+    ],
+    "efiling_field": null,
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": []
+  }
+]

@@ -1,0 +1,61 @@
+{
+  "slug": "education-medical-insurance",
+  "name_en": "Education and medical insurance premiums",
+  "name_ms": "Insurans pendidikan dan perubatan untuk diri sendiri, suami / isteri atau anak",
+  "summary": "Up to RM4,000 a year for premiums on education or medical insurance (or takaful) for yourself, your spouse or your child.",
+  "topic": "savings-retirement",
+  "kind": "relief",
+  "audience": [
+    "everyone"
+  ],
+  "cap_rm": 4000,
+  "cap_basis": "per individual",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "dec-31",
+  "deadline_note": "Only premiums paid in 2026 count for YA 2026.",
+  "who": "A resident individual who pays premiums for education or medical insurance contracted for themselves, their spouse or child. From YA 2026 a child means unmarried and under 18, 18 and above in full-time education, or disabled. Medical policies must cover treatment from disease, accident or disability, for 12 months or more. Education policies must have the child as beneficiary, with maturity payable when the child is 13 to 25. Under joint assessment the couple shares one RM4,000.",
+  "law": {
+    "ref": "ITA 1967 s.49(1B), (4), (5); s.50(2)",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+      "title": "LHDN Public Ruling No. 5/2026, para 6.22.1 and 6.22.3",
+      "quote": "Subsection 49(1B) of the ITA provides that a deduction of up to RM4,000 (increase from RM3,000 effective from YA 2025) can be allowed to an individual for premiums paid for insurance on education or for medical benefits. ... Effective from YA 2026, children who are insured for the purpose of individual income tax relief on the payment of education insurance and medical insurance premiums are referred to in subsection 48(9) of the ITA.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+      "title": "LHDN Public Ruling No. 5/2026, para 6.22.2",
+      "quote": "(c) the policy can be a stand-alone policy or as a rider to a life insurance policy or family Takaful. If it is a rider, only the rider premium/contribution can qualify for the deduction; (d) where a dreadful disease cover is attached to a basic policy, the whole amount of the rider premium/contribution paid is allowed as a deduction; (e) where a dreadful disease cover is packaged together with a term life/personal accident cover, 60% of the package premium/contribution is allowed as a deduction; (f) an employee who pays the premium/contribution in a group medical policy also qualifies for deduction; and (g) premium for waiver benefit rider and travel and medical expenses insurance are not allowable as a deduction.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967, updated text as at 1 January 2026, s.49(1B)",
+      "quote": "a deduction of the aggregate amount of the payments or a deduction of four thousand ringgit, whichever is the less; (b) for the purposes of paragraph (a), where subsection 50(2) applies, the total deduction under the paragraph shall not exceed four thousand ringgit.",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Get the 2026 premium statement from each insurer; for combined life-and-medical plans, ask for the medical rider amount.",
+    "Add medical and education premiums for you, your spouse and qualifying children.",
+    "Claim up to RM4,000."
+  ],
+  "need": [
+    "Insurer's annual premium statement showing the medical or education portion",
+    "Policy schedule showing insured persons and coverage period"
+  ],
+  "watch_out": [
+    "For a rider, only the rider premium counts; the life part goes to the RM3,000 life insurance relief.",
+    "Travel insurance and waiver of premium riders do not qualify.",
+    "Premiums for your parents' medical insurance do not qualify here."
+  ],
+  "efiling_field": "Form BE 2025 Part G item G19 (YA 2026 form not yet released)",
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": []
+}

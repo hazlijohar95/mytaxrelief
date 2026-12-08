@@ -1,0 +1,60 @@
+{
+  "slug": "sports-lifestyle-relief",
+  "name_en": "Sports lifestyle relief (equipment, facilities, competitions, gym)",
+  "name_ms": "Gaya hidup: pelepasan tambahan untuk aktiviti sukan",
+  "summary": "Up to RM1,000 for sports equipment, sports facility rental or entry, approved competition fees, and gym or sports training fees for you, your spouse, child or parents.",
+  "topic": "lifestyle",
+  "kind": "relief",
+  "audience": [
+    "everyone"
+  ],
+  "cap_rm": 1000,
+  "cap_basis": "per individual",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "dec-31",
+  "deadline_note": "Only purchases and payments made in 2026 count for YA 2026.",
+  "who": "Resident individual, for own use or for spouse, child or parents. Parents must be resident in Malaysia. Gym/training must be provided by a club or society registered with the Commissioner of Sports or a company incorporated under the Companies Act 2016 to run sports listed under the Sports Development Act 1997.",
+  "law": {
+    "ref": "ITA 1967 s.46(1)(u)",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967 (Act 53), s.46(1)(u)",
+      "quote": "(u) an amount limited to a maximum of one thousand ringgit expended or deemed expended under subsection (3) in that basis year by that individual— (i) for the purchase of sports equipment for any sports activity as defined under the Sports Development Act 1997 [Act 576] (excluding motorized two-wheel bicycles); (ii) for the payment of rental or entrance fee to any sports facility; (iii) for the payment of registration fee for any sports competition where the organizer is approved and licensed by the Commissioner of Sports under the Sports Development Act 1997; and (iv) for the payment of fees for gym membership or sports training",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+      "title": "LHDN Public Ruling No. 5/2026, paras 6.15.2 and 6.15.4",
+      "quote": "Effective from YA 2024, the allowable claim limit has been increased from RM500 to RM1,000. ... Effective from the YA 2025, lifestyle expenses related to sports activities are extended to include an individual's parents. The parents of the individual claiming this deduction shall be residents of Malaysia. Each purchase or payment must be evidenced by a payment receipt.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/en/individu/pelepasan-cukai/",
+      "title": "LHDN Tax Relief page, Year of Assessment 2025 table, item 10",
+      "quote": "4. Gymnasium membership fee / sports training | 1,000 (Restricted)",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Collect 2026 receipts for sports gear, court/pool/facility fees, approved race or competition entries, and gym or coaching fees.",
+    "Check the gym or coach is a registered sports club/society or a Companies Act company running a listed sport.",
+    "Claim up to RM1,000 in the sports lifestyle field."
+  ],
+  "need": [
+    "Receipts for each purchase or payment"
+  ],
+  "watch_out": [
+    "This RM1,000 is separate from and in addition to the RM2,500 lifestyle relief.",
+    "Motorised two-wheel bicycles (e-bikes, motorcycles) are excluded.",
+    "Spending for parents living abroad does not count."
+  ],
+  "efiling_field": "Form BE 2025 Part G item G10 (YA 2026 form not yet released)",
+  "ya2027": "Budget 2027 proposes adding sports shoes, limited to RM300, from YA 2027, with the overall cap kept at RM1,000 (Budget 2027 tax measures, Appendix 7: 'it is proposed that the scope of individual income tax relief for sports-related lifestyle be expanded to include the purchase of sports shoes limited to RM300. The limit for the individual income tax relief for sports-related lifestyle remains at RM1,000.' https://belanjawan.mof.gov.my/pdf/belanjawan2027/ucapan/tax-measures.pdf). This is a proposal until the Finance Bill is passed and gazetted.",
+  "confidence": "high",
+  "open_questions": []
+}

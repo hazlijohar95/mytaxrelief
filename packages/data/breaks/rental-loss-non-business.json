@@ -5,6 +5,9 @@
   "summary": "A loss from non-business letting cannot be set off against other income and cannot be carried forward; it is lost.",
   "topic": "investing",
   "kind": "rule",
+  "audience": [
+    "landlord"
+  ],
   "cap_rm": null,
   "cap_basis": "none",
   "rebate_rm": null,

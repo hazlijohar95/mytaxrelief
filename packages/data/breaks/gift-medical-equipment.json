@@ -1,0 +1,47 @@
+{
+  "slug": "gift-medical-equipment",
+  "name_en": "Gift of money or medical equipment to an approved healthcare facility",
+  "name_ms": "Hadiah wang / kos / nilai peralatan perubatan kepada kemudahan kesihatan yang diluluskan",
+  "summary": "Cash or medical equipment (cost or value certified by the Ministry of Health) given to a healthcare facility approved by the Ministry of Health is deductible up to RM20,000.",
+  "topic": "giving-religion",
+  "kind": "deduction",
+  "audience": [
+    "donor"
+  ],
+  "cap_rm": 20000,
+  "cap_basis": "per individual",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "dec-31",
+  "deadline_note": "Gifts made between 1 Jan and 31 Dec 2026 count for YA 2026.",
+  "who": "Any individual giving to a healthcare facility approved by the Ministry of Health.",
+  "law": {
+    "ref": "ITA 1967 s.44(10)",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+      "title": "LHDN Public Ruling No. 5/2026, para 5.2.5",
+      "quote": "The amount allowed as a deduction is equivalent to the amount of gift of money or the cost or value (as certified by the Ministry of Health) of any gift of medical equipment which is limited to a maximum amount of RM20,000.",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Confirm the facility is MOH-approved.",
+    "For equipment, get the MOH certification of value.",
+    "Enter it in Part F."
+  ],
+  "need": [
+    "Receipt",
+    "MOH certification of the equipment's cost or value"
+  ],
+  "watch_out": [
+    "Capped at RM20,000; not inside the 10% ceiling."
+  ],
+  "efiling_field": "Form BE 2025 Part F (Donations / gifts / contributions), total carried to item B9 (YA 2026 form not yet released)",
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": []
+}

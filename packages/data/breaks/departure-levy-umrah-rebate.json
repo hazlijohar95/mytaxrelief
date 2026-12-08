@@ -1,0 +1,56 @@
+{
+  "slug": "departure-levy-umrah-rebate",
+  "name_en": "Departure levy rebate for umrah or religious pilgrimage",
+  "name_ms": "Rebat levi pelepasan bagi perjalanan umrah / ziarah agama lain",
+  "summary": "The departure levy you paid when flying out of Malaysia for umrah or another religious pilgrimage (not hajj) comes off your tax ringgit for ringgit, for at most two trips in a lifetime.",
+  "topic": "rebate",
+  "kind": "rebate",
+  "audience": [
+    "everyone"
+  ],
+  "cap_rm": null,
+  "cap_basis": "none",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "other",
+  "deadline_note": "Claim it for the year of assessment in which you travelled and paid the levy (2026 trips for YA 2026). Limited to two trips in a lifetime.",
+  "who": "Individual who leaves Malaysia by air for umrah or another religious pilgrimage and paid the departure levy for their own travel. Hajj trips do not qualify.",
+  "law": {
+    "ref": "ITA 1967 s.6A(2A), (2B) and (4)",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967 (Act 53), s.6A(2A)-(2B)",
+      "quote": "(2A) A rebate shall be granted for a year of assessment in respect of departure levy which is charged and levied under the Departure Levy Act 2019 [Act 813] on any person who leaves Malaysia by air for the purpose of performing umrah or other religious pilgrimage and shall be evidenced by the boarding pass and— (a) in the case of umrah, a copy of the visa issued by the embassy of the Kingdom of Saudi Arabia; ... (2B) For the purpose of subsection (2A), the rebate— (a) shall be granted for not more than two times in respect of the departure levy paid for the purpose of performing umrah or other religious pilgrimage; and (b) shall not be granted in respect of the departure levy paid for the purpose of performing hajj.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://ef.hasil.gov.my/eBE2026/Pdf/Nota_BE_e.pdf",
+      "title": "LHDN Explanatory Notes, Form BE 2025, item B21",
+      "quote": "The rebate granted is equivalent to the amount of departure levy paid but the claim is limited to two (2) trips in a lifetime.",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Keep your boarding pass and either the Saudi umrah visa or, for other pilgrimages, written verification from a religious body recognised by the inter-religious harmony committee.",
+    "Find the departure levy amount on your air ticket.",
+    "Enter it in the departure levy rebate field."
+  ],
+  "need": [
+    "Boarding pass",
+    "Umrah visa copy, or written verification from a recognised religious body",
+    "Ticket showing the departure levy"
+  ],
+  "watch_out": [
+    "Only the levy on your own travel that you paid yourself; not levies you paid for family members.",
+    "Hajj does not qualify.",
+    "The rebate cannot exceed your tax charged; the excess is lost (s.6A(4))."
+  ],
+  "efiling_field": "Form BE 2025 item B21 (Total rebate): Departure levy for umrah / religious travel (YA 2026 form not yet released)",
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": []
+}

@@ -1,0 +1,58 @@
+{
+  "slug": "error-mistake-relief-5-years",
+  "name_en": "Correcting an overpayment from your own mistake",
+  "name_ms": "Relief kerana kekhilafan atau kesilapan",
+  "summary": "If you overpaid because of an error in your return (for example a missed relief), you can apply in writing to LHDN for relief within five years after the end of the year in which the assessment was made.",
+  "topic": "filing",
+  "kind": "rule",
+  "audience": [
+    "everyone"
+  ],
+  "cap_rm": null,
+  "cap_basis": "none",
+  "rebate_rm": null,
+  "shares_limit_with": null,
+  "sub_limit_of": null,
+  "deadline": "other",
+  "deadline_note": "For a YA 2026 return filed in 2027, the deemed assessment is made in 2027, so apply by 31 Dec 2032.",
+  "who": "Anyone who paid tax and whose assessment is too high because of an error or mistake in their own return.",
+  "law": {
+    "ref": "ITA 1967 s.131; s.90(1)",
+    "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+  },
+  "sources": [
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967 (online version as at 1 January 2026), s.131(1)",
+      "quote": "If any person who has paid tax for any year of assessment alleges that an assessment relating to that year is excessive by reason of some error or mistake in a return or statement made by him for the purposes of this Act and furnished by him to the Director General prior to the assessment becoming final and conclusive, he may within five years after the end of the year of assessment within which the assessment was made make an application in writing to the Director General for relief.",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967 (online version as at 1 January 2026), s.131(4)",
+      "quote": "No relief shall be given under this section in respect of an error or mistake as to the basis on which the chargeability of the applicant ought to have been computed if the return or statement containing the error or mistake was in fact made on the basis of, or in accordance with, the practice of the Director General generally prevailing",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "title": "Income Tax Act 1967 (online version as at 1 January 2026), s.90(1)",
+      "quote": "Where a person has furnished a return in accordance with section 77 or 77A to the Director General for a year of assessment, the Director General shall be deemed to have made, on the day on which the return is furnished, an assessment in respect of that person",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "steps": [
+    "Pay the tax assessed first.",
+    "Write to your LHDN branch with the correct figures and supporting receipts.",
+    "If you disagree with the decision, you may ask for it to go to the Special Commissioners within six months."
+  ],
+  "need": [
+    "Receipts supporting the missed claim"
+  ],
+  "watch_out": [
+    "Relief is refused if your return followed LHDN's general practice at the time."
+  ],
+  "efiling_field": null,
+  "ya2027": null,
+  "confidence": "high",
+  "open_questions": []
+}

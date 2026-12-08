@@ -1,0 +1,804 @@
+[
+  {
+    "slug": "life-insurance-epf",
+    "name_en": "Life insurance, takaful and EPF relief (combined limit)",
+    "name_ms": "Insurans nyawa dan KWSP",
+    "summary": "EPF or other approved-scheme contributions (up to RM4,000) and life insurance, family takaful or extra voluntary EPF (up to RM3,000) share one combined limit of RM7,000.",
+    "topic": "savings-retirement",
+    "kind": "relief",
+    "audience": [
+      "employee",
+      "self-employed"
+    ],
+    "cap_rm": 7000,
+    "cap_basis": "per individual",
+    "rebate_rm": null,
+    "shares_limit_with": "life-epf-7000",
+    "sub_limit_of": null,
+    "deadline": "dec-31",
+    "deadline_note": "Only contributions and premiums actually paid in 2026 count for YA 2026.",
+    "who": "Any resident individual. The RM7,000 is made of two parts: up to RM4,000 for mandatory or voluntary contributions to EPF or another approved scheme (not PRS), or to a widow, widower and orphan's pension scheme under written law, by an employee, a self-employed person or a pensionable public servant; and up to RM3,000 for life insurance premiums or family takaful contributions on your own life, your spouse's life or (from YA 2026) your child's life, or extra voluntary EPF contributions. Pensionable public servants lost the separate RM7,000 life-insurance-only limit from YA 2023: if they make no EPF contribution, they can claim only the RM3,000 insurance part.",
+    "law": {
+      "ref": "ITA 1967 s.49(1), (1A), (2), (3), (3A); s.50(2)-(3)",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967, updated text as at 1 January 2026, s.49(1A)(a)",
+        "quote": "the total amount of deduction under subsection (1) shall not exceed seven thousand ringgit;",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+        "title": "LHDN Public Ruling No. 5/2026, para 6.21.3, Example 55",
+        "quote": "Haikal is a public servant who has opted for the EPF scheme under section 2, Pension Act 1980 [Act 277]. In the year 2026, Haikal made a payment of premium for life insurance amounting to RM7,100 and made an EPF contribution of RM3,500. ... Life insurance premium 7,100 3,000 (Restricted to) Paragraph 49(1)(a) of the ITA EPF contribution 3,500 3,500 Paragraph 49(1)(b) of the ITA Total 10,600 6,500",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://ef.hasil.gov.my/eBE2026/Pdf/Nota_BE_e.pdf",
+        "title": "LHDN Explanatory Notes, Form BE Year of Assessment 2025, item G17, Example 4",
+        "quote": "With the cancellation of paragraph 49(1A)(c) from year of assessment 2023, pension scheme public servants are only eligible to claim tax relief of RM3,000 for life insurance premium payments or family takaful contributions under paragraph 49(1)(a).",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/en/individu/pelepasan-cukai/",
+        "title": "LHDN Tax Relief page, Year of Assessment 2025 table, item 17",
+        "quote": "Life insurance and EPFCivil servants pension schemes, non-civil servants pension schemes and self-employed category:1. Mandatory contributions to approved schemes or voluntary contributions to EPF (excluding private retirement schemes) or contributions under any written law (Restricted to RM4,000)2. Life insurance premium payments or family takaful contributions or additional voluntary contributions to EPF (Restricted to RM3,000)7,000 (Restricted)",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Check your 2026 EPF statement (i-Akaun) for total employee and voluntary contributions.",
+      "Get the 2026 premium statement from each life insurer or takaful operator.",
+      "Claim EPF up to RM4,000 first; put life insurance, family takaful and any EPF above RM4,000 that was voluntary into the RM3,000 part.",
+      "If you want more relief before year end, a voluntary EPF top-up or premium paid by 31 December 2026 counts for YA 2026."
+    ],
+    "need": [
+      "EPF annual statement or EA form showing employee EPF contributions",
+      "Receipts for voluntary EPF contributions",
+      "Insurer or takaful operator's annual premium statement in your name"
+    ],
+    "watch_out": [
+      "Mandatory EPF above RM4,000 does not spill into the RM3,000 part; only voluntary EPF can (Form BE 2025 notes, Example 2).",
+      "Your employer's EPF share is not your contribution and cannot be claimed.",
+      "Premiums treated as paid under a non-forfeiture clause, or carried as a policy debt, do not count.",
+      "Medical and education policies go under the separate RM4,000 education and medical insurance relief, not here.",
+      "PRS contributions are excluded here; they have their own RM3,000 relief."
+    ],
+    "efiling_field": "Form BE 2025 Part G item G17 (YA 2026 form not yet released)",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "epf-contributions",
+    "name_en": "EPF and approved scheme contributions",
+    "name_ms": "Caruman kepada KWSP atau skim yang diluluskan",
+    "summary": "Up to RM4,000 of your own mandatory or voluntary EPF (or other approved scheme) contributions, inside the RM7,000 life insurance and EPF limit.",
+    "topic": "savings-retirement",
+    "kind": "relief",
+    "audience": [
+      "employee",
+      "self-employed"
+    ],
+    "cap_rm": 4000,
+    "cap_basis": "per individual",
+    "rebate_rm": null,
+    "shares_limit_with": "life-epf-7000",
+    "sub_limit_of": "life-insurance-epf",
+    "deadline": "dec-31",
+    "deadline_note": "Only contributions made in 2026 count for YA 2026.",
+    "who": "A resident individual who is an employee, a self-employed person within the EPF Act 1991, or a pensionable officer under the Pensions Act 1980, and who makes mandatory or voluntary contributions to EPF or another approved scheme (other than PRS). Contributions to a widow, widower and orphan's pension scheme under written law (s.49(1)(c)) fall under the same RM4,000.",
+    "law": {
+      "ref": "ITA 1967 s.49(1)(b), (1)(c), (1A)(aa), (2)",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967, updated text as at 1 January 2026, s.49(1)(b)",
+        "quote": "not exceeding four thousand ringgit, in respect of any voluntary or obligatory contribution to approved scheme (other than a private retirement scheme) made or suffered by that individual who is an employee or a self-employed person within the meaning of the Employees Provident Fund Act 1991 [Act 452], or a pensionable officer within the meaning of section 2 of the Pensions Act 1980;",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+        "title": "LHDN Public Ruling No. 5/2026, para 6.21.3, Example 54",
+        "quote": "In 2026, Ateya paid RM3,000 in respect of premium for life insurance and contributed RM7,000 to EPF. The amount allowed as a deduction for Ateya for the payment of premium for life insurance is RM3,000 and is limited to RM4,000 for the contribution made to the EPF.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://ef.hasil.gov.my/eBE2026/Pdf/Nota_BE_e.pdf",
+        "title": "LHDN Explanatory Notes, Form BE Year of Assessment 2025, item G17, Example 3",
+        "quote": "Madam Charlene is an independent consultant who makes voluntary EPF contributions. For 2025, her total contribution is RM12,000. She did not make any life insurance premium payments. For year of assessment 2025, Madam Charlene is eligible to claim RM7,000 for voluntary contributions to the EPF",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Find your 2026 employee EPF contributions on your EA form or EPF statement.",
+      "Add any voluntary contributions (self-contribution, i-Saraan, higher contribution rate).",
+      "Claim up to RM4,000; if you have voluntary EPF above that, claim the excess under the RM3,000 life insurance part."
+    ],
+    "need": [
+      "EA form or EPF annual statement",
+      "Receipts for voluntary contributions"
+    ],
+    "watch_out": [
+      "At the mandatory 11% employee rate (PR 5/2026 Example 57), mandatory EPF alone reaches RM4,000 at roughly RM3,030 monthly pay; above that, a voluntary top-up only helps through the RM3,000 part, and only if insurance premiums have not filled it.",
+      "Only voluntary EPF can use the spare RM3,000 life insurance room; mandatory EPF above RM4,000 cannot.",
+      "Under joint assessment, the spouse's EPF is deemed made by the spouse assessed, still within one RM4,000."
+    ],
+    "efiling_field": "Form BE 2025 Part G item G17 (YA 2026 form not yet released)",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "life-insurance-takaful",
+    "name_en": "Life insurance premiums, family takaful and extra voluntary EPF",
+    "name_ms": "Premium insurans nyawa / sumbangan takaful keluarga atau caruman sukarela tambahan KWSP",
+    "summary": "Up to RM3,000 for life insurance premiums or family takaful on you, your spouse or (new for YA 2026) your child, or extra voluntary EPF, inside the RM7,000 life insurance and EPF limit.",
+    "topic": "savings-retirement",
+    "kind": "relief",
+    "audience": [
+      "everyone"
+    ],
+    "cap_rm": 3000,
+    "cap_basis": "per individual",
+    "rebate_rm": null,
+    "shares_limit_with": "life-epf-7000",
+    "sub_limit_of": "life-insurance-epf",
+    "deadline": "dec-31",
+    "deadline_note": "Only premiums actually paid in 2026 count for YA 2026.",
+    "who": "A resident individual who pays premiums on a life insurance policy or family takaful certificate contracted on their own life, their spouse's life, joint lives, or from YA 2026 their child's life. The child must be unmarried and under 18, or 18 and above in full-time education or articles/indentures, or disabled (no age limit). The policy must secure a capital sum or deferred annuity on death, with an insurer or takaful operator (overseas insurers without a Malaysian branch are accepted).",
+    "law": {
+      "ref": "ITA 1967 s.49(1)(a), (3), (3A), (5)",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967, updated text as at 1 January 2026, s.49(1)(a) and (3A)",
+        "quote": "not exceeding three thousand ringgit, in respect of premium paid by that individual for any insurance or any voluntary contribution made by that individual to the Employees Provident Fund or for both; ... (3A) A deduction under subsection (1) shall be allowed where an insurance under subsection (3) is contracted for by an individual on the life of the child of the individual.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+        "title": "LHDN Public Ruling No. 5/2026, para 6.21.4 and Example 56",
+        "quote": "Effective from YA 2026, payments for life insurance premiums or family Takaful contributions is extended to children to encourage the intake of life insurance or family Takaful as financial protection in the event of accidents or unexpected death. ... Family Takaful contribution 4,500 3,000 (Restricted to) Paragraph 49(1)(a) of the ITA",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967, updated text as at 1 January 2026, s.49(5)",
+        "quote": "A child in this section is a child— (a) under the age of eighteen years and unmarried; (b) who attains the age of eighteen years and above, unmarried and is receiving full-time instruction at any university, college, school or other similar educational establishment; (c) who is unmarried and is serving under articles or indentures with a view to qualifying in a trade or profession; or (d) who is unmarried and physically or mentally disabled in accordance with any written law.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://belanjawan.mof.gov.my/pdf/belanjawan2026/ucapan/tax-measures.pdf",
+        "title": "Budget 2026 tax measures, Appendix 4",
+        "quote": "the scope of individual income tax relief of up to RM3,000 for life insurance premiums or takaful contributions for self, husband / wife be expanded to include children; ... Effective Date From the year of assessment 2026.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Get the 2026 premium statement for each life policy or family takaful certificate.",
+      "Include policies on your child's life from 2026 if the child meets the age/study/disability test.",
+      "Claim up to RM3,000 together with any voluntary EPF above the RM4,000 EPF part."
+    ],
+    "need": [
+      "Annual premium/contribution statement from the insurer or takaful operator",
+      "Proof the child qualifies (age, student status or disability card) if claiming a child policy"
+    ],
+    "watch_out": [
+      "Form BE 2025 notes say child policies are not allowed; that was YA 2025. From YA 2026 they are allowed.",
+      "Medical riders and medical or education policies belong in the RM4,000 education and medical insurance relief; only the life part counts here.",
+      "Unpaid premiums covered by a non-forfeiture clause or deducted from the payout do not count.",
+      "Pensionable public servants who make no EPF contributions get only this RM3,000, not RM7,000."
+    ],
+    "efiling_field": "Form BE 2025 Part G item G17 (YA 2026 form not yet released)",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "prs-deferred-annuity",
+    "name_en": "Private Retirement Scheme and deferred annuity",
+    "name_ms": "Skim persaraan swasta dan anuiti tertangguh",
+    "summary": "Up to RM3,000 a year for contributions to a Securities Commission-approved Private Retirement Scheme (PRS) and deferred annuity premiums combined.",
+    "topic": "savings-retirement",
+    "kind": "relief",
+    "audience": [
+      "everyone"
+    ],
+    "cap_rm": 3000,
+    "cap_basis": "per individual",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "dec-31",
+    "deadline_note": "Contributions must be made in 2026 to count for YA 2026. Check your PRS provider's year-end cut-off.",
+    "who": "Any resident individual who contributes to a PRS approved by the Securities Commission or pays premiums for a deferred annuity on their own or their spouse's life. The PRS deduction runs from YA 2012 to YA 2030. Under joint assessment the couple shares one RM3,000.",
+    "law": {
+      "ref": "ITA 1967 s.49(1D), (1E), (3); s.50(2)",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+        "title": "LHDN Public Ruling No. 5/2026, para 6.23",
+        "quote": "Subsection 49(1D) of the ITA provides that a deduction not exceeding RM3,000 can be claimed by an individual who has - (a) paid premiums for a deferred annuity; or (b) made or suffered the making of a contribution to a private retirement scheme approved by the Securities Commission. The deduction claim period for payments made for private retirement schemes is from the YA 2012 to the YA 2030.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967, updated text as at 1 January 2026, s.49(1D)-(1E)",
+        "quote": "there shall be allowed for that year of assessment a deduction of the aggregate amount of the payments or contribution or both or a deduction of three thousand ringgit whichever is the less. (1E) For the purposes of subsection (1D), where subsection 50(2) or (3) applies, the total deduction under that subsection shall not exceed three thousand ringgit.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://ef.hasil.gov.my/eBE2026/Pdf/Nota_BE_e.pdf",
+        "title": "LHDN Explanatory Notes, Form BE Year of Assessment 2025, item G18",
+        "quote": "The total deduction for PRS contributions and deferred annuity premiums is restricted to RM3,000 for an individual and RM3,000 for the spouse who has source of income. If the husband or wife elects for joint assessment, the deduction allowed for the aggregate amount of PRS contributions and deferred annuity premiums is restricted to RM3,000.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Open a PRS account with an approved provider (through the PPA or a provider) if you do not have one.",
+      "Contribute up to RM3,000 before 31 December 2026.",
+      "Download the provider's annual tax statement and claim the amount."
+    ],
+    "need": [
+      "PRS provider's annual contribution or tax statement",
+      "Deferred annuity premium statement, if any"
+    ],
+    "watch_out": [
+      "PRS is separate from the RM7,000 EPF and life insurance limit; it does not use that room.",
+      "Employer PRS contributions made for you are not your contribution."
+    ],
+    "efiling_field": "Form BE 2025 Part G item G18 (YA 2026 form not yet released)",
+    "ya2027": "No change proposed in Budget 2027 tax measures. The PRS deduction runs to YA 2030 under the current law (PR 5/2026 para 6.23).",
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "sspn-net-savings",
+    "name_en": "Net savings in SSPN (National Education Savings Scheme)",
+    "name_ms": "Tabungan bersih dalam Skim Simpanan Pendidikan Nasional (SSPN)",
+    "summary": "Up to RM8,000 a year for net deposits (deposits minus withdrawals in the year) you make into a PTPTN SSPN account for your child.",
+    "topic": "savings-retirement",
+    "kind": "relief",
+    "audience": [
+      "parent"
+    ],
+    "cap_rm": 8000,
+    "cap_basis": "per individual",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "dec-31",
+    "deadline_note": "Deposits must be made by 31 December 2026; the relief counts only the net amount deposited in 2026.",
+    "who": "A parent or guardian who deposits into an SSPN account for their child (opened for a child aged 18 and below and kept until 29). The relief is available for YA 2025 to YA 2027. Married couples assessed separately: only one of you can claim. Divorced parents can each claim up to RM8,000. The cap is RM8,000 however many children you have.",
+    "law": {
+      "ref": "ITA 1967 s.46(1)(k)",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967, updated text as at 1 January 2026, s.46(1)(k)",
+        "quote": "an amount limited to a maximum of eight thousand ringgit deposited for each basis year for the years of assessment 2025, 2026 and 2027 by that individual for his child into the Skim Simpanan Pendidikan Nasional account established under the Perbadanan Tabung Pendidikan Tinggi Nasional Act 1997 [Act 566]",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+        "title": "LHDN Public Ruling No. 5/2026, para 6.9.3",
+        "quote": "Effective from YA 2025 to YA 2027, the allowable deduction is subject to the following conditions: (a) spouses who elect separate assessment for a YA, the deduction can only be claimed by either the husband or the wife who makes savings in the NESS, with a maximum amount of RM8,000; (b) withdrawals from the NESS account for the purpose of financing the education costs of children who continue their studies to the higher level (diploma level and above) are not taken into account in the calculation of net savings for the relevant basis year; and (c) the maximum amount of RM8,000 applies notwithstanding that the individual may have more than one child.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+        "title": "LHDN Public Ruling No. 5/2026, para 6.9.5",
+        "quote": "If the account is opened under the child’s name, the child is not eligible for deduction on the deposit made into the account because the deduction under paragraph 46(1)(k) of the ITA is only eligible for the depositors who are the parents or the guardians. The parents are also not eligible for deduction since they are not depositors of the account when it is opened under the child’s name.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Make sure the SSPN account is one where you, the parent, are the depositor.",
+      "Deposit up to RM8,000 (plus any amount you expect to withdraw for non-education reasons) by 31 December 2026.",
+      "Download the 2026 SSPN tax statement from PTPTN and claim deposits minus non-education withdrawals."
+    ],
+    "need": [
+      "PTPTN SSPN annual statement showing 2026 deposits and withdrawals"
+    ],
+    "watch_out": [
+      "Withdrawals in 2026 (other than for the child's diploma-or-higher studies) reduce the relief.",
+      "Only 2026 deposits count; the opening balance does not.",
+      "If spouses are assessed separately, only one of you can claim, even if both deposit."
+    ],
+    "efiling_field": "Form BE 2025 Part G item G13 (YA 2026 form not yet released)",
+    "ya2027": "Still available for YA 2027 under s.46(1)(k), which covers YA 2025, 2026 and 2027. No change proposed in Budget 2027 tax measures.",
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "socso-eis-contributions",
+    "name_en": "SOCSO (PERKESO) and EIS contributions",
+    "name_ms": "Caruman kepada Pertubuhan Keselamatan Sosial (PERKESO)",
+    "summary": "Up to RM350 a year for your own contributions to SOCSO under the Employees' Social Security Act 1969 and to the Employment Insurance System.",
+    "topic": "savings-retirement",
+    "kind": "relief",
+    "audience": [
+      "employee"
+    ],
+    "cap_rm": 350,
+    "cap_basis": "per individual",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "dec-31",
+    "deadline_note": "Counts the employee contributions deducted in 2026.",
+    "who": "A resident individual who makes or suffers SOCSO contributions under the Employees' Social Security Act 1969 or EIS contributions under the Employment Insurance System Act 2017 in 2026, in practice private sector employees through payroll.",
+    "law": {
+      "ref": "ITA 1967 s.46(1)(n)",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967, updated text as at 1 January 2026, s.46(1)(n)",
+        "quote": "an amount limited to a maximum of three hundred and fifty ringgit in respect of a contribution made or suffered in that basis year by that individual to the Social Security Organization pursuant to the Employees’ Social Security Act 1969 or Employment Insurance System Act 2017 [Act 800];",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+        "title": "LHDN Public Ruling No. 5/2026, para 6.10.2",
+        "quote": "The amount allowed as a deduction is limited to a maximum of RM350.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Add up the employee SOCSO and EIS amounts on your 2026 payslips or EA form.",
+      "Claim the total, up to RM350."
+    ],
+    "need": [
+      "EA form or payslips showing employee SOCSO and EIS deductions"
+    ],
+    "watch_out": [
+      "Only your share counts, not your employer's.",
+      "For YA 2026 the relief covers the Employees' Social Security Act 1969 and EIS; self-employed LINDUNG KENDIRI contributions are only proposed to be added from YA 2027."
+    ],
+    "efiling_field": "Form BE 2025 Part G item G20 (YA 2026 form not yet released)",
+    "ya2027": "Budget 2027 Appendix 9 proposes, from YA 2027, extending the RM350 relief to mandatory contributions to the Self-Employment Social Security Scheme (LINDUNG KENDIRI) for passenger transport, goods or food transport and hawkers, and an additional relief of up to RM150 for voluntary contributions to LINDUNG 24 and the 17 non-mandatory LINDUNG KENDIRI sectors (https://belanjawan.mof.gov.my/pdf/belanjawan2027/ucapan/tax-measures.pdf). This is a proposal until the Finance Bill is passed.",
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "education-medical-insurance",
+    "name_en": "Education and medical insurance premiums",
+    "name_ms": "Insurans pendidikan dan perubatan untuk diri sendiri, suami / isteri atau anak",
+    "summary": "Up to RM4,000 a year for premiums on education or medical insurance (or takaful) for yourself, your spouse or your child.",
+    "topic": "savings-retirement",
+    "kind": "relief",
+    "audience": [
+      "everyone"
+    ],
+    "cap_rm": 4000,
+    "cap_basis": "per individual",
+    "rebate_rm": null,
+    "shares_limit_with": null,
+    "sub_limit_of": null,
+    "deadline": "dec-31",
+    "deadline_note": "Only premiums paid in 2026 count for YA 2026.",
+    "who": "A resident individual who pays premiums for education or medical insurance contracted for themselves, their spouse or child. From YA 2026 a child means unmarried and under 18, 18 and above in full-time education, or disabled. Medical policies must cover treatment from disease, accident or disability, for 12 months or more. Education policies must have the child as beneficiary, with maturity payable when the child is 13 to 25. Under joint assessment the couple shares one RM4,000.",
+    "law": {
+      "ref": "ITA 1967 s.49(1B), (4), (5); s.50(2)",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+        "title": "LHDN Public Ruling No. 5/2026, para 6.22.1 and 6.22.3",
+        "quote": "Subsection 49(1B) of the ITA provides that a deduction of up to RM4,000 (increase from RM3,000 effective from YA 2025) can be allowed to an individual for premiums paid for insurance on education or for medical benefits. ... Effective from YA 2026, children who are insured for the purpose of individual income tax relief on the payment of education insurance and medical insurance premiums are referred to in subsection 48(9) of the ITA.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+        "title": "LHDN Public Ruling No. 5/2026, para 6.22.2",
+        "quote": "(c) the policy can be a stand-alone policy or as a rider to a life insurance policy or family Takaful. If it is a rider, only the rider premium/contribution can qualify for the deduction; (d) where a dreadful disease cover is attached to a basic policy, the whole amount of the rider premium/contribution paid is allowed as a deduction; (e) where a dreadful disease cover is packaged together with a term life/personal accident cover, 60% of the package premium/contribution is allowed as a deduction; (f) an employee who pays the premium/contribution in a group medical policy also qualifies for deduction; and (g) premium for waiver benefit rider and travel and medical expenses insurance are not allowable as a deduction.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967, updated text as at 1 January 2026, s.49(1B)",
+        "quote": "a deduction of the aggregate amount of the payments or a deduction of four thousand ringgit, whichever is the less; (b) for the purposes of paragraph (a), where subsection 50(2) applies, the total deduction under the paragraph shall not exceed four thousand ringgit.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Get the 2026 premium statement from each insurer; for combined life-and-medical plans, ask for the medical rider amount.",
+      "Add medical and education premiums for you, your spouse and qualifying children.",
+      "Claim up to RM4,000."
+    ],
+    "need": [
+      "Insurer's annual premium statement showing the medical or education portion",
+      "Policy schedule showing insured persons and coverage period"
+    ],
+    "watch_out": [
+      "For a rider, only the rider premium counts; the life part goes to the RM3,000 life insurance relief.",
+      "Travel insurance and waiver of premium riders do not qualify.",
+      "Premiums for your parents' medical insurance do not qualify here."
+    ],
+    "efiling_field": "Form BE 2025 Part G item G19 (YA 2026 form not yet released)",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "medical-expenses-serious-disease",
+    "name_en": "Medical expenses: serious diseases, fertility, vaccination and dental (self, spouse, child)",
+    "name_ms": "Perbelanjaan perubatan bagi penyakit serius, rawatan kesuburan, pemvaksinan dan rawatan pergigian",
+    "summary": "Up to RM10,000 a year for treatment of serious diseases for you, your spouse or child; fertility, vaccination, dental, health screening and learning disability costs sit inside the same RM10,000.",
+    "topic": "health",
+    "kind": "relief",
+    "audience": [
+      "everyone"
+    ],
+    "cap_rm": 10000,
+    "cap_basis": "per individual",
+    "rebate_rm": null,
+    "shares_limit_with": "medical-10000",
+    "sub_limit_of": null,
+    "deadline": "dec-31",
+    "deadline_note": "Only amounts you pay in 2026 count for YA 2026.",
+    "who": "A resident individual who pays for treatment of a serious disease for themselves, their spouse or child. Serious diseases include AIDS, Parkinson's disease, cancer, renal failure, leukaemia and similar diseases such as heart attack, pulmonary hypertension, chronic liver disease, fulminant viral hepatitis, head trauma with neurological deficit, brain tumour or vascular malformation, major burns, major organ transplant and major limb amputation. The claim needs a receipt and certification from a doctor registered with the Malaysian Medical Council.",
+    "law": {
+      "ref": "ITA 1967 s.46(1)(g), (h), (ha)",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+        "title": "LHDN Public Ruling No. 5/2026, para 6.6.1",
+        "quote": "Paragraph 46(1)(g) of the ITA provides for deduction of up to RM10,000 on the amount expended by an individual for – (a) the treatment of a serious illness on himself, or his wife or child, or for a wife, on herself or her husband or child.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967, updated text as at 1 January 2026, s.46(1)(g) proviso (a)-(b)",
+        "quote": "serious disease treatment provided to that individual, spouse or child, or the fertility treatment provided to that individual or the spouse, is evidenced by a receipt and certification issued by a medical practitioner registered with the Malaysian Medical Council; ... the total amount of deduction under this paragraph is subject to a maximum amount of *ten thousand ringgit;",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://ef.hasil.gov.my/eBE2026/Pdf/Nota_BE_e.pdf",
+        "title": "LHDN Explanatory Notes, Form BE Year of Assessment 2025, item G6(i)",
+        "quote": "Medical expenses on serious diseases include the treatment of Acquired Immune Deficiency Syndrome (AIDS), Parkinson’s disease, cancer, renal failure, leukemia and other similar diseases. “Other Similar Diseases” in relation to serious diseases include heart attack, pulmonary hypertension, chronic liver disease, fulminant viral hepatitis, head trauma with neurological deficit, tumor in brain or vascular malformation, major burns, major organ transplant and major amputation of limbs.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Keep every hospital and clinic receipt for the treatment, in the name of the person who pays.",
+      "Get a letter or certificate from the treating MMC-registered doctor confirming the serious disease treatment.",
+      "Add serious disease, fertility, vaccination, dental, screening and learning disability amounts; the total claim cannot pass RM10,000."
+    ],
+    "need": [
+      "Official receipts in your name",
+      "Certification from an MMC-registered doctor"
+    ],
+    "watch_out": [
+      "Amounts reimbursed by your employer or insurer were not borne by you; PR 5/2026 Example 10 allows a claim where the employer payment was taxed as a benefit in kind.",
+      "Each spouse can claim what they paid, with receipts in their own name, up to RM10,000 each when assessed separately (PR 5/2026 Example 8).",
+      "Parents' and grandparents' medical bills go under the separate RM8,000 parent relief (parent-medical), not here."
+    ],
+    "efiling_field": "Form BE 2025 Part G item G6(i); G6, G7 and G8 together are capped at RM10,000 (YA 2026 form not yet released)",
+    "ya2027": "Budget 2027 Appendix 4 proposes renaming this relief 'Health and Well-being' from YA 2027, keeping the RM10,000 limit and adding postnatal care by a confinement centre or qualified individual (up to RM3,000) and breastfeeding equipment for children aged 2 and below (up to RM1,000, merged in from the separate breastfeeding relief) (https://belanjawan.mof.gov.my/pdf/belanjawan2027/ucapan/tax-measures.pdf). This is a proposal until the Finance Bill is passed.",
+    "confidence": "medium",
+    "open_questions": [
+      "PR 5/2026 Example 10 implies a reimbursed amount taxed as a benefit in kind can still be claimed, but no source states plainly whether amounts reimbursed tax-free by an employer or paid by insurance can be claimed; this entry assumes they cannot."
+    ]
+  },
+  {
+    "slug": "fertility-treatment",
+    "name_en": "Fertility treatment for self or spouse",
+    "name_ms": "Rawatan kesuburan ke atas diri sendiri atau suami / isteri",
+    "summary": "Married couples can claim IUI, IVF and other fertility treatment, including consultation and medicines, inside the RM10,000 medical expenses limit.",
+    "topic": "health",
+    "kind": "relief",
+    "audience": [
+      "married"
+    ],
+    "cap_rm": 10000,
+    "cap_basis": "per individual",
+    "rebate_rm": null,
+    "shares_limit_with": "medical-10000",
+    "sub_limit_of": "medical-expenses-serious-disease",
+    "deadline": "dec-31",
+    "deadline_note": "Only treatment paid for in 2026 counts for YA 2026.",
+    "who": "A married resident individual who pays for fertility treatment for themselves or their spouse. Fertility treatment means intrauterine insemination (IUI), in vitro fertilisation (IVF) or any other fertility treatment, including consultation fees and medicines. The claim needs a receipt and certification from an MMC-registered doctor.",
+    "law": {
+      "ref": "ITA 1967 s.46(1)(g)(ii) and proviso (c)",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+        "title": "LHDN Public Ruling No. 5/2026, para 6.6.3",
+        "quote": "The claim for fertility treatment is only eligible for married individuals. “Fertility treatment” means Intrauterine Insemination (IUI) or In Vitro Fertilization (IVF) treatment or any other fertility treatment. Besides that, consultation fees and medicines are also part of the fertility treatment for the purpose of claiming this deduction.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+        "title": "LHDN Public Ruling No. 5/2026, Example 9",
+        "quote": "Fahim 10,000 10,000 (Restricted to) Anita 10,000 Not eligible Anita is not eligible to claim this deduction since the receipt was issued in her husband’s name even though Anita also incurred the expenses.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Ask the fertility clinic to issue receipts in the name of the spouse who pays; if both pay, get separate receipts.",
+      "Get certification from the MMC-registered doctor that the treatment was given.",
+      "Claim the amount, within the RM10,000 medical expenses limit you share with serious disease, vaccination, dental and screening costs."
+    ],
+    "need": [
+      "Official receipts in the claimant's name",
+      "Doctor's certification of the fertility treatment",
+      "Marriage certificate"
+    ],
+    "watch_out": [
+      "A receipt in one spouse's name means only that spouse can claim, even if both paid (PR 5/2026 Example 9).",
+      "With separate receipts, each spouse assessed separately can claim up to RM10,000 (PR 5/2026 Example 10).",
+      "Unmarried individuals cannot claim."
+    ],
+    "efiling_field": "Form BE 2025 Part G item G6(ii) (YA 2026 form not yet released)",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "vaccination-self-family",
+    "name_en": "Vaccination for self, spouse and child",
+    "name_ms": "Pemvaksinan ke atas diri sendiri, suami / isteri atau anak",
+    "summary": "Up to RM1,000 a year for any NPRA-registered vaccine for you, your spouse or child, inside the RM10,000 medical expenses limit.",
+    "topic": "health",
+    "kind": "relief",
+    "audience": [
+      "everyone"
+    ],
+    "cap_rm": 1000,
+    "cap_basis": "per individual",
+    "rebate_rm": null,
+    "shares_limit_with": "medical-10000",
+    "sub_limit_of": "medical-expenses-serious-disease",
+    "deadline": "dec-31",
+    "deadline_note": "Only vaccinations paid for in 2026 count for YA 2026.",
+    "who": "A resident individual who pays for vaccinations for themselves, their spouse or child. From YA 2026 any vaccine registered and approved by the National Pharmaceutical Regulatory Agency (NPRA) qualifies, for example dengue, typhoid, measles, rubella, hepatitis A and B, yellow fever, influenza, HPV and pneumococcal.",
+    "law": {
+      "ref": "ITA 1967 s.46(1)(g)(iii) and proviso (d)",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967, updated text as at 1 January 2026, s.46(1)(g)(iii) and proviso (d)",
+        "quote": "on himself, his wife or child for vaccination, or in the case of a wife, on herself, her husband or child for vaccination an amount limited to a maximum of one thousand ringgit; ... for the purposes of subparagraph (iii), the vaccination which qualifies for deduction shall be vaccines registered with the National Pharmaceutical Regulatory Agency;",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+        "title": "LHDN Public Ruling No. 5/2026, para 6.6.4",
+        "quote": "The vaccinations which qualify for deduction include all types of vaccines registered and approved for use by NPRA, MOH. The list of vaccines registered and approved can be obtained on the NPRA official website. Among the vaccines included in the scope of this relief are Dengue, Typhoid, Measles, Rubella, Hepatitis A & B and Yellow Fever Vaccines.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://belanjawan.mof.gov.my/pdf/belanjawan2026/ucapan/tax-measures.pdf",
+        "title": "Budget 2026 tax measures, Appendix 1",
+        "quote": "Individual income tax relief of up to RM1,000 is provided for vaccination expenses for self, husband / wife or children ... it is proposed types of vaccines eligible for individual income tax relief be expanded to cover all vaccines registered and approved for use by the National Pharmaceutical Regulatory Agency, Ministry of Health. Effective Date From the year of assessment 2026.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Keep the clinic receipt, which should name the vaccine.",
+      "Claim up to RM1,000 in total for the family."
+    ],
+    "need": [
+      "Official receipt naming the vaccine"
+    ],
+    "watch_out": [
+      "Form BE 2025 notes list only 8 vaccines; that list was for YA 2025. From YA 2026 any NPRA-registered vaccine counts.",
+      "Free government vaccinations cannot be claimed because nothing was paid.",
+      "Vaccinations for parents go under the RM1,000 parent medical examination limit (parent-medical-exam), not here."
+    ],
+    "efiling_field": "Form BE 2025 Part G item G6(iii) (YA 2026 form not yet released)",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "dental-self-family",
+    "name_en": "Dental examination and treatment for self, spouse and child",
+    "name_ms": "Pemeriksaan dan rawatan pergigian ke atas diri sendiri, suami / isteri atau anak",
+    "summary": "Up to RM1,000 a year for dental check-ups and treatment for you, your spouse or child, inside the RM10,000 medical expenses limit.",
+    "topic": "health",
+    "kind": "relief",
+    "audience": [
+      "everyone"
+    ],
+    "cap_rm": 1000,
+    "cap_basis": "per individual",
+    "rebate_rm": null,
+    "shares_limit_with": "medical-10000",
+    "sub_limit_of": "medical-expenses-serious-disease",
+    "deadline": "dec-31",
+    "deadline_note": "Only dental work paid for in 2026 counts for YA 2026.",
+    "who": "A resident individual who pays for dental examination or treatment for themselves, their spouse or child. The claim needs a receipt and certification from a dentist registered with the Malaysian Dental Council.",
+    "law": {
+      "ref": "ITA 1967 s.46(1)(g)(iv) and proviso (a)(ii)",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967, updated text as at 1 January 2026, s.46(1)(g)(iv)",
+        "quote": "on himself, his wife or child for dental examination or treatment, or in the case of a wife on herself, her husband or child for dental examination or treatment, an amount limited to a maximum of one thousand ringgit",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+        "title": "LHDN Public Ruling No. 5/2026, para 6.6.6 and Example 13",
+        "quote": "For dental examination and treatment, claims must be proved by receipts and certificates issued by dental practitioners registered with the Malaysian Dental Council. ... Dental examination and treatment (children) 1,400 1,000 (Restricted to)",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Keep the dental clinic's receipt and ask for a certificate or statement of treatment from the dentist.",
+      "Claim up to RM1,000 for the family."
+    ],
+    "need": [
+      "Official receipt from the dental clinic",
+      "Dentist's certification (MDC-registered)"
+    ],
+    "watch_out": [
+      "The RM1,000 is for the whole family, not per person.",
+      "Parents' dental treatment goes under the RM8,000 parent relief (parent-medical)."
+    ],
+    "efiling_field": "Form BE 2025 Part G item G6(iv) (YA 2026 form not yet released)",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": []
+  },
+  {
+    "slug": "medical-exam-screening-mental-health",
+    "name_en": "Medical check-up, disease screening, self-test devices and mental health consultation",
+    "name_ms": "Pemeriksaan perubatan penuh, ujian pengesanan penyakit, peralatan pemeriksaan kesihatan kendiri dan pemeriksaan kesihatan mental",
+    "summary": "Up to RM1,000 a year, inside the RM10,000 medical expenses limit, for full medical check-ups, disease detection tests, registered self-test devices and mental health consultations for you, your spouse or child.",
+    "topic": "health",
+    "kind": "relief",
+    "audience": [
+      "everyone"
+    ],
+    "cap_rm": 1000,
+    "cap_basis": "per individual",
+    "rebate_rm": null,
+    "shares_limit_with": "medical-10000",
+    "sub_limit_of": "medical-expenses-serious-disease",
+    "deadline": "dec-31",
+    "deadline_note": "Only amounts paid in 2026 count for YA 2026.",
+    "who": "A resident individual who pays, for themselves, their spouse or child, for: (a) a complete medical examination or disease detection test (blood test, ultrasound, mammogram, pap smear, influenza or COVID-19 tests) with a receipt from a hospital or MMC-registered doctor; (b) a self-testing medical device registered under the Medical Device Act 2012, such as a pulse oximeter, blood pressure monitor, thermometer or self-test kit, not used for business; or (c) a mental health examination or consultation with a hospital, a psychiatrist, a clinical psychologist registered with the Malaysian Allied Health Professions Council, or a counsellor registered with the Board of Counsellors.",
+    "law": {
+      "ref": "ITA 1967 s.46(1)(h)",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967, updated text as at 1 January 2026, s.46(1)(h)",
+        "quote": "an amount limited to a maximum of one thousand ringgit expended or deemed expended under subsection (3) in that basis year by that individual on himself or on his wife or on his child, or in the case of a wife, on herself or on her husband or on her child, in respect of— (i) complete medical examination expenses or payment of fees for disease detection test as evidenced by receipts issued by a hospital or a medical practitioner registered with the Malaysian Medical Council; (ii) the purchase of self-testing medical device registered under the Medical Device Act 2012 [Act 737] (not being used for the purposes of his own business), as evidenced by receipts of the purchase; or (iii) mental health examination or consultation as evidenced by receipts issued by a hospital, a psychiatrist within the meaning of section 2 of the Mental Health Act 2001 [Act 615], a clinical psychologist registered with the Malaysian Allied Health Professions Council under the Allied Health Professions Act 2016 [Act 774] or a counsellor registered with the Board of Counsellors under the Counsellors Act 1998 [Act 580]: Provided that the deduction under this paragraph shall be part of the amount limited to a maximum of *ten thousand ringgit in paragraph (g);",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+        "title": "LHDN Public Ruling No. 5/2026, para 6.7.4",
+        "quote": "A person who undergoes laboratory tests such as blood tests, urine analysis, and x-ray examination is not eligible for this deduction as such tests cannot be categorized as a complete medical examination.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+        "title": "LHDN Public Ruling No. 5/2026, Example 14",
+        "quote": "He has obtained consultation treatment at a registered psychological clinic with a fee of RM800. In the same year, John also had a complete medical examination with a charge of RM800. ... The amount eligible to be claimed by John under paragraph 46(1)(h) of the ITA for YA 2026 is limited to RM1,000.",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+        "title": "LHDN Public Ruling No. 5/2026, para 6.7.6",
+        "quote": "Payment of fees for disease detection examination: (a) tests carried out in clinics or hospitals; (b) detection examination such as blood test, ultrasound, mammogram, pap smear, including influenza virus and COVID-19; and (c) the expenses must be proven by a receipt issued by a hospital or clinic or medical practitioner registered with the Malaysian Medical Council.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Keep receipts for check-ups, screening tests, therapy or counselling sessions and device purchases.",
+      "For therapy, make sure the provider is a psychiatrist, a registered clinical psychologist or a registered counsellor.",
+      "For devices, check the product is registered under the Medical Device Act 2012.",
+      "Add them up and claim up to RM1,000 in total."
+    ],
+    "need": [
+      "Receipts from the hospital, clinic, doctor, psychologist or counsellor",
+      "Purchase receipts for self-test devices"
+    ],
+    "watch_out": [
+      "Check-ups, screening, devices and mental health share one RM1,000; they do not each get RM1,000.",
+      "PR 5/2026 para 6.7.4 says lab tests on their own (blood, urine, x-ray) are not a complete medical examination; para 6.7.6 then allows blood tests as disease detection tests done at a clinic or hospital. Keep the receipt showing it was a detection test.",
+      "Only devices registered under the Medical Device Act 2012 count; check the registration before relying on this for a fitness tracker or smart watch.",
+      "Parents' check-ups go under the RM1,000 parent limit (parent-medical-exam), which is separate."
+    ],
+    "efiling_field": "Form BE 2025 Part G item G7(i)-(iii) (YA 2026 form not yet released)",
+    "ya2027": null,
+    "confidence": "medium",
+    "open_questions": [
+      "PR 5/2026 paras 6.7.4 and 6.7.6 conflict on whether a stand-alone blood test qualifies; how LHDN applies this in practice was not confirmed.",
+      "Whether a counselling session with an unregistered counsellor or a life coach qualifies: the ITA lists only hospitals, psychiatrists, registered clinical psychologists and registered counsellors, so this entry assumes it does not."
+    ]
+  },
+  {
+    "slug": "learning-disability-child",
+    "name_en": "Learning disability assessment, early intervention and rehabilitation for a child",
+    "name_ms": "Penilaian diagnosis, program intervensi awal atau rawatan pemulihan kurang upaya pembelajaran anak",
+    "summary": "Up to RM10,000 a year (raised from RM6,000) for diagnosis, early intervention and rehabilitation for a child aged 18 or below with autism, ADHD, GDD, intellectual disability, Down syndrome or a specific learning disability, inside the RM10,000 medical expenses limit.",
+    "topic": "health",
+    "kind": "relief",
+    "audience": [
+      "parent"
+    ],
+    "cap_rm": 10000,
+    "cap_basis": "per individual",
+    "rebate_rm": null,
+    "shares_limit_with": "medical-10000",
+    "sub_limit_of": "medical-expenses-serious-disease",
+    "deadline": "dec-31",
+    "deadline_note": "Only sessions and assessments paid for in 2026 count for YA 2026.",
+    "who": "A parent of a child aged 18 or below at any time in 2026 who pays for: assessment to diagnose a learning disability, certified by an MMC-registered doctor; or an early intervention programme or rehabilitation treatment by an allied health practitioner registered under the Allied Health Professions Act 2016. Qualifying conditions are autism spectrum disorder, ADHD, global developmental delay, intellectual disability, Down syndrome and specific learning disability. Services must be provided in Malaysia. RM10,000 is the cap however many children you have.",
+    "law": {
+      "ref": "ITA 1967 s.46(1)(ha)",
+      "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/20261104-PR-5_Taxation-Of-A-Resident-Individualpart-I-Gifts-Or-Contributions-And-Allowable-Deductions.pdf",
+        "title": "LHDN Public Ruling No. 5/2026, para 6.8.4",
+        "quote": "The amount eligible to be claimed which forms part of the total deduction of RM10,000 under paragraph 46(1)(g) of the ITA, is as follows: YA Deduction Amount (RM) Starting 2025 6,000 2026 10,000",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+        "title": "Income Tax Act 1967, updated text as at 1 January 2026, s.46(1)(ha)",
+        "quote": "an amount limited to a maximum of ten thousand ringgit expended or deemed expended under subsection (3) in that basis year by that individual on his child who at any time in that basis year is of the age of eighteen years and below ... (d) the assessment for the purpose of diagnosis, early intervention programme and rehabilitation treatment are provided in Malaysia; (e) the maximum amount of deduction under this paragraph shall apply notwithstanding that that individual may have more than one child; and (f) the deduction under this paragraph shall be part of the amount limited to a maximum of ten thousand ringgit in paragraph (g);",
+        "accessed": "2026-12-07"
+      },
+      {
+        "url": "https://belanjawan.mof.gov.my/pdf/belanjawan2026/ucapan/tax-measures.pdf",
+        "title": "Budget 2026 tax measures, Appendix 3",
+        "quote": "it is proposed individual income tax relief for expenses related to assessment and diagnosis, early intervention programmes and rehabilitation treatment for children aged 18 years and below with learning disabilities such as autism, attention deficit hyperactivity disorder (ADHD), global developmental delay (GDD), intellectual disability, down syndrome and specific learning disabilities be increased from RM6,000 to RM10,000.",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "steps": [
+      "Get the diagnosis from an MMC-registered doctor, with a receipt and certification that the child has a learning disability.",
+      "Use therapists (speech, occupational, etc.) registered with the Malaysian Allied Health Professions Council and ask for receipts and certification of the sessions.",
+      "If both parents pay, ask for separate receipts so each can claim when assessed separately.",
+      "Claim up to RM10,000; remember it shares the RM10,000 medical expenses limit."
+    ],
+    "need": [
+      "Doctor's receipt and certification of diagnosis",
+      "Therapist's receipts and certification, with MAHPC registration",
+      "Child's birth certificate"
+    ],
+    "watch_out": [
+      "This uses the same RM10,000 as your own serious disease, fertility, vaccination, dental and screening claims (PR 5/2026 Example 19).",
+      "Form BE 2025 notes show RM6,000; that was YA 2025. YA 2026 is RM10,000.",
+      "Therapy outside Malaysia does not count.",
+      "Separately assessed or divorced parents can each claim their own receipted amounts (PR 5/2026 paras 6.8.5-6.8.6)."
+    ],
+    "efiling_field": "Form BE 2025 Part G item G8(i)-(ii) (YA 2026 form not yet released)",
+    "ya2027": null,
+    "confidence": "high",
+    "open_questions": []
+  }
+]
