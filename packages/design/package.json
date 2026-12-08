@@ -2,5 +2,21 @@
   "name": "@etr/design",
   "type": "module",
   "private": true,
-  "exports": { "./css": "./src/index.css", "./fonts/*": "./fonts/*" }
+  "exports": {
+    "./css": "./src/index.css",
+    "./themes/*": "./src/themes/*",
+    "./brand": "./src/brand/carta.ts",
+    "./fonts/*": "./fonts/*",
+    "./wordmark": "./src/brand/wordmark.ts"
+  },
+  "dependencies": {
+    "@fontsource-variable/geist": "5.3.0"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5"
+  }
 }

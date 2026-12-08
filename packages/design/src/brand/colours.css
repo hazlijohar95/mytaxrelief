@@ -1,0 +1,92 @@
+/* Vendored from hazlijohar95/buildmalaysia web/src/styles/colours/*.css @ 31d03226111dcf1b8f62a8476cdaa196eb419c3b (MIT). Do not edit; run packages/design/script/sync-brand.ts. */
+:root {
+  /* linen */
+  --bm-linen-50: #fbf6f1;
+  --bm-linen-100: #f6ece3;
+  --bm-linen-200: #ead2be;
+  --bm-linen-300: #dcb295;
+  --bm-linen-400: #cd8d6a;
+  --bm-linen-500: #c2724d;
+  --bm-linen-600: #b45e42;
+  --bm-linen-700: #964a38;
+  --bm-linen-800: #793e33;
+  --bm-linen-900: #62352c;
+  --bm-linen-950: #341916;
+  /* charcoal */
+  --bm-charcoal-50: #f6f6f6;
+  --bm-charcoal-100: #e7e7e7;
+  --bm-charcoal-200: #d1d1d1;
+  --bm-charcoal-300: #b0b0b0;
+  --bm-charcoal-400: #888888;
+  --bm-charcoal-500: #6d6d6d;
+  --bm-charcoal-600: #5d5d5d;
+  --bm-charcoal-700: #4f4f4f;
+  --bm-charcoal-800: #454545;
+  --bm-charcoal-900: #3d3d3d;
+  --bm-charcoal-1000: #272727;
+  --bm-charcoal-1050: #141414;
+  /* nickel */
+  --bm-nickel-50: #f7f7f6;
+  --bm-nickel-100: #e5e4e2;
+  --bm-nickel-200: #cbc9c4;
+  --bm-nickel-300: #a9a79f;
+  --bm-nickel-400: #8c8b81;
+  --bm-nickel-500: #6c6a60;
+  --bm-nickel-600: #55544c;
+  --bm-nickel-700: #46463f;
+  --bm-nickel-800: #3a3a35;
+  --bm-nickel-900: #33322e;
+  --bm-nickel-950: #1b1b18;
+  /* steel */
+  --bm-steel-50: #f7f8f7;
+  --bm-steel-100: #f1f2f1;
+  --bm-steel-200: #e4e6e6;
+  --bm-steel-300: #ced3d2;
+  --bm-steel-400: #afb7b6;
+  --bm-steel-500: #959f9d;
+  --bm-steel-600: #7a8483;
+  --bm-steel-700: #66706f;
+  --bm-steel-800: #565e5e;
+  --bm-steel-900: #4b5050;
+  --bm-steel-950: #292e2e;
+  /* biru */
+  --bm-biru-50: #f3f5fa;
+  --bm-biru-100: #e0e5f0;
+  --bm-biru-200: #c4cee3;
+  --bm-biru-300: #9aacce;
+  --bm-biru-400: #657eb2;
+  --bm-biru-500: #45629f;
+  --bm-biru-600: #29488d;
+  --bm-biru-700: #092778;
+  --bm-biru-800: #000066;
+  --bm-biru-900: #000056;
+  --bm-biru-950: #00002d;
+  /* merah */
+  --bm-merah-50: #fef2f0;
+  --bm-merah-100: #fde1dc;
+  --bm-merah-200: #fac8c0;
+  --bm-merah-300: #f3a296;
+  --bm-merah-400: #e46d5d;
+  --bm-merah-500: #d84536;
+  --bm-merah-600: #cc0000;
+  --bm-merah-700: #aa0201;
+  --bm-merah-800: #8f0000;
+  --bm-merah-900: #7a0201;
+  --bm-merah-950: #420000;
+  /* maritime */
+  --bm-maritime-50: #f4f7f9;
+  --bm-maritime-100: #eaf0f5;
+  --bm-maritime-200: #d9e3ec;
+  --bm-maritime-300: #c1d0e0;
+  --bm-maritime-400: #a8b8d1;
+  --bm-maritime-500: #91a1c3;
+  --bm-maritime-600: #7a88b1;
+  --bm-maritime-700: #707ba0;
+  --bm-maritime-800: #555e7e;
+  --bm-maritime-900: #495166;
+  --bm-maritime-950: #2b2f3b;
+  --bm-flag-biru: #000066;
+  --bm-flag-merah: #cc0000;
+  --bm-flag-kuning: #ffcc00;
+  --bm-flag-putih: #ffffff;
+}

@@ -1,0 +1,73 @@
+/* Build Malaysia theme for tax.buildmalaysia.com.
+   The opencode.ai foundation (index.css) supplies layout, spacing, components and type scale; this file changes only
+   token values, fonts and the logo, so removing this import restores the foundation unchanged.
+   Role mapping follows buildmalaysia web/src/styles/themes/main.css. Light only, like buildmalaysia.com. */
+@import "../index.css";
+@import "../brand/fonts.css";
+@import "../brand/colours.css";
+@import "../brand/carta.css";
+
+:root,
+:root[data-theme="light"],
+:root[data-theme="dark"] {
+  color-scheme: light;
+
+  --grey-1: var(--bm-linen-100); /* page */
+  --grey-2: var(--bm-linen-50); /* popovers, inputs */
+  --grey-3: var(--bm-nickel-50); /* hover fill */
+  --grey-4: var(--bm-linen-200); /* weaker fill, chart tracks */
+  --grey-5: var(--bm-charcoal-200); /* hairlines */
+  --grey-6: var(--bm-charcoal-300);
+  --grey-7: var(--bm-charcoal-600); /* faint text: 500 is 4.44:1 on linen, under AA */
+  --grey-8: var(--bm-charcoal-600);
+  --grey-9: var(--bm-charcoal-800);
+  --grey-10: var(--bm-charcoal-900);
+  --grey-11: var(--bm-charcoal-1000);
+
+  --bg-weaker: color-mix(in srgb, var(--bm-linen-200) 55%, var(--bm-linen-100));
+  --bg-strong: var(--bm-biru-800); /* primary buttons, selected chips */
+  --bg-strong-hover: var(--bm-biru-700);
+  --btn-hover-bg: var(--bm-biru-700); /* a primary button goes one step lighter in biru, as on buildmalaysia.com */
+  --text-inverted: var(--bm-linen-50);
+  --on-accent: var(--bm-linen-50);
+  --link: var(--bm-biru-800);
+  --ok: var(--bm-emerald-700, hsl(142 64% 30%));
+  --warn: var(--bm-merah-600);
+  --critical: var(--bm-merah-700);
+
+  --font-sans: "Geist", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "Paper Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  --font-display: "Cal Sans", "Geist", ui-sans-serif, system-ui, sans-serif;
+  --display-tracking: -0.01em;
+  --title-stroke: 0px currentColor;
+}
+
+/* Cal Sans is a display face: weight 600 and tighter leading at heading sizes. */
+.hero h1, .page-title, .stat b, .calc__out b { font-weight: 600; }
+.hero h1 { line-height: 1.02; }
+
+/* Mono labels read as Build Malaysia's small capitals. */
+.label { font-weight: 500; }
+
+
+/* Bars and meters in the flag's blue; "you" and the active state in merah. */
+.scale__bar > span, .meter > span, .cols__bar > span, .track > span, .limits__root .limits__bar > span { background: var(--bm-biru-800); }
+.scale li a:hover .scale__bar > span, .row:hover .meter > span, .cols li:hover .cols__bar > span, .cols li.is-current .cols__bar > span, .limits .is-current .limits__bar > span { background: var(--bm-merah-600); }
+.cols li.is-current .cols__value { color: var(--bm-merah-600); }
+.split__relief, .key--relief { background: var(--bm-merah-600); }
+.split__taxed, .key--taxed { background: var(--bm-biru-800); }
+.badge--due { background: var(--bm-merah-600); color: var(--bm-linen-50); }
+.badge--warn { box-shadow: inset 0 0 0 1px var(--bm-kuning-600, #c99a00); }
+.notice--warn { border-color: var(--bm-merah-600); }
+.plan__note { color: var(--bm-merah-700); }
+.plan-count { background: var(--bm-merah-600); }
+.save[aria-pressed="true"], .btn[data-save][aria-pressed="true"], .checklist input:checked { background: var(--bm-merah-600); border-color: var(--bm-merah-600); }
+.row:has(.save[aria-pressed="true"])::before { background: var(--bm-merah-600); }
+.income__readout b, .calc__out b { color: var(--bm-biru-800); }
+tr.is-current td { background: color-mix(in srgb, var(--bm-biru-800) 8%, transparent); }
+
+/* The Carta logo sets its own size; the foundation's 20×25 mark rule does not apply. */
+.logo { gap: 0.75rem; }
+.logo svg.carta { width: auto; height: auto; }
+.logo__product { font: 500 var(--fs-ui)/1 var(--font-mono); color: var(--text-strong); padding-inline-start: 0.75rem; border-inline-start: 1px solid var(--border-strong); }
+.topbar { background: var(--bg); }
