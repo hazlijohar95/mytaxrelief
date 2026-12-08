@@ -1,9 +1,11 @@
 import { copyFileSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs"
 import { dirname, join } from "node:path"
-import { type Break, loadBreaks, loadRates, topRate } from "@etr/data"
+import { type Break, loadBreaks, loadRates, quoted, topRate } from "@etr/data"
 import { agentMarkdown, breakMarkdown, listMarkdown, llmsTxt } from "./markdown.ts"
-import { aboutPage, agentPage, breakPage, type Ctx, dec31Page, homePage, notFoundPage, ratesPage } from "./pages.ts"
-import { SITE, THEME_BOOT, TOPICS } from "./site.ts"
+import { aboutPage, agentPage, breakPage, type Ctx, dec31Page, homePage, notFoundPage, planPage, ratesPage } from "./pages.ts"
+import { faviconSvg } from "./logo.ts"
+import { REBATE_CEILINGS, SITE, THEME, THEME_BOOT, TOPICS } from "./site.ts"
+import { toClientData } from "./tax.ts"
 import { worthRm } from "./worth.ts"
 
 const OUT = join(import.meta.dir, "../../../dist")
@@ -15,6 +17,13 @@ function write(path: string, data: string | Uint8Array): void {
   const full = join(OUT, path)
   mkdirSync(dirname(full), { recursive: true })
   writeFileSync(full, data)
+}
+
+/** Inlines every local @import, depth first and once each, so the site ships one stylesheet. */
+function inlineCss(file: string, seen: Set<string> = new Set()): string {
+  if (seen.has(file)) return ""
+  seen.add(file)
+  return readFileSync(file, "utf8").replace(/@import\s+"(\.[^"]+)";/g, (_m, rel: string) => inlineCss(join(dirname(file), rel), seen))
 }
 
 /** Orders entries the way a reader scans them: topic order, then parents before their sub-limits, then by largest saving. */
@@ -44,24 +53,19 @@ export async function build(updated: string = new Date().toISOString().slice(0, 
   rmSync(OUT, { recursive: true, force: true })
   mkdirSync(OUT, { recursive: true })
 
-  // Fonts: content-hashed, referenced from the stylesheet.
+  // Fonts: content-hashed, and only those the theme's stylesheet references are shipped.
   const fontNames = new Map<string, string>()
-  for (const f of readdirSync(join(DESIGN, "fonts")).filter((f) => f.endsWith(".woff2"))) {
-    const bytes = readFileSync(join(DESIGN, "fonts", f))
-    const name = f.replace(/\.woff2$/, `.${hash(bytes)}.woff2`)
-    fontNames.set(f, name)
-    write(`fonts/${name}`, bytes)
-  }
-  copyFileSync(join(DESIGN, "fonts/OpenMono-OFL.txt"), join(OUT, "fonts/OpenMono-OFL.txt"))
-
-  const fontsCss = readFileSync(join(DESIGN, "src/fonts.css"), "utf8")
-  const css = readFileSync(join(DESIGN, "src/index.css"), "utf8")
-    .replace('@import "./fonts.css";', fontsCss)
-    .replace(/url\("\.\.\/fonts\/([^"]+)"\)/g, (_m, f: string) => {
-      const name = fontNames.get(f)
-      if (!name) throw new Error(`stylesheet references missing font ${f}`)
-      return `url("/fonts/${name}")`
-    })
+  const css = inlineCss(join(DESIGN, "src", THEME.css)).replace(/url\("(?:\.\.\/)+fonts\/([^"]+)"\)/g, (_m, f: string) => {
+    let name = fontNames.get(f)
+    if (!name) {
+      const bytes = readFileSync(join(DESIGN, "fonts", f))
+      name = f.replace(/\.woff2$/, `.${hash(bytes)}.woff2`)
+      fontNames.set(f, name)
+      write(`fonts/${name}`, bytes)
+    }
+    return `url("/fonts/${name}")`
+  })
+  for (const f of readdirSync(join(DESIGN, "fonts")).filter((f) => /\.(txt|md)$/.test(f))) copyFileSync(join(DESIGN, "fonts", f), join(OUT, "fonts", f))
   const minCss = css.replace(/\/\*[\s\S]*?\*\//g, "").replace(/\s*\n\s*/g, "\n").trim()
   const cssPath = `/assets/site.${hash(minCss)}.css`
   write(cssPath, minCss)
@@ -72,13 +76,27 @@ export async function build(updated: string = new Date().toISOString().slice(0, 
   const jsPath = `/assets/site.${hash(jsText)}.js`
   write(jsPath, jsText)
 
-  const latin = fontNames.get("inter-latin.woff2")
-  if (!latin) throw new Error("inter-latin.woff2 missing")
-  const ctx: Ctx = { top, updated, assets: { css: cssPath, js: jsPath, fontLatin: `/fonts/${latin}` }, bySlug }
+  const latin = fontNames.get(THEME.preload)
+  if (!latin) throw new Error(`theme preload font ${THEME.preload} is not referenced by ${THEME.css}`)
+
+  const self = bySlug.get("self-relief")
+  if (!self || self.cap_rm === null) throw new Error("self-relief entry with a cap is required for the calculators")
+  for (const [slug, ceiling] of Object.entries(REBATE_CEILINGS)) {
+    const entry = bySlug.get(slug)
+    if (!entry) throw new Error(`REBATE_CEILINGS names missing entry ${slug}`)
+    if (!quoted(ceiling, entry.sources.map((s) => s.quote))) throw new Error(`REBATE_CEILINGS ${slug}: RM${ceiling} is in no source quote`)
+  }
+  const clientData = toClientData(breaks, rates.bands, SITE.ya, self.cap_rm, REBATE_CEILINGS)
+  const dataText = JSON.stringify(clientData)
+  const dataPath = `/assets/data.${hash(dataText)}.json`
+  write(dataPath, dataText)
+
+  const ctx: Ctx = { top, updated, assets: { css: cssPath, js: jsPath, fontLatin: `/fonts/${latin}`, data: dataPath }, bySlug, rates, selfRelief: self.cap_rm }
 
   const pages: [string, string][] = [
     ["index.html", homePage(ctx, breaks, rates)],
     ["dec-31.html", dec31Page(ctx, breaks)],
+    ["plan.html", planPage(ctx, breaks)],
     ["rates.html", ratesPage(ctx, rates)],
     ["agent.html", agentPage(ctx)],
     ["about.html", aboutPage(ctx, breaks)],
@@ -108,25 +126,22 @@ export async function build(updated: string = new Date().toISOString().slice(0, 
     ),
   )
 
-  const urls = ["", "/dec-31", "/rates", "/agent", "/about", ...breaks.map((b) => `/${b.slug}`)]
+  const urls = ["", "/plan", "/dec-31", "/rates", "/agent", "/about", ...breaks.map((b) => `/${b.slug}`)]
   write(
     "sitemap.xml",
     `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `<url><loc>${SITE.url}${u}</loc><lastmod>${updated}</lastmod></url>`).join("\n")}\n</urlset>\n`,
   )
   write("robots.txt", `User-agent: *\nAllow: /\n\nSitemap: ${SITE.url}/sitemap.xml\n`)
-  write(
-    "favicon.svg",
-    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 25"><style>rect{fill:#161616}@media(prefers-color-scheme:dark){rect{fill:#fafafa}}</style><rect x="2" y="3" width="16" height="3"/><rect x="2" y="10" width="16" height="3"/><rect x="2" y="17" width="9" height="3"/></svg>`,
-  )
+  write("favicon.svg", faviconSvg())
   write(
     "_headers",
     [
       "/*",
       "  X-Content-Type-Options: nosniff",
       "  Referrer-Policy: strict-origin-when-cross-origin",
-      "  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-" +
-        new Bun.CryptoHasher("sha256").update(THEME_BOOT).digest("base64") +
-        "'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
+      "  Content-Security-Policy: default-src 'self'; script-src 'self'" +
+        (THEME.darkMode ? ` 'sha256-${new Bun.CryptoHasher("sha256").update(THEME_BOOT).digest("base64")}'` : "") +
+        "; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
       "  Access-Control-Allow-Origin: *",
       "/assets/*",
       "  Cache-Control: public, max-age=31536000, immutable",

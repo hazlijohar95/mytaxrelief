@@ -22,6 +22,7 @@ export function breakMarkdown(b: Break, top: number, updated: string, bySlug: Ma
   facts.push(`- Deadline: ${deadlineLabel(b)}${b.deadline_note ? `. ${md(b.deadline_note)}` : ""}`)
   facts.push(`- Who: ${md(b.who)}`)
   facts.push(`- Kind: ${b.kind}`)
+  facts.push(`- For: ${b.audience.join(", ")}`)
   facts.push(`- Law: ${md(b.law.ref)}${b.law.url ? ` (${b.law.url})` : ""}`)
   if (b.efiling_field) facts.push(`- On the form: ${md(b.efiling_field)}`)
   if (b.ya2027) facts.push(`- In YA 2027: ${md(b.ya2027)}`)
